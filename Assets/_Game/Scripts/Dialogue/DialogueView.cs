@@ -13,6 +13,7 @@ namespace LastService
         public event Action<int> ChoicePressed;
 
         public float charsPerSecond = 50f;
+        static readonly Color DefaultBody = new Color(0.93f, 0.91f, 0.87f);
 
         RectTransform root;
         RectTransform choicesRoot;
@@ -43,7 +44,7 @@ namespace LastService
             nameText.fontStyle = FontStyle.Bold;
             nameText.rectTransform.Stretch(new Vector2(0, 1), new Vector2(1, 1), new Vector2(36, -62), new Vector2(-36, -14));
 
-            bodyText = UIKit.MakeLabel("Texto", root, "", 32, TextAnchor.UpperLeft, new Color(0.93f, 0.91f, 0.87f));
+            bodyText = UIKit.MakeLabel("Texto", root, "", 32, TextAnchor.UpperLeft, DefaultBody);
             bodyText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(36, 40), new Vector2(-36, -70));
 
             hintText = UIKit.MakeLabel("Ayuda", root, "", 20, TextAnchor.LowerRight, new Color(1, 1, 1, 0.45f));
@@ -61,12 +62,13 @@ namespace LastService
             Hide();
         }
 
-        public void Show(string speakerName, Color nameColor, string text, IReadOnlyList<string> choices)
+        public void Show(string speakerName, Color nameColor, string text, IReadOnlyList<string> choices, Color? bodyColor = null)
         {
             root.gameObject.SetActive(true);
             choicesRoot.gameObject.SetActive(true);
             nameText.text = speakerName ?? "";
             nameText.color = nameColor;
+            bodyText.color = bodyColor ?? DefaultBody;
             fullText = text ?? "";
             visibleChars = 0;
             typing = fullText.Length > 0;

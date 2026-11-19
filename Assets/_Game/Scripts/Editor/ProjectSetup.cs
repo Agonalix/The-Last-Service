@@ -43,6 +43,11 @@ namespace LastService.EditorTools
             PlayerSettings.companyName = "Little Red Studio";
             PlayerSettings.productName = "The Last Service";
             PlayerSettings.WebGL.decompressionFallback = true; // el build carga aunque el servidor no mande Content-Encoding
+            PlayerSettings.defaultWebScreenWidth = 1280;            // 16:9, igual que el arte
+            PlayerSettings.defaultWebScreenHeight = 720;
+
+            if (AssetDatabase.IsValidFolder(ArtImportSettings.ArtFolder))
+                AssetDatabase.ImportAsset(ArtImportSettings.ArtFolder, ImportAssetOptions.ImportRecursive | ImportAssetOptions.ForceUpdate);
 
             AssetDatabase.SaveAssets();
             Debug.Log("[The Last Service] Listo: escena Game creada, Build Settings y Player Settings actualizados. Dale Play.");

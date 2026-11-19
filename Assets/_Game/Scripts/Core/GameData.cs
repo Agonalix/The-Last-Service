@@ -79,8 +79,10 @@ namespace LastService
         public string text;
         public string next;
         public ChoiceDef[] choices;
-        public string order;        // id de plato: al terminar la conversación se abre la cocina
+        public string order;        // id de plato: después de esta línea se abre la cocina
         public string setFlag;
+        public string[] requires;     // la línea solo aparece si están todos estos flags
+        public string[] requiresAny;  // ...y al menos uno de estos (si hay)
     }
 
     [Serializable]
@@ -92,35 +94,45 @@ namespace LastService
     }
 
     [Serializable]
-    public class DialogueData
+    public class SceneDef
     {
-        public ConversationDef[] conversations;
+        public string id;
+        public string title;
+        public int phase;             // 0 Apertura, 1 Primer servicio, 2 Mitad, 3 Últimos pedidos, 4 Cierre, 5 Epílogo
+        public string type;           // principal | opcional | ambiental | condicional | final
+        public string host;           // personaje en la barra (escenas opcionales/principales)
+        public string[] participants;
+        public string[] requires;
+        public string[] requiresAny;
+        public string group;          // grupo exclusivo: se juega la primera escena del grupo que cumpla
+        public ConversationDef conversation;
+        public ConversationDef onGreat;   // líneas extra si la comida sale excelente
+
+        public bool IsInteractive => type == "opcional" || type == "ambiental";
+        public bool IsAmbient => type == "ambiental";
     }
 
     [Serializable]
-    public class CounterSlotDef
-    {
-        public string character;
-        public string conversation;
-        public string afterServed;
-    }
-
-    [Serializable]
-    public class TableDef
-    {
-        public string a;
-        public string b;
-        public string listen;
-        public string interact;
-    }
-
-    [Serializable]
-    public class NightDef
+    public class NightStory
     {
         public int night;
         public string title;
-        public CounterSlotDef[] counter;
-        public TableDef[] tables;
+        public SceneDef[] scenes;
+    }
+
+    [Serializable]
+    public class ClueDef
+    {
+        public string id;
+        public string text;
+        public string kind;   // pista | deduccion
+    }
+
+    [Serializable]
+    public class StoryData
+    {
+        public NightStory[] nights;
+        public ClueDef[] clues;
     }
 
     // ---------- Base de datos en memoria ----------
@@ -129,29 +141,32 @@ namespace LastService
     {
         public CookingData Cooking { get; private set; }
         public CharacterDef[] Characters { get; private set; }
-        public NightDef Night { get; private set; }
+        public StoryData Story { get; private set; }
+
+        public static readonly string[] PhaseNames =
+            { "Apertura", "Primer servicio", "Mitad", "Últimos pedidos", "Cierre", "Epílogo" };
 
         readonly Dictionary<string, IngredientDef> ingredients = new Dictionary<string, IngredientDef>();
         readonly Dictionary<string, IngredientDef> spices = new Dictionary<string, IngredientDef>();
         readonly Dictionary<string, DishDef> dishes = new Dictionary<string, DishDef>();
         readonly Dictionary<string, CharacterDef> characters = new Dictionary<string, CharacterDef>();
-        readonly Dictionary<string, ConversationDef> conversations = new Dictionary<string, ConversationDef>();
 
-        public static GameDatabase Load(string nightPath)
+        public static GameDatabase Load()
         {
             var cooking = LoadJson<CookingData>("Data/cooking");
             var chars = LoadJson<CharacterData>("Data/characters");
-            var dialogue = LoadJson<DialogueData>("Data/dialogue");
-            var night = LoadJson<NightDef>(nightPath);
-            if (cooking == null || chars == null || dialogue == null || night == null)
+            var story = LoadJson<StoryData>("Data/story");
+            if (cooking == null || chars == null || story == null)
                 return null;
 
             var db = new GameDatabase
             {
                 Cooking = cooking,
                 Characters = chars.characters ?? Array.Empty<CharacterDef>(),
-                Night = night
+                Story = story
             };
+            if (db.Story.nights == null) db.Story.nights = Array.Empty<NightStory>();
+            if (db.Story.clues == null) db.Story.clues = Array.Empty<ClueDef>();
             if (db.Cooking.trust == null) db.Cooking.trust = new TrustRules();
             if (db.Cooking.ingredients == null) db.Cooking.ingredients = Array.Empty<IngredientDef>();
             if (db.Cooking.spices == null) db.Cooking.spices = Array.Empty<IngredientDef>();
@@ -161,13 +176,6 @@ namespace LastService
             foreach (var s in db.Cooking.spices) db.spices[s.id] = s;
             foreach (var d in db.Cooking.dishes) db.dishes[d.id] = d;
             foreach (var c in db.Characters) db.characters[c.id] = c;
-            if (dialogue.conversations != null)
-                foreach (var conv in dialogue.conversations)
-                {
-                    if (db.conversations.ContainsKey(conv.id))
-                        Debug.LogWarning($"[Datos] Conversación duplicada: {conv.id}");
-                    db.conversations[conv.id] = conv;
-                }
             return db;
         }
 
@@ -194,7 +202,6 @@ namespace LastService
         public IngredientDef GetSpice(string id) => Get(spices, id);
         public DishDef GetDish(string id) => Get(dishes, id);
         public CharacterDef GetCharacter(string id) => Get(characters, id);
-        public ConversationDef GetConversation(string id) => Get(conversations, id);
 
         static T Get<T>(Dictionary<string, T> dict, string id) where T : class
         {

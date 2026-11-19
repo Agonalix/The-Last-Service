@@ -1,22 +1,23 @@
 {
   "ingredients": [
-    { "id": "arroz",   "name": "Arroz",        "color": "#F3EEDF" },
-    { "id": "fideos",  "name": "Fideos",       "color": "#E9C46A" },
-    { "id": "caldo",   "name": "Caldo dashi",  "color": "#C98A4B" },
-    { "id": "huevo",   "name": "Huevo",        "color": "#F4A259" },
-    { "id": "pescado", "name": "Pescado",      "color": "#8EC1D6" }
+    { "id": "arroz",    "name": "Arroz",    "color": "#F3EEDF" },
+    { "id": "huevo",    "name": "Huevo",    "color": "#F4A259" },
+    { "id": "verduras", "name": "Verduras", "color": "#7FB069" },
+    { "id": "caldo",    "name": "Caldo",    "color": "#C98A4B" }
   ],
   "spices": [
     { "id": "pimenton",  "name": "Pimentón ahumado", "color": "#D0553B" },
-    { "id": "provenzal", "name": "Provenzal",        "color": "#7FB069" },
+    { "id": "provenzal", "name": "Provenzal",        "color": "#8FBF7A" },
     { "id": "oregano",   "name": "Orégano",          "color": "#A3B55A" },
     { "id": "sesamo",    "name": "Sésamo tostado",   "color": "#D9B26F" }
   ],
   "dishes": [
-    { "id": "ramen",      "name": "Ramen de la casa",   "steps": ["caldo", "fideos", "huevo"],   "pairsWith": ["pimenton"] },
-    { "id": "onigiri",    "name": "Onigiri de pescado", "steps": ["arroz", "pescado"],           "pairsWith": ["sesamo"] },
-    { "id": "tamago_don", "name": "Tamago don",         "steps": ["arroz", "huevo", "caldo"],    "pairsWith": ["provenzal"] },
-    { "id": "ochazuke",   "name": "Ochazuke",           "steps": ["arroz", "pescado", "caldo"],  "pairsWith": ["oregano"] }
+    { "id": "arroz_huevo",    "name": "Arroz con huevo",    "steps": ["arroz", "huevo"],                       "pairsWith": ["sesamo"] },
+    { "id": "sopa_verduras",  "name": "Sopa de verduras",   "steps": ["caldo", "verduras"],                    "pairsWith": ["provenzal"] },
+    { "id": "arroz_verduras", "name": "Arroz con verduras", "steps": ["arroz", "verduras"],                    "pairsWith": ["oregano"] },
+    { "id": "caldo_huevo",    "name": "Caldo con huevo",    "steps": ["caldo", "huevo"],                       "pairsWith": ["sesamo"] },
+    { "id": "arroz_caldo",    "name": "Arroz con caldo",    "steps": ["arroz", "caldo"],                       "pairsWith": ["pimenton"] },
+    { "id": "tomo_supremo",   "name": "Tomo Supremo",       "steps": ["arroz", "verduras", "huevo", "caldo"],  "pairsWith": ["pimenton"] }
   ],
   "trust": {
     "correctDish": 1,

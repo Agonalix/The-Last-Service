@@ -1,8 +1,11 @@
 {
   "characters": [
-    { "id": "cliente_a", "name": "Cliente A", "color": "#E07A5F", "favoriteSpice": "pimenton",  "dislikedSpice": "sesamo" },
-    { "id": "cliente_b", "name": "Cliente B", "color": "#81B29A", "favoriteSpice": "oregano",   "dislikedSpice": "pimenton" },
-    { "id": "cliente_c", "name": "Cliente C", "color": "#A8DADC", "favoriteSpice": "provenzal", "dislikedSpice": "oregano" },
-    { "id": "cliente_d", "name": "Cliente D", "color": "#CDB4DB", "favoriteSpice": "sesamo",    "dislikedSpice": "provenzal" }
+    { "id": "kaoru", "name": "Kaoru", "color": "#B08968", "favoriteSpice": "sesamo",    "dislikedSpice": "pimenton" },
+    { "id": "reina", "name": "Reina", "color": "#6D8BC9", "favoriteSpice": "ninguna",   "dislikedSpice": "pimenton" },
+    { "id": "tomo",  "name": "Tomo",  "color": "#E9A23B", "favoriteSpice": "pimenton",  "dislikedSpice": "provenzal" },
+    { "id": "haru",  "name": "Haru",  "color": "#9B6FB5", "favoriteSpice": "oregano",   "dislikedSpice": "sesamo" },
+    { "id": "mika",  "name": "Mika",  "color": "#E07A8F", "favoriteSpice": "provenzal", "dislikedSpice": "oregano" },
+    { "id": "fumio", "name": "Fumio", "color": "#A7A29A", "favoriteSpice": "", "dislikedSpice": "" },
+    { "id": "sota",  "name": "Sota (teléfono)", "color": "#9FB4C7", "favoriteSpice": "", "dislikedSpice": "" }
   ]
 }

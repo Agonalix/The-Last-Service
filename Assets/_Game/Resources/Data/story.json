@@ -1,0 +1,5269 @@
+{
+ "nights": [
+  {
+   "night": 1,
+   "title": "El incidente",
+   "scenes": [
+    {
+     "id": "N1_E01",
+     "title": "La noche después",
+     "phase": 0,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N1_E01",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "El cartel de la estación continúa apagado. En el restaurante, el agua del caldo vuelve a hervir."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "kaoru",
+        "text": "¿Siempre estuvo tan silenciosa esta calle?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "player",
+        "text": "Ayer tampoco se escuchaban los trenes."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "kaoru",
+        "text": "Ayer todavía no sabíamos a quién faltaba buscar."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "Dicen que hubo una víctima."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "kaoru",
+        "text": "Eiji Morita. Revisaba instalaciones. Venía a veces a pedir arroz extra. Nunca dejaba un grano."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "Lo siento."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "kaoru",
+        "text": "No me digas eso a mí. Mañana viene su familia."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "",
+        "text": "En la televisión sin sonido: «Explosión en Kurose, 22:46. Se investiga el origen»."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "player",
+        "text": "¿A las diez cuarenta y seis?"
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "kaoru",
+        "text": "Es la hora que repiten todos. No significa que ya sepan qué pasó."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "player",
+        "text": "¿Querés lo de siempre?"
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "kaoru",
+        "text": "Sí. Y no escatimes con el caldo. Hoy necesito que sobre algo caliente."
+       },
+       {
+        "id": "n14",
+        "next": "",
+        "speaker": "",
+        "text": "El primer pedido del turno queda listo."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N1_E01_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N1_E02",
+     "title": "Un delivery sin destino",
+     "phase": 1,
+     "type": "opcional",
+     "host": "tomo",
+     "participants": [
+      "tomo"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N1_E02",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "{nombre}, traigo novedades terribles: la bici sigue andando y mi jefe descubrió que existo."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿En qué orden pasaron esas dos tragedias?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "tomo",
+        "text": "La segunda es peor. Ahora me puede asignar turnos."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "tomo",
+        "text": "Anoche pedaleé de más porque la estación estaba cerrada. Yo seguí trabajando, como un héroe poco remunerado."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "¿Estabas cerca cuando explotó?"
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "tomo",
+        "text": "Cerca como para escuchar el ruido. Lejos como para seguir teniendo esta hermosa cara."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Qué se dice afuera?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "tomo",
+        "text": "Que fue gas, que fue una bomba, que fue una señal del fin de los tiempos. Mi tía vota por la última."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "tomo",
+        "text": "Quiero arroz con huevo. El huevo bien hecho: mi abogado me aconseja evitar riesgos.",
+        "order": "arroz_huevo"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "player",
+        "text": "¿Tenés abogado?"
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "tomo",
+        "text": "No, pero es importante parecer alguien con abogado."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "tomo",
+        "text": "Hoy no tengo ganas de comer solo. ¿Puedo quedarme un rato?"
+       },
+       {
+        "id": "n13",
+        "next": "",
+        "speaker": "player",
+        "text": "La barra no cobra alquiler."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N1_E02_excelente",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "tomo",
+        "text": "Esto está tan bueno que voy a dejar de quejarme por diez minutos. Récord personal.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N1_E03",
+     "title": "Los rumores de oficina",
+     "phase": 1,
+     "type": "opcional",
+     "host": "mika",
+     "participants": [
+      "mika"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N1_E03",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "mika",
+        "text": "En la oficina hicieron una reunión de emergencia para decirnos que no entremos en pánico."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Funcionó?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "mika",
+        "text": "Terminamos buscando en internet cuánto mide un radio de explosión."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "mika",
+        "text": "Una sopa de verduras, por favor. Algo que parezca una decisión responsable.",
+        "order": "sopa_verduras"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "¿Vos qué creés que pasó?"
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "mika",
+        "text": "Creo que treinta personas encontraron una forma de no hablar de sus trabajos durante un día."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "mika",
+        "text": "También creo que alguien está mintiendo. Es imposible que todos hayan visto algo diferente."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "A veces la gente recuerda distinto."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "mika",
+        "text": "Sí. Sobre todo cuando no quiere explicar por qué estaba en un lugar."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "player",
+        "text": "Eso sonó bastante específico."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "mika",
+        "text": "Soy una mujer profunda. Y necesito más sal."
+       },
+       {
+        "id": "n12",
+        "next": "",
+        "speaker": "mika",
+        "text": "Hablando de cosas importantes, ¿te conté que Sota me regaló una planta de cumpleaños? Ya murió. La planta, aclaro."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N1_E03_excelente",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "mika",
+        "text": "Mirá vos. Una sopa que no me juzga.",
+        "next": "x2"
+       },
+       {
+        "id": "x2",
+        "speaker": "mika",
+        "text": "Si en la oficina sirvieran esto, las reuniones de emergencia durarían la mitad.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N1_E04",
+     "title": "La capucha y el cartel",
+     "phase": 2,
+     "type": "opcional",
+     "host": "haru",
+     "participants": [
+      "haru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N1_E04",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "haru",
+        "text": "¿Podés cerrar la cortina? Los fotógrafos están filmando hasta las palomas."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Normalmente saludo primero."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "Buenas noches. ¿Podés cerrar la cortina?"
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Viniste de la estación?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "haru",
+        "text": "Vivo acá. No hace falta inventarme una historia para estar en mi barrio."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "haru",
+        "text": "Arroz con verduras. Si queda lindo, lo subo; si queda feo, digo que fue arte conceptual.",
+        "order": "arroz_verduras"
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Seguís pintando por la zona?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "haru",
+        "text": "Mientras no me cobren por mirar paredes, sí."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "haru",
+        "text": "Van a demoler medio andén viejo. Como si lo anterior no hubiera existido."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "player",
+        "text": "¿El cartel de cerámica también?"
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "haru",
+        "text": "Si depende de esos tipos, mañana lo usan de escombro."
+       },
+       {
+        "id": "n12",
+        "next": "",
+        "speaker": "haru",
+        "text": "No me mires así. Estoy enojado con la empresa, no con toda la humanidad."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N1_E04_excelente",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "haru",
+        "text": "Bueno. Esto lo subo. Sin filtro, que en mí ya es mucho decir.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N1_E05",
+     "title": "Una precisión innecesaria",
+     "phase": 2,
+     "type": "opcional",
+     "host": "reina",
+     "participants": [
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N1_E05",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "reina",
+        "text": "Caldo con huevo. Poco condimento.",
+        "order": "caldo_huevo"
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Turno largo?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "reina",
+        "text": "No tengo turno. Nos dijeron que esperemos instrucciones."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Trabajás en la estación?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "reina",
+        "text": "Mantenimiento ferroviario. O trabajaba, según lo que decidan mañana."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "Dicen que explotó el andén."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "reina",
+        "text": "La gente dice «andén» cuando no sabe el nombre de las otras cosas."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "¿Y vos sabés dónde empezó?"
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "reina",
+        "text": "No vi la investigación."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "reina",
+        "text": "Los rumores no son pruebas. Y un horario publicado no garantiza que los trenes lo cumplan."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "player",
+        "text": "¿Tenés familia cerca?"
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "reina",
+        "text": "Una hija. Me dejó un mensaje preguntando si puedo ir a su función escolar."
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "player",
+        "text": "¿Vas a ir?"
+       },
+       {
+        "id": "n14",
+        "next": "n15",
+        "speaker": "reina",
+        "text": "Hoy no sé ni qué voy a hacer mañana."
+       },
+       {
+        "id": "n15",
+        "next": "",
+        "speaker": "",
+        "text": "Reina revuelve el caldo hasta que deja de salir vapor."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N1_E05_excelente",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "reina",
+        "text": "Así. Justo así. Gracias por no improvisar.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N1_E06",
+     "title": "Coro de barra",
+     "phase": 3,
+     "type": "ambiental",
+     "host": "",
+     "participants": [
+      "tomo",
+      "mika",
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N1_E06",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "Escuché que el tren explotó porque llevaba algo secreto."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "mika",
+        "text": "¿Qué sería «algo secreto»?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "tomo",
+        "text": "Por eso es secreto."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "kaoru",
+        "text": "Antes este barrio se enteraba de los problemas por la señora de la verdulería."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "mika",
+        "text": "Ahora por tipos con foto de un lobo en redes sociales."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "tomo",
+        "text": "Mi foto es de un mapache."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "kaoru",
+        "text": "No estaba hablando de vos."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "tomo",
+        "text": "Eso me tranquiliza y me ofende."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "mika",
+        "text": "Lo único cierto es que hubo una persona que no volvió a casa."
+       },
+       {
+        "id": "n10",
+        "next": "",
+        "speaker": "",
+        "text": "Durante unos segundos, ninguno hace bromas."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N1_E06_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N1_E07",
+     "title": "El anuncio",
+     "phase": 4,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N1_E07",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "Pegado a la persiana aparece un aviso del municipio: «Recompensa por información verificable sobre el incidente»."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Una recompensa..."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "{nombre}, no conviertas una desgracia en una cacería de chismes."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Escucho cosas acá todo el tiempo."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "Escuchar no es lo mismo que saber."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "",
+        "text": "En una servilleta anotás: «22:46. ¿Qué pasó en la estación?»"
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "system",
+        "text": "TABLERO DESBLOQUEADO: Incidente de Kurose.",
+        "setFlag": "tablero"
+       },
+       {
+        "id": "n8",
+        "next": "",
+        "speaker": "",
+        "text": "Afuera, el cruce ferroviario está abierto. No pasa ningún tren."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N1_E07_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    }
+   ]
+  },
+  {
+   "night": 2,
+   "title": "El sospechoso",
+   "scenes": [
+    {
+     "id": "N2_E01",
+     "title": "La foto",
+     "phase": 0,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N2_E01",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "Los medios publican una imagen borrosa: un joven entra a la estación con un bolso grande."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "La campera se parece a la de Haru."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "Y a la de quinientas personas que compran ropa negra."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "La cámara marca las 22:28."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "Entonces sabemos que alguien entró a las 22:28. Nada más."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "",
+        "text": "El titular dice: «Investigan amenazas previas contra la compañía»."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "Haru se había peleado con ellos."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "kaoru",
+        "text": "Pelearse con una empresa es casi una obligación barrial. No confundas eso con provocar una explosión."
+       },
+       {
+        "id": "n9",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: video de acceso, 22:28.",
+        "setFlag": "P02"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N2_E01_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N2_E02",
+     "title": "El bolso de Haru",
+     "phase": 1,
+     "type": "principal",
+     "host": "haru",
+     "participants": [
+      "haru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N2_E02",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "haru",
+        "text": "Si vas a mostrarme la foto, hacelo antes de que pida."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Sos vos?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "La silueta, sí. La cara pixelada podría ser cualquier imbécil con mi peinado."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Qué llevabas en el bolso?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "haru",
+        "text": "Cosas mías."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "Eso no ayuda."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "haru",
+        "text": "¿Me vas a detener entre el arroz y la cuenta?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "",
+        "choices": [
+         {
+          "text": "Quiero entender qué pasó.",
+          "next": "n9",
+          "setFlag": "N2_E02_A"
+         },
+         {
+          "text": "No te estoy acusando.",
+          "next": "n9",
+          "setFlag": "N2_E02_B"
+         }
+        ]
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "haru",
+        "text": "Había ido a buscar algo que iban a tirar. No estaba planeando matar a nadie."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "player",
+        "text": "¿Qué cosa?"
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "haru",
+        "text": "Algo que era del barrio. Todavía no puedo contarte lo demás."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "haru",
+        "text": "Mi viejo va a ver esa imagen y va a decir que «siempre supo que iba a terminar así»."
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "player",
+        "text": "¿Querés comer acá o llevarte el plato?"
+       },
+       {
+        "id": "n14",
+        "next": "n15",
+        "speaker": "haru",
+        "text": "Acá. Si salgo corriendo, mañana la noticia es «el criminal huyó sin pagar».",
+        "order": "arroz_verduras"
+       },
+       {
+        "id": "n15",
+        "next": "",
+        "speaker": "",
+        "text": "Por primera vez, Haru no revisa el teléfono mientras come."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N2_E02_excelente",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "haru",
+        "text": "Esto está demasiado bueno para un prófugo. Me vas a arruinar la imagen.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N2_E03",
+     "title": "La teoría de la servilleta",
+     "phase": 1,
+     "type": "opcional",
+     "host": "tomo",
+     "participants": [
+      "tomo"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N2_E03",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "Traigo pruebas irrefutables. Mirá este gráfico que hice en una servilleta."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Es un dibujo de una bicicleta."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "tomo",
+        "text": "Es el mapa del complot. La bicicleta soy yo, que fui testigo indirecto de todo."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Viste a Haru?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "tomo",
+        "text": "Esa noche vi demasiadas espaldas con capucha. No apostaría mi bici por una."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "tomo",
+        "text": "Sí recuerdo que cerca de la estación seguía habiendo entregas después de la hora de cierre."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿A qué hora?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "tomo",
+        "text": "Mi aplicación lo guarda. Si la encuentro entre cincuenta fotos de mi gato, te aviso."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "tomo",
+        "text": "¿Viste que alguien puso «sopa de misterio» en las reseñas de tu local?"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "player",
+        "text": "Fuiste vos."
+       },
+       {
+        "id": "n11",
+        "next": "",
+        "speaker": "tomo",
+        "text": "No puedo comentar una investigación en curso.",
+        "order": "arroz_huevo"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N2_E03_excelente",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "tomo",
+        "text": "Retiro lo de «sopa de misterio». Voy a poner «arroz de culto». Cinco estrellas.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N2_E04",
+     "title": "La planta de Mika",
+     "phase": 2,
+     "type": "opcional",
+     "host": "mika",
+     "participants": [
+      "mika"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N2_E04",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "mika",
+        "text": "Sota me preguntó si vi la noticia. Le dije que estaba ocupada."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Ocupada en qué?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "mika",
+        "text": "En evitar que me pregunte otras cosas."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "mika",
+        "text": "Me ofrecieron un puesto en Nagoya. Mejor sueldo, peor distancia."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "¿Se lo contaste?"
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "mika",
+        "text": "Todavía no. Hasta que no decida, es una noticia imaginaria."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Y qué vas a hacer?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "mika",
+        "text": "Cenar. Esa es la única decisión que puedo tomar sin arruinarle la semana a nadie."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "mika",
+        "text": "Una sopa, pero por favor no me digas que la vida es como una sopa.",
+        "order": "sopa_verduras"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "player",
+        "text": "Ni se me había ocurrido."
+       },
+       {
+        "id": "n11",
+        "next": "",
+        "speaker": "mika",
+        "text": "Se te acaba de ocurrir."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N2_E04_excelente",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "mika",
+        "text": "Bueno, está bien. Esta sopa sí se parece a la vida. A la parte buena.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N2_E05",
+     "title": "Los que conocen los horarios",
+     "phase": 2,
+     "type": "opcional",
+     "host": "reina",
+     "participants": [
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N2_E05",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "reina",
+        "text": "La estación tiene cámaras en accesos, no en cada rincón. Una imagen no cuenta toda una historia."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Podrían haber detenido el servicio por mantenimiento esa noche?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "reina",
+        "text": "Había una ventana programada después del último tren."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿A qué hora era el último?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "reina",
+        "text": "Las 22:30, según el horario regular."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "¿Y se cumplió?"
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "reina",
+        "text": "No llevo la cuenta de todos los retrasos."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "reina",
+        "text": "Disculpá. Estoy respondiendo como si me estuvieras interrogando."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "Solo estaba charlando."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "reina",
+        "text": "Eso dicen todos hasta que necesitan una respuesta exacta."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "reina",
+        "text": "Mi hija odia cuando hablo así. Tiene razón.",
+        "order": "caldo_huevo"
+       },
+       {
+        "id": "n12",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: mantenimiento posterior al último tren (según horario).",
+        "setFlag": "P05"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N2_E05_excelente",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "reina",
+        "text": "Esto le gustaría a mi hija. De chica solo comía huevo si alguien se lo cortaba en tiras.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N2_E06",
+     "title": "Una mesa incómoda",
+     "phase": 3,
+     "type": "ambiental",
+     "host": "",
+     "participants": [
+      "haru",
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N2_E06",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "haru",
+        "text": "¿Trabajás para los que salen en la televisión a decir que todo estaba perfecto?"
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "reina",
+        "text": "Trabajo reparando lo que otras personas rompen."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "Qué casualidad. Yo hago arte con lo que otras personas tiran."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "reina",
+        "text": "No es lo mismo."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "haru",
+        "text": "Nunca dije que fuera lo mismo."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "Les traje las verduras aparte. Para que tengan algo neutral sobre lo que discutir."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "haru",
+        "text": "A mí me gusta como están."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "reina",
+        "text": "Están bien."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "haru",
+        "text": "Mirá, coincidimos en algo."
+       },
+       {
+        "id": "n10",
+        "next": "",
+        "speaker": "",
+        "text": "Reina casi sonríe, pero se detiene antes."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N2_E06_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N2_E07",
+     "title": "Una cara pública",
+     "phase": 4,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N2_E07",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "La imagen de Haru ya está pegada en tres negocios del barrio."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Ayer era una silueta. Hoy todos parecen saber su nombre."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "Los nombres son más fáciles de recordar que las dudas."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Dice que el bolso no tenía nada peligroso."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "Entonces habrá que saber qué tenía. Sin convertir lo que ignoramos en una condena."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "system",
+        "text": "OBJETIVO OPCIONAL: averiguar qué transportaba Haru."
+       },
+       {
+        "id": "n7",
+        "next": "",
+        "speaker": "",
+        "text": "Anotás debajo de 22:46: «22:28, cámara. ¿Bolso?»"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N2_E07_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    }
+   ]
+  },
+  {
+   "night": 3,
+   "title": "Los horarios",
+   "scenes": [
+    {
+     "id": "N3_E01",
+     "title": "La foto que no debía existir",
+     "phase": 1,
+     "type": "principal",
+     "host": "mika",
+     "participants": [
+      "mika"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N3_E01",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "mika",
+        "text": "Ayer mentí por una pavada. Estuve en la estación esa noche."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Cuando explotó?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "mika",
+        "text": "En el andén, sí. Iba a tomar el último tren."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Reina dijo que salía a las 22:30."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "mika",
+        "text": "Tenía que salir a las 22:30. Lo demoraron hasta las 22:50."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "mika",
+        "text": "Mirá: fotografié el cartel a las 22:43 para que Sota no pensara que inventaba la demora."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Por qué no se lo mostraste a la policía?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "mika",
+        "text": "Lo hice. Me dijeron que lo iban a revisar. No volvió a llamarme nadie."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "¿Por qué no lo contaste acá?"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "mika",
+        "text": "Porque Sota cree que esa noche estaba trabajando hasta tarde."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "player",
+        "text": "¿Y no estabas?"
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "mika",
+        "text": "Estaba considerando viajar a Nagoya para la entrevista. No fui. Ni siquiera eso me salió."
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "mika",
+        "text": "No cambies de tema: el tren seguía ahí a las 22:43.",
+        "order": "sopa_verduras"
+       },
+       {
+        "id": "n14",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: cartel del tren retrasado, foto de las 22:43.",
+        "setFlag": "P04"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N3_E01_excelente",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "mika",
+        "text": "Perdón. Me puse intensa y la sopa no tiene la culpa. Está muy rica.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N3_E02",
+     "title": "El reloj del repartidor",
+     "phase": 1,
+     "type": "opcional",
+     "host": "tomo",
+     "participants": [
+      "tomo"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N3_E02",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "Encontré la entrega. ¡Ganó el archivo de mi aplicación contra el archivo de mi gato!"
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Qué dice?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "tomo",
+        "text": "«Pedido entregado: 22:40, calle del depósito». El cliente puso que llegué tarde."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Había gente afuera de la estación?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "tomo",
+        "text": "Vi una campera de trabajo entrando por la zona de servicio. No vi la cara."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "tomo",
+        "text": "Y vi a Haru después, al lado del estacionamiento de bicis."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Cómo sabés que era él?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "tomo",
+        "text": "Me gritó que mi rueda estaba floja. Mi rueda estaba floja. Lo sé por el trauma."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "¿A qué hora?"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "tomo",
+        "text": "Después de entregar, antes de escuchar la explosión. No te prometo un minuto exacto."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "tomo",
+        "text": "Mi aplicación sí promete que la comida llegó caliente. Es una aplicación mentirosa.",
+        "order": "arroz_huevo"
+       },
+       {
+        "id": "n12",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: Tomo entrega a las 22:40 y ve a Haru después.",
+        "setFlag": "P03"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N3_E02_excelente",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "tomo",
+        "text": "Este arroz es lo único de esta semana que llegó a horario y caliente.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N3_E03",
+     "title": "El último tren",
+     "phase": 2,
+     "type": "principal",
+     "host": "reina",
+     "participants": [
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N3_E03",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "player",
+        "text": "Mika tiene una foto del cartel a las 22:43."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "reina",
+        "text": "¿Qué cartel?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "player",
+        "text": "«Último tren: salida reprogramada 22:50»."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "reina",
+        "text": "Entonces había un retraso."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "¿No lo sabías?"
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "reina",
+        "text": "No esa noche. No estaba atendiendo los servicios de pasajeros."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "Pero sabías que el mantenimiento se hacía después del último tren."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "reina",
+        "text": "Se planifica así para minimizar riesgos."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "Y esa noche había pasajeros todavía."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "reina",
+        "text": "Sí."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "",
+        "text": "Reina mira hacia la puerta. Por un momento parece que va a levantarse."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "reina",
+        "text": "Eso cambia mucho. Más de lo que parece."
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "player",
+        "text": "¿Querés que te caliente el caldo?"
+       },
+       {
+        "id": "n14",
+        "next": "",
+        "speaker": "reina",
+        "text": "No. Así está bien."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N3_E03_excelente",
+      "owner": "reina",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N3_E04",
+     "title": "El empleo de antes",
+     "phase": 2,
+     "type": "opcional",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N3_E04",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "kaoru",
+        "text": "Antes, cuando salía del ferrocarril, me sentaba donde está ese chico y me dormía sobre el plato."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Siempre decís que fuiste cocinero toda la vida."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "Mentí por elegancia. Primero fui ferroviario, después cocinero."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "kaoru",
+        "text": "Mi hermana dice que tendría que mudarme con ella. Yo digo que no pienso vivir en un lugar donde cierran los negocios a las seis."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "Podrías abrir un comedor."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "kaoru",
+        "text": "A mi edad, abrir una lata ya es suficiente aventura."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Conocías a Reina de antes?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "kaoru",
+        "text": "La vi crecer en el trabajo. Es de esas personas que anotan tres veces lo que otros ni leen."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "¿Y la escuchaban?"
+       },
+       {
+        "id": "n10",
+        "next": "",
+        "speaker": "kaoru",
+        "text": "Escuchar y hacer caso son dos oficios muy distintos."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N3_E04_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N3_E05",
+     "title": "Un padre en la puerta",
+     "phase": 3,
+     "type": "opcional",
+     "host": "haru",
+     "participants": [
+      "haru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N3_E05",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "Un hombre mayor se detiene en la puerta. Haru endereza la espalda de golpe."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "fumio",
+        "text": "¿Te parece buena idea estar haciendo sociales?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "Papá, estoy comiendo. Es una actividad legal."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "fumio",
+        "text": "Te llamaron otra vez para declarar."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "haru",
+        "text": "Y voy a ir. No soy un fantasma."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "fumio",
+        "text": "Entonces dejá de actuar como uno."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Quieren que les prepare algo?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "fumio",
+        "text": "No, gracias. Él todavía me debe el desayuno."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "haru",
+        "text": "También me debe la confianza, pero estamos negociando."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "",
+        "text": "Fumio se retira. Haru permanece un momento mirando su plato."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "haru",
+        "text": "Mi viejo arreglaba los carteles de la estación cuando yo era chico."
+       },
+       {
+        "id": "n12",
+        "next": "",
+        "speaker": "haru",
+        "text": "Pensé que si salvaba uno, iba a entender por qué me importaba tanto."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N3_E05_excelente",
+      "owner": "haru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N3_E06",
+     "title": "Tres versiones de la misma hora",
+     "phase": 3,
+     "type": "ambiental",
+     "host": "",
+     "participants": [
+      "tomo",
+      "mika",
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N3_E06",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "Mi entrega fue a las 22:40. Mi jefa dice que a esa hora yo tenía que estar en otro barrio."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "mika",
+        "text": "Y mi tren salía a las 22:50, si el cartel no mentía."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "reina",
+        "text": "La salida programada era a las 22:30."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "tomo",
+        "text": "Entonces todos tenemos razón y nadie tiene razón."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "mika",
+        "text": "No. Hay una diferencia entre la hora prevista y la real."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "tomo",
+        "text": "Eso es lo que le digo a mi jefa cuando llego tarde."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "reina",
+        "text": "En una estación, esa diferencia importa."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "¿Por qué alguien habría dado por vacía la estación?"
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "reina",
+        "text": "Porque se habría guiado por el horario antiguo."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "mika",
+        "text": "O porque no quiso mirar el nuevo."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "",
+        "text": "Reina termina el caldo sin decir nada."
+       },
+       {
+        "id": "n12",
+        "next": "",
+        "speaker": "system",
+        "text": "DEDUCCIÓN DISPONIBLE: se esperaba una estación vacía, pero no lo estaba.",
+        "setFlag": "D02",
+        "requires": [
+         "P04",
+         "P05"
+        ]
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N3_E06_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N3_E07",
+     "title": "Primera grieta",
+     "phase": 4,
+     "type": "principal",
+     "host": "",
+     "participants": [],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N3_E07",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "En tu libreta aparecen tres horas: 22:30, 22:43 y 22:46."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Si el último tren se retrasó, alguien pudo calcular mal."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "player",
+        "text": "",
+        "choices": [
+         {
+          "text": "Quizá no fue planeado para herir a nadie.",
+          "next": "n4",
+          "setFlag": "N3_E07_A"
+         },
+         {
+          "text": "No sé todavía qué significa.",
+          "next": "n4",
+          "setFlag": "N3_E07_B"
+         }
+        ]
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "",
+        "text": "No hay respuesta. Solo un margen lleno de signos de pregunta."
+       },
+       {
+        "id": "n5",
+        "next": "",
+        "speaker": "system",
+        "text": "NUEVA CONEXIÓN: horario previsto vs. horario real."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N3_E07_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    }
+   ]
+  },
+  {
+   "night": 4,
+   "title": "El caso parece cerrado",
+   "scenes": [
+    {
+     "id": "N4_E01",
+     "title": "La palabra sospechoso",
+     "phase": 0,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N4_E01",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "La televisión muestra un comunicado: Haru fue citado como principal sospechoso. La investigación se concentra en él."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Ni siquiera dijeron si encontraron algo en el bolso."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "El titular no necesita pruebas; necesita un nombre."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿La recompensa sigue vigente?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "Eso dice el aviso. Aunque ahora parece que todos preferirían que nadie encontrara nada distinto."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "",
+        "text": "En el vidrio del local alguien escribió con marcador: «No protejan al culpable»."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Lo borramos?"
+       },
+       {
+        "id": "n8",
+        "next": "",
+        "speaker": "kaoru",
+        "text": "Primero que termine de llover. Así lo hago con menos bronca."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N4_E01_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N4_E02",
+     "title": "La placa de la estación",
+     "phase": 1,
+     "type": "principal",
+     "host": "haru",
+     "participants": [
+      "haru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N4_E02",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "haru",
+        "text": "Era una placa de cerámica. Decía KUROSE con las letras antiguas."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Eso estaba en el bolso?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "Sí. Me enteré de que la iban a tirar con la reforma."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Entraste sin permiso."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "haru",
+        "text": "Sí. Soy un idiota con buen gusto, no un terrorista."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "haru",
+        "text": "Mi padre la había restaurado hace años. Cuando le dije que la salvé, me gritó."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Por qué?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "haru",
+        "text": "Porque no soporta la idea de deberme algo."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "¿Dónde está la placa ahora?"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "haru",
+        "text": "En su taller. Podés verla si querés. O preguntarle a él."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "",
+        "text": "Haru enseña una fotografía: una placa grande, demasiado rígida para ocultar otros objetos voluminosos en ese bolso."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "haru",
+        "text": "No sé si esto me vuelve inocente de algo. Sí sé que no lastimé a nadie.",
+        "order": "arroz_verduras"
+       },
+       {
+        "id": "n13",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: contenido del bolso, placa histórica recuperada.",
+        "setFlag": "P06"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N4_E02_excelente",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "haru",
+        "text": "Gracias por la comida. Y por no preguntarme si también la robé.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N4_E03",
+     "title": "Al lado de las bicicletas",
+     "phase": 1,
+     "type": "opcional",
+     "host": "tomo",
+     "participants": [
+      "tomo"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N4_E03",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "Si mirás la foto de Haru, la campera tiene una mancha blanca en la manga."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Y?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "tomo",
+        "text": "La tenía cuando lo vi junto a las bicis, después de mi entrega de las 22:40."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Entonces ya había salido de la estación."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "tomo",
+        "text": "Eso parece. Pero no sé qué hizo en el medio."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "¿Lo contaste?"
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "tomo",
+        "text": "Sí. Me pidieron que lo repitiera sin chistes. Fue la entrevista más difícil de mi vida."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "tomo",
+        "text": "Después mi jefe me pidió que devolviera un casco que me había llevado por error."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "¿Lo devolviste?"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "tomo",
+        "text": "No cambies de tema. Estamos en un thriller.",
+        "order": "arroz_huevo"
+       },
+       {
+        "id": "n11",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: Tomo ubica a Haru fuera de la estación antes de la explosión.",
+        "setFlag": "P03"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N4_E03_excelente",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "tomo",
+        "text": "Si algún día escriben un thriller sobre esto, quiero que el detective coma este arroz.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N4_E04",
+     "title": "Una mentira pequeña",
+     "phase": 2,
+     "type": "opcional",
+     "host": "mika",
+     "participants": [
+      "mika"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N4_E04",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "mika",
+        "text": "Sota me preguntó dónde estaba durante la explosión."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Qué le dijiste?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "mika",
+        "text": "Que en el tren. No le dije qué pensaba hacer en Nagoya."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "mika",
+        "text": "Es absurdo: puede creer que me salvé de casualidad, pero no que quizá quiera otro trabajo."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "Hay mentiras para proteger y mentiras para escapar.",
+        "order": "sopa_verduras"
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "mika",
+        "text": "Gracias por convertir mi sopa en un juicio oral."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "Es mi especialidad."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "mika",
+        "text": "No sé si irme. Sé que no quiero enterarme de que pasaron ocho años porque nunca decidí nada."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "mika",
+        "text": "Te dejo la foto del cartel, si sirve para que al menos una historia quede bien contada."
+       },
+       {
+        "id": "n10",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: copia del cartel demorado, 22:43.",
+        "setFlag": "P04"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N4_E04_excelente",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "mika",
+        "text": "Está muy buena. Es injusto discutir en serio con algo tan rico enfrente.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N4_E05",
+     "title": "La puerta equivocada",
+     "phase": 2,
+     "type": "opcional",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N4_E05",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "kaoru",
+        "text": "¿Ves la estación desde acá? Antes se distinguían las puertas por los colores."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Ahora son todas grises."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "La que da al andén es pública. La del fondo lleva a los cuartos de servicio."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "La foto de Haru parece sacada de un acceso lateral."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "Eso no significa que pudiera entrar al cuarto técnico."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "¿Se necesita una credencial?"
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "kaoru",
+        "text": "Para trabajar allí, sí. Una puerta abierta no es lo mismo que tener autorización."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "kaoru",
+        "text": "Cuando yo trabajaba, un papel mal firmado podía dejar un equipo sin revisar un mes."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "¿Pasaba seguido?"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "kaoru",
+        "text": "Lo suficiente para que me acuerde de las firmas. No de las caras."
+       },
+       {
+        "id": "n11",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: acceso lateral y recinto de servicio no son lo mismo.",
+        "setFlag": "P07"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N4_E05_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N4_E06",
+     "title": "La policía no cocina",
+     "phase": 2,
+     "type": "opcional",
+     "host": "reina",
+     "participants": [
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N4_E06",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "reina",
+        "text": "Ayer entrevistaron a tres compañeros. A todos les hicieron las mismas preguntas."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿A vos también?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "reina",
+        "text": "Sí. Preguntaron por las rutinas de mantenimiento, no por los retrasos."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Les dijiste que hubo un tren demorado?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "reina",
+        "text": "Después de que Mika lo mencionó, sí."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "¿Y qué dijeron?"
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "reina",
+        "text": "Que tomaban nota."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "Eso no suena muy tranquilizador."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "reina",
+        "text": "Tener una libreta no vuelve inteligente a nadie."
+       },
+       {
+        "id": "n10",
+        "next": "",
+        "speaker": "reina",
+        "text": "Perdón, {nombre}. A vos sí te está sirviendo la tuya.",
+        "order": "caldo_huevo"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N4_E06_excelente",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "reina",
+        "text": "Gracias. Es lo primero en todo el día que no me hace preguntas.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N4_E07",
+     "title": "Padres e hijos",
+     "phase": 3,
+     "type": "ambiental",
+     "host": "",
+     "participants": [
+      "haru",
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N4_E07",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "haru",
+        "text": "Mi viejo quiere que cierre mi cuenta de arte."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "kaoru",
+        "text": "Tu padre quería cerrar todas las cuentas antes de que inventaran internet."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "Dice que si sigo pintando no voy a tener jubilación."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "kaoru",
+        "text": "En eso quizá tenga un punto."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "haru",
+        "text": "¿Vos de qué lado estás?"
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "kaoru",
+        "text": "Del lado del que pague la próxima sopa."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "Nunca te había visto cobrar tan rápido."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "kaoru",
+        "text": "La edad enseña a aprovechar las treguas."
+       },
+       {
+        "id": "n9",
+        "next": "",
+        "speaker": "haru",
+        "text": "Le voy a llevar la cena a mi viejo. Eso también cuenta como tregua."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N4_E07_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N4_E08",
+     "title": "Una sospecha no es un fallo",
+     "phase": 4,
+     "type": "principal",
+     "host": "",
+     "participants": [],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N4_E08",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "La foto de Haru ocupa la pantalla de todos los teléfonos. El testimonio de Tomo ocupa una línea de tu libreta."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "La prueba de que estuvo ahí no es la prueba de que lo hizo."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "player",
+        "text": "",
+        "choices": [
+         {
+          "text": "Voy a buscar lo que falta.",
+          "next": "n4",
+          "setFlag": "N4_E08_A"
+         },
+         {
+          "text": "Voy a revisar lo que ya sé.",
+          "next": "n4",
+          "setFlag": "N4_E08_B"
+         }
+        ]
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "system",
+        "text": "DEDUCCIÓN: Haru tiene motivos para ocultar el bolso, pero hay evidencia de un motivo distinto al atentado.",
+        "setFlag": "D01",
+        "requires": [
+         "P02",
+         "P03",
+         "P06"
+        ]
+       },
+       {
+        "id": "n5",
+        "next": "",
+        "speaker": "",
+        "text": "El cartel del municipio sigue en la persiana. Ya no mirás la cifra de la recompensa."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N4_E08_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    }
+   ]
+  },
+  {
+   "night": 5,
+   "title": "El origen",
+   "scenes": [
+    {
+     "id": "N5_E01",
+     "title": "La puerta deformada",
+     "phase": 0,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N5_E01",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "Un periódico local publica una imagen nueva: los daños más severos están junto al anexo de servicio, no en el andén."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Entonces la primera noticia estaba mal."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "Decía «explosión en la estación». Eso era verdad. Nosotros completamos lo demás."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "La puerta del anexo quedó arrancada."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "Y las ventanas del andén se rompieron hacia afuera. La foto muestra dónde fue peor, no por qué."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "¿Lo van a investigar?"
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "kaoru",
+        "text": "Espero que sí."
+       },
+       {
+        "id": "n8",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: los daños se concentran en el anexo de servicio.",
+        "setFlag": "P08"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N5_E01_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N5_E02",
+     "title": "Una foto antigua",
+     "phase": 1,
+     "type": "principal",
+     "host": "haru",
+     "participants": [
+      "haru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N5_E02",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "haru",
+        "text": "Estuve fotografiando las paredes antes de que las pintaran de gris. No te rías."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "No iba a reírme."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "Una vez te reíste de mi dibujo de una alcantarilla."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Parecía una papa."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "haru",
+        "text": "Era una alcantarilla expresionista."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "haru",
+        "text": "Mirá esta foto, de la semana pasada. Atrás de la reja del anexo hay cajas del contratista."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "Tienen etiquetas de advertencia."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "haru",
+        "text": "Mi papá dijo que ese sector no era un depósito. Pensé que estaba exagerando, como siempre."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "¿Podés compartir la imagen original?"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "haru",
+        "text": "Sí. Está fechada, si eso sirve. Por una vez mis fotos de basura podrían tener valor."
+       },
+       {
+        "id": "n11",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: almacenamiento irregular en el anexo, fotografía previa.",
+        "setFlag": "P09"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N5_E02_excelente",
+      "owner": "haru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N5_E03",
+     "title": "Una función escolar",
+     "phase": 1,
+     "type": "opcional",
+     "host": "reina",
+     "participants": [
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N5_E03",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "reina",
+        "text": "Mi hija hizo su presentación hoy. Fui. Llegué tarde, pero fui."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Y cómo estuvo?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "reina",
+        "text": "Bailó sin mirarme una sola vez."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Puede que estuviera nerviosa."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "reina",
+        "text": "Puede. O puede que esté cansada de esperarme."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "",
+        "text": "Reina mira un mensaje: «Vi que estabas. Gracias. —Yuna»."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "reina",
+        "text": "Es una experta en perdonarme sin hacer ruido. No debería tener que serlo."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "Podés volver a verla mañana."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "reina",
+        "text": "A veces no sabés si mañana vas a tener esa oportunidad."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "reina",
+        "text": "¿Me preparás el caldo como el primer día? Hoy necesito algo que conozca.",
+        "order": "caldo_huevo"
+       },
+       {
+        "id": "n11",
+        "next": "",
+        "speaker": "",
+        "text": "Su mano tiembla brevemente al guardar el teléfono."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N5_E03_excelente",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "reina",
+        "text": "Igual que el primer día.",
+        "next": "x2"
+       },
+       {
+        "id": "x2",
+        "speaker": "",
+        "text": "Reina cierra los ojos un segundo antes de seguir comiendo.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N5_E04",
+     "title": "La llamada de Sota",
+     "phase": 2,
+     "type": "opcional",
+     "host": "mika",
+     "participants": [
+      "mika"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N5_E04",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "mika",
+        "text": "Sota viene a buscarme. Dice que tiene que preguntarme algo importante."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿La planta volvió a vivir?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "mika",
+        "text": "No. Eso sí sería noticia."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "sota",
+        "text": "Estoy afuera, ¿seguís en el restaurante?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "mika",
+        "text": "Sí. No, no estoy sola. Estoy con mi sopa."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "sota",
+        "text": "Mika, ¿querías irte de la ciudad?"
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "mika",
+        "text": "Sí. Quería ver si todavía podía elegir otra cosa."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "sota",
+        "text": "Podrías habérmelo dicho."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "mika",
+        "text": "Lo sé."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "",
+        "text": "Se quedan en silencio; detrás del vidrio, Sota espera sin entrar."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "mika",
+        "text": "Aparentemente sobreviví a esa conversación."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "player",
+        "text": "¿Querés otra sopa?"
+       },
+       {
+        "id": "n13",
+        "next": "",
+        "speaker": "mika",
+        "text": "No. Quiero salir antes de inventar una tercera mentira."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N5_E04_excelente",
+      "owner": "mika",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N5_E05",
+     "title": "El gran invento de Tomo",
+     "phase": 2,
+     "type": "opcional",
+     "host": "tomo",
+     "participants": [
+      "tomo"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N5_E05",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "Hoy nace el futuro de la gastronomía: arroz, verduras, huevo y caldo. Todo junto."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Eso existe."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "tomo",
+        "text": "No con mi nombre. Voy a llamarlo «Tomo Supremo».",
+        "order": "tomo_supremo"
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Suena a empresa que vende colchones."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "tomo",
+        "text": "Me estás boicoteando como la industria boicotea a los genios."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "Te lo preparo, pero solo con lo que hay."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "tomo",
+        "text": "El límite es el comienzo de la creatividad."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "",
+        "text": "Mientras prueba el plato, Tomo deja el teléfono boca abajo por primera vez en la semana."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "tomo",
+        "text": "Ayer soñé que iba a buscar una entrega a la estación y todavía seguía sonando todo."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "player",
+        "text": "¿Querés hablar de eso?"
+       },
+       {
+        "id": "n11",
+        "next": "",
+        "speaker": "tomo",
+        "text": "Mañana. Hoy prefiero discutir el nombre del plato."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N5_E05_excelente",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "tomo",
+        "text": "¿Ves? Supremo. Lo dije antes de probarlo y tenía razón.",
+        "next": "x2"
+       },
+       {
+        "id": "x2",
+        "speaker": "player",
+        "text": "Lo cociné yo.",
+        "next": "x3"
+       },
+       {
+        "id": "x3",
+        "speaker": "tomo",
+        "text": "Detalles de producción, {nombre}.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N5_E06",
+     "title": "No era un depósito",
+     "phase": 3,
+     "type": "opcional",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N5_E06",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "kaoru",
+        "text": "Esa reja daba a un pasillo técnico. Nadie debía usarlo como almacén."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Reconocés las cajas?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "Reconozco los avisos. Había normas para mantener ese lugar despejado."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Quién supervisaba a la contratista?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "La ferroviaria y sus inspectores. Después los papeles pasan de oficina en oficina."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "¿Lo sabías antes de la explosión?"
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "kaoru",
+        "text": "Sabía que había quejas por seguridad. No sabía que esas cajas estaban ahí."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "¿Qué quejas?"
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "kaoru",
+        "text": "No es una historia para contar de memoria. Dejame buscar algo."
+       },
+       {
+        "id": "n10",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: Kaoru reconoce que existían quejas previas.",
+        "setFlag": "P10"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N5_E06_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N5_E07",
+     "title": "Los dos que callan",
+     "phase": 3,
+     "type": "ambiental",
+     "host": "",
+     "participants": [
+      "kaoru",
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N5_E07",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "kaoru",
+        "text": "Leí que van a revisar el sector de servicio."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "reina",
+        "text": "Tendrían que haberlo revisado hace meses."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "En eso estamos de acuerdo."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "reina",
+        "text": "Antes no parecía que lo estuviéramos."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "Antes creía que las cosas se resolvían con paciencia."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "reina",
+        "text": "La paciencia también tiene consecuencias."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Se conocen desde hace mucho?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "kaoru",
+        "text": "De antes de que este local tuviera estas cortinas."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "reina",
+        "text": "No tenemos nada más que decirnos hoy."
+       },
+       {
+        "id": "n10",
+        "next": "",
+        "speaker": "",
+        "text": "Kaoru paga por los dos platos. Reina deja el dinero sobre el mostrador igualmente."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N5_E07_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N5_E08",
+     "title": "Otra clase de culpa",
+     "phase": 4,
+     "type": "principal",
+     "host": "",
+     "participants": [],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N5_E08",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "En el tablero separás tres cosas: la entrada de Haru, los horarios del tren y el anexo dañado."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "La historia que cuentan los medios empieza con Haru. La que encuentro empieza con una instalación que nadie debía usar así."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "system",
+        "text": "DEDUCCIÓN: el origen del daño no coincide con la explicación centrada en el andén.",
+        "setFlag": "D03",
+        "requires": [
+         "P08",
+         "P09"
+        ]
+       },
+       {
+        "id": "n4",
+        "next": "",
+        "speaker": "",
+        "text": "El último tren que recordarás esta semana no llegó a salir. En la estación, los relojes siguen encendidos por una luz de emergencia."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N5_E08_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    }
+   ]
+  },
+  {
+   "night": 6,
+   "title": "Lo que sabían",
+   "scenes": [
+    {
+     "id": "N6_E01",
+     "title": "El informe omitido",
+     "phase": 0,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N6_E01",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "La ferroviaria confirma que investiga el almacenamiento inadecuado de materiales por parte de una contratista."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Entonces la fotografía de Haru era importante."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "Sí. Pero no explica quién intervino en el anexo esa noche."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Haru no podía acceder al recinto técnico como trabajador."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "Y eso tampoco nos dice quién sí lo hizo."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "",
+        "text": "La policía no se retracta de su sospecha pública. Solo agrega: «Se evalúan nuevas líneas»."
+       },
+       {
+        "id": "n7",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: la empresa reconoce una irregularidad de almacenamiento.",
+        "setFlag": "P11"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N6_E01_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N6_E02",
+     "title": "La carta que nadie leyó",
+     "phase": 1,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N6_E02",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "kaoru",
+        "text": "Tengo algo que debí enseñarte hace días."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Qué es?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "Una copia de las advertencias de Reina. Me escribió antes del incidente."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "kaoru",
+        "text": "Decía que ciertos controles estaban siendo ignorados y que nadie quería detener el servicio para revisar todo."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "¿Vos qué le contestaste?"
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "kaoru",
+        "text": "Que cuidara su trabajo. Que no se enfrentara sola a sus jefes. Que esperara."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Y ahora?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "kaoru",
+        "text": "Ahora Eiji está muerto y yo sigo diciendo que esperemos."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "Vos no provocaste la explosión."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "kaoru",
+        "text": "No necesito ser el responsable para haberme equivocado."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "kaoru",
+        "text": "Cuando dejé el ferrocarril pensé que dejaría atrás la costumbre de callarme."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "player",
+        "text": "¿Por qué guardaste la copia?"
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "kaoru",
+        "text": "Porque sabía que lo correcto era hacer algo. Y quise tener una excusa por si un día me preguntaban."
+       },
+       {
+        "id": "n14",
+        "next": "n15",
+        "speaker": "kaoru",
+        "text": "Si vas a entregar algo, entregá esto. Aunque me obligue a explicarme.",
+        "order": "arroz_caldo"
+       },
+       {
+        "id": "n15",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: denuncia anterior al incidente, conservada por Kaoru.",
+        "setFlag": "P12"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N6_E02_excelente",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "kaoru",
+        "text": "Lo hiciste como lo hacía yo. Mejor, quizás. No se lo digas a nadie.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N6_E03",
+     "title": "Lo que deja el trabajo",
+     "phase": 1,
+     "type": "opcional",
+     "host": "reina",
+     "participants": [
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N6_E03",
+      "owner": "reina",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "reina",
+        "text": "Yuna me preguntó hoy si las personas buenas pueden hacer algo terrible."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Qué le respondiste?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "reina",
+        "text": "Que sí. Después me preguntó si eso las vuelve malas."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Y?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "reina",
+        "text": "No supe qué decir."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "reina",
+        "text": "Pasé meses convencida de que alguien tenía que hacer que escucharan."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Quiénes?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "reina",
+        "text": "Las personas que podían cerrar la estación y preferían firmar que todo seguía bien."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "¿Qué hiciste para que te escucharan?"
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "reina",
+        "text": "Todavía no puedo hablar de eso."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "player",
+        "text": "No tenés que contarme algo que no podés sostener."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "reina",
+        "text": "No es por vos. Es porque si lo digo en voz alta ya no puedo fingir que hubo otra salida."
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "",
+        "text": "Reina deja el plato casi intacto."
+       },
+       {
+        "id": "n14",
+        "next": "",
+        "speaker": "system",
+        "text": "PISTA: Reina reconoce que contempló forzar una interrupción.",
+        "setFlag": "P13"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N6_E03_excelente",
+      "owner": "reina",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N6_E04",
+     "title": "El repartidor que se queda",
+     "phase": 2,
+     "type": "opcional",
+     "host": "tomo",
+     "participants": [
+      "tomo"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N6_E04",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "Dormí con la tele encendida. Mal plan. Soñé que todos los clientes pedían en el mismo minuto."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Esa sí sería una tragedia."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "tomo",
+        "text": "¿Sabés qué es peor? No recuerdo si ayudé a alguien esa noche."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Estabas trabajando."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "tomo",
+        "text": "Exacto. Hice entregas, escuché un ruido y después seguí pedaleando hasta que me temblaron las manos."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "No tenías cómo saber qué estaba pasando."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "tomo",
+        "text": "Ya sé. Solo que a veces me da vergüenza haber tenido miedo."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "El miedo no es una falta."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "tomo",
+        "text": "Decilo más alto, así lo escuchan mis rodillas."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "tomo",
+        "text": "Mañana voy a cocinar el «Tomo Supremo» yo solo. ¿Me prestás la cocina?"
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "player",
+        "text": "No."
+       },
+       {
+        "id": "n12",
+        "next": "",
+        "speaker": "tomo",
+        "text": "La respuesta más honesta que escuché esta semana.",
+        "order": "arroz_huevo"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N6_E04_excelente",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "tomo",
+        "text": "Bueno, si cocinás así, retiro la oferta. La cocina es tuya.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N6_E05",
+     "title": "Una foto para creer",
+     "phase": 2,
+     "type": "opcional",
+     "host": "mika",
+     "participants": [
+      "mika"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N6_E05",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "mika",
+        "text": "Sota vio la foto del cartel. Le conté lo de Nagoya."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Y qué pasó?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "mika",
+        "text": "Se enojó por no saberlo, no por el trabajo."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "mika",
+        "text": "Lo más humillante es que esperaba que me leyera la mente y además me felicitara."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "Ambicioso."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "mika",
+        "text": "La imagen también la envié a los investigadores. Me respondieron que sirve para revisar la cronología."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "mika",
+        "text": "Esta semana me enseñó que esconder una cosa chica puede volver enorme todo lo que la rodea."
+       },
+       {
+        "id": "n8",
+        "next": "",
+        "speaker": "mika",
+        "text": "¿Una sopa como siempre? Esta noche sí puedo terminarla tranquila.",
+        "order": "sopa_verduras"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N6_E05_excelente",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "mika",
+        "text": "Está igual que la primera noche. Por suerte algunas cosas no cambian.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N6_E06",
+     "title": "La cena para Fumio",
+     "phase": 2,
+     "type": "opcional",
+     "host": "haru",
+     "participants": [
+      "haru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N6_E06",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "haru",
+        "text": "El viejo colgó la placa en el taller."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Y te agradeció?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "Dijo: «Quedó torcida». En nuestro idioma significa «te quiero»."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Te pidió perdón?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "haru",
+        "text": "Dijo que no cree que yo hiciera esto. Después señaló que robar una placa sigue estando mal."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "Tiene razón en una de las dos cosas."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "haru",
+        "text": "En las dos, lamentablemente."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "haru",
+        "text": "Voy a llevarle arroz. Quiero que vea que alguien me da de comer sin que me entregue a la policía.",
+        "order": "arroz_verduras"
+       },
+       {
+        "id": "n9",
+        "next": "",
+        "speaker": "",
+        "text": "Haru sonríe sin ironía por primera vez."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N6_E06_excelente",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "haru",
+        "text": "Le va a encantar. Va a decir que le falta sal, pero le va a encantar.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N6_E07",
+     "title": "No había nadie, dijiste",
+     "phase": 3,
+     "type": "condicional",
+     "host": "",
+     "participants": [
+      "kaoru",
+      "reina"
+     ],
+     "requires": [
+      "P04",
+      "P05",
+      "P12"
+     ],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N6_E07",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "kaoru",
+        "text": "Le mostré la carta. Ya no voy a fingir que no la recibí."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "reina",
+        "text": "Nunca te pedí que fingieras."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "Te pedí que esperaras. Eso fue lo que hice."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "En la carta decís que iban a negar los riesgos hasta que alguien detuviera el servicio."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "reina",
+        "text": "Era una manera de hablar."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "Esa noche el mantenimiento estaba previsto para después del último tren. Pero el tren seguía en la estación."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "reina",
+        "text": "Lo sé ahora."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "¿Lo sabías a las 22:46?"
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "reina",
+        "text": "No."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "kaoru",
+        "text": "Reina..."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "reina",
+        "text": "No voy a explicar lo que hice delante de todos."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "player",
+        "text": "No te lo pedí delante de todos."
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "",
+        "text": "Reina mira a Kaoru y luego al sobre de la carta."
+       },
+       {
+        "id": "n14",
+        "next": "n15",
+        "speaker": "reina",
+        "text": "Mañana, cuando termines el turno. Si todavía querés saberlo."
+       },
+       {
+        "id": "n15",
+        "next": "",
+        "speaker": "system",
+        "text": "DEDUCCIÓN DISPONIBLE: pudo existir una intervención destinada a detener el servicio.",
+        "setFlag": "D04",
+        "requires": [
+         "P12",
+         "P13"
+        ]
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N6_E07_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N6_E08",
+     "title": "La hipótesis",
+     "phase": 4,
+     "type": "principal",
+     "host": "",
+     "participants": [],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N6_E08",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "Pones sobre la barra la foto del anexo, la denuncia y los horarios."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Un tren que debía haberse ido. Un sector usado como depósito. Una advertencia que nadie atendió."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "player",
+        "text": "Y alguien que sabía que el turno de mantenimiento estaba programado para más tarde."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "",
+        "choices": [
+         {
+          "text": "Creo que intentaron detener la estación.",
+          "next": "n5",
+          "setFlag": "N6_E08_A"
+         },
+         {
+          "text": "Falta una pieza para afirmarlo.",
+          "next": "n5",
+          "setFlag": "N6_E08_B"
+         }
+        ]
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "system",
+        "text": "CONEXIONES POSIBLES: horario, anexo, denuncia, acceso.",
+        "setFlag": "D05",
+        "requires": [
+         "P05",
+         "P08",
+         "P12"
+        ],
+        "requiresAny": [
+         "P07",
+         "P13"
+        ]
+       },
+       {
+        "id": "n6",
+        "next": "",
+        "speaker": "",
+        "text": "Mañana será la última noche de esta semana de preguntas."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N6_E08_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    }
+   ]
+  },
+  {
+   "night": 7,
+   "title": "La verdad",
+   "scenes": [
+    {
+     "id": "N7_E01",
+     "title": "El séptimo turno",
+     "phase": 0,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N7_E01",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "El municipio anuncia que los primeros trenes volverán a circular mañana por un recorrido provisional."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Una semana sin escuchar pasar uno. Ya me había acostumbrado."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "El barrio hace eso. Se acostumbra incluso a lo que le duele."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Te vas a mudar con tu hermana?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "Voy a visitarla. Una mudanza todavía suena demasiado definitivo."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "",
+        "text": "En la puerta sigue el aviso de recompensa, arrugado por la lluvia."
+       },
+       {
+        "id": "n7",
+        "next": "",
+        "speaker": "kaoru",
+        "text": "Si descubrís algo, {nombre}, decidí qué hacer con eso antes de pensar en la plata."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E01_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E02",
+     "title": "Tomo Supremo",
+     "phase": 1,
+     "type": "opcional",
+     "host": "tomo",
+     "participants": [
+      "tomo"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N7_E02",
+      "owner": "tomo",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "Presento la versión definitiva: Tomo Supremo 2.0."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Qué pasó con la versión uno?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "tomo",
+        "text": "La probó mi gato. Tenemos diferencias creativas."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "Tu gato no debería comer eso."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "tomo",
+        "text": "No lo comió. Me juzgó con la mirada y se fue."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "tomo",
+        "text": "Voy a guardar el dinero del reparto y alquilar un puesto los domingos."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "¿Y el nombre?"
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "tomo",
+        "text": "Todavía lo discutimos. Mi madre propone «Arroz normal»."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "Es un nombre sincero."
+       },
+       {
+        "id": "n10",
+        "next": "",
+        "speaker": "tomo",
+        "text": "Cuando vuelva a pasar el tren quiero estar vendiendo comida acá. Que el primer recuerdo nuevo del barrio sea rico."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E02_excelente",
+      "owner": "tomo",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E03",
+     "title": "Una placa en la pared",
+     "phase": 1,
+     "type": "opcional",
+     "host": "haru",
+     "participants": [
+      "haru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N7_E03",
+      "owner": "haru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "haru",
+        "text": "Mi viejo escribió el nombre de la estación en un pedazo de madera para colgar junto a la placa."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Te dejó ayudar?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "Me pidió opinión. No sé qué está pasando con el mundo."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "haru",
+        "text": "Me siguen mirando raro algunos vecinos."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "Las noticias viajan más rápido que las rectificaciones."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "haru",
+        "text": "Entonces voy a seguir acá hasta que se aburran de verme."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "haru",
+        "text": "Y voy a pintar un mural de Eiji. Si la familia está de acuerdo."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "player",
+        "text": "Preguntales primero."
+       },
+       {
+        "id": "n9",
+        "next": "",
+        "speaker": "haru",
+        "text": "Sí. Esta vez estoy intentando ser menos idiota."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E03_excelente",
+      "owner": "haru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E04",
+     "title": "Una conversación pendiente",
+     "phase": 2,
+     "type": "opcional",
+     "host": "mika",
+     "participants": [
+      "mika"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N7_E04",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "mika",
+        "text": "Voy a ir a la entrevista en Nagoya. Eso no significa que ya me mude."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Y Sota?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "mika",
+        "text": "Dijo que me acompañaría a conocer la ciudad, si lo dejo."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Eso es bueno?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "mika",
+        "text": "No sé. Pero por primera vez estamos hablando de algo que todavía no pasó."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "mika",
+        "text": "Me preguntó si quería llevar una planta al viaje. Creo que es una amenaza."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "Pedile que empiece con una que se pueda regar."
+       },
+       {
+        "id": "n8",
+        "next": "",
+        "speaker": "mika",
+        "text": "O con una de plástico. Estoy dispuesta a negociar.",
+        "order": "sopa_verduras"
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E04_excelente",
+      "owner": "mika",
+      "nodes": [
+       {
+        "id": "x1",
+        "speaker": "mika",
+        "text": "Voy a extrañar esta sopa. Si me mudo, quiero la receta. Si no me mudo, también.",
+        "next": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "N7_E05",
+     "title": "La deuda de Kaoru",
+     "phase": 2,
+     "type": "principal",
+     "host": "kaoru",
+     "participants": [
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N7_E05",
+      "owner": "kaoru",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "kaoru",
+        "text": "Mañana voy a dar mi testimonio. Con o sin recompensa."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Por la carta?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "kaoru",
+        "text": "Por la carta y por haberle pedido a Reina que se callara."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "No sabías lo que iba a suceder."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "kaoru",
+        "text": "No. Pero sí sabía que estaba asustada. Y preferí tranquilizarla antes que averiguar por qué."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "kaoru",
+        "text": "No quiero que me recuerden como el sabio de la barra. A veces fui un cobarde de la barra."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "Podés seguir viniendo a comer."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "kaoru",
+        "text": "Eso espero, {nombre}. Te estoy enseñando a hacer el caldo con demasiada paciencia como para perder el descuento de cliente antiguo."
+       },
+       {
+        "id": "n9",
+        "next": "",
+        "speaker": "",
+        "text": "Kaoru deja el sobre junto a la caja. Ya no intenta esconderlo."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E05_excelente",
+      "owner": "kaoru",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E06A",
+     "title": "Lo que no fue un atentado",
+     "phase": 3,
+     "type": "condicional",
+     "host": "",
+     "participants": [
+      "reina"
+     ],
+     "requires": [
+      "D05"
+     ],
+     "requiresAny": [],
+     "group": "n7_reina",
+     "conversation": {
+      "id": "N7_E06A",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "reina",
+        "text": "Prometí hablar. No te voy a pedir que me perdones."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Creo que intentaste detener la estación sin esperar autorización."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "reina",
+        "text": "Sí."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "reina",
+        "text": "Quería que suspendieran el servicio y revisaran lo que llevábamos meses denunciando."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "player",
+        "text": "Elegiste una intervención peligrosa."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "reina",
+        "text": "Elegí algo que no debía hacer. Pensé que no quedaría nadie cuando llegara ese momento."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "player",
+        "text": "El tren estaba retrasado."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "reina",
+        "text": "No consulté la información actualizada. Supuse que el horario se había cumplido."
+       },
+       {
+        "id": "n9",
+        "next": "n10",
+        "speaker": "player",
+        "text": "Y había materiales almacenados donde no debían."
+       },
+       {
+        "id": "n10",
+        "next": "n11",
+        "speaker": "reina",
+        "text": "No sabía que estaban ahí. Eso no deshace lo que hice."
+       },
+       {
+        "id": "n11",
+        "next": "n12",
+        "speaker": "player",
+        "text": "¿Por qué no lo contaste?"
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "reina",
+        "text": "Porque durante días quise creer que el error de los demás borraba el mío."
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "player",
+        "text": "No puedo decidir por la familia de Eiji."
+       },
+       {
+        "id": "n14",
+        "next": "n15",
+        "speaker": "reina",
+        "text": "Ni yo. Voy a contar todo ante quienes puedan investigarlo."
+       },
+       {
+        "id": "n15",
+        "next": "n16",
+        "speaker": "",
+        "text": "Reina mira el plato vacío. Esta vez no queda nada que revolver."
+       },
+       {
+        "id": "n16",
+        "next": "",
+        "speaker": "system",
+        "text": "VERDAD PRINCIPAL: intervención de Reina + tren retrasado + depósito irregular.",
+        "setFlag": "D06",
+        "requires": [
+         "D02",
+         "D03",
+         "D04",
+         "D05"
+        ]
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E06A_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E06B",
+     "title": "Una respuesta incompleta",
+     "phase": 3,
+     "type": "condicional",
+     "host": "",
+     "participants": [
+      "reina"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "n7_reina",
+     "conversation": {
+      "id": "N7_E06B",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "reina",
+        "text": "Vine porque quería ver el lugar tranquilo una vez más."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "¿Vas a seguir viniendo?"
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "reina",
+        "text": "No lo sé. Tengo que hablar con gente que debería haber escuchado hace tiempo."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "player",
+        "text": "¿Tiene que ver con la explosión?"
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "reina",
+        "text": "Sí. Pero no puedo contártelo en una barra."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "player",
+        "text": "Entonces espero que se lo digas a quienes corresponda."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "reina",
+        "text": "Eso voy a hacer."
+       },
+       {
+        "id": "n8",
+        "next": "",
+        "speaker": "",
+        "text": "Reina deja suficiente dinero para la cena y para una segunda que nunca pidió."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E06B_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E07",
+     "title": "El barrio sigue hablando",
+     "phase": 3,
+     "type": "ambiental",
+     "host": "",
+     "participants": [
+      "tomo",
+      "mika",
+      "haru",
+      "kaoru"
+     ],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N7_E07",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "tomo",
+        "text": "Dicen que mañana vuelve a sonar la campana del paso a nivel."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "mika",
+        "text": "Dicen tantas cosas que ya deberían cobrar entrada."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "haru",
+        "text": "Yo digo que habría que pintarla de rojo."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "kaoru",
+        "text": "Dejá la campana quieta."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "haru",
+        "text": "Era una propuesta estética."
+       },
+       {
+        "id": "n6",
+        "next": "n7",
+        "speaker": "tomo",
+        "text": "Yo tengo un nombre comercial para la estación: «Gran Reapertura de Kurose»."
+       },
+       {
+        "id": "n7",
+        "next": "n8",
+        "speaker": "mika",
+        "text": "Suena a supermercado."
+       },
+       {
+        "id": "n8",
+        "next": "n9",
+        "speaker": "tomo",
+        "text": "Estoy abierto a inversiones."
+       },
+       {
+        "id": "n9",
+        "next": "",
+        "speaker": "",
+        "text": "Se ríen un momento. No es que hayan olvidado lo sucedido."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E07_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E08C",
+     "title": "Final: la cadena completa",
+     "phase": 4,
+     "type": "final",
+     "host": "",
+     "participants": [],
+     "requires": [
+      "D02",
+      "D03",
+      "D04",
+      "D05"
+     ],
+     "requiresAny": [],
+     "group": "final",
+     "conversation": {
+      "id": "N7_E08C",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "Ordenás la secuencia: una denuncia ignorada, una interrupción deliberada, un tren retrasado y un anexo usado como depósito."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Reina tomó una decisión que no tenía derecho a tomar. Otros habían permitido riesgos que tampoco debían existir."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "",
+        "text": "La verdad no convierte en inocente a quien intervino ni absuelve a quienes ignoraron los avisos."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "",
+        "text": "Entregás la cronología y las pruebas disponibles. Queda trabajo para la investigación oficial."
+       },
+       {
+        "id": "n5",
+        "next": "",
+        "speaker": "",
+        "text": "En el recibo de la última cena escribís «22:46» y, al lado, «ya no es una sola historia»."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E08C_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E08B",
+     "title": "Final: la historia equivocada",
+     "phase": 4,
+     "type": "final",
+     "host": "",
+     "participants": [],
+     "requires": [
+      "D01",
+      "D03"
+     ],
+     "requiresAny": [],
+     "group": "final",
+     "conversation": {
+      "id": "N7_E08B",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "Tenés suficientes notas para saber que la explicación pública dejó demasiadas cosas afuera."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Haru estaba allí, pero el bolso no explica la explosión. Y la estación no estaba vacía."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "",
+        "text": "Entregás copias de las imágenes, los horarios y los testimonios que tenés permiso de compartir."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "",
+        "text": "No alcanza para reconstruir todo, pero alcanza para discutir una acusación que parecía cerrada."
+       },
+       {
+        "id": "n5",
+        "next": "",
+        "speaker": "",
+        "text": "El aviso de recompensa sigue en la puerta. Esta noche no pensás en él."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E08B_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E08A",
+     "title": "Final: sin respuestas",
+     "phase": 4,
+     "type": "final",
+     "host": "",
+     "participants": [],
+     "requires": [],
+     "requiresAny": [],
+     "group": "final",
+     "conversation": {
+      "id": "N7_E08A",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "Cerrás la libreta. Algunas fechas están anotadas dos veces; las demás terminan en preguntas."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "player",
+        "text": "Hubo una explosión, un sospechoso y muchas cosas que nadie quiso decir."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "",
+        "text": "Tal vez la investigación avance sin vos. Tal vez algunas conversaciones nunca salgan de esta barra."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "",
+        "text": "Guardás el aviso de recompensa sin completar ninguna solicitud."
+       },
+       {
+        "id": "n5",
+        "next": "",
+        "speaker": "",
+        "text": "El restaurante vuelve a quedar en silencio. Mañana habrá trenes otra vez."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E08A_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    },
+    {
+     "id": "N7_E09",
+     "title": "El último servicio",
+     "phase": 5,
+     "type": "principal",
+     "host": "",
+     "participants": [],
+     "requires": [],
+     "requiresAny": [],
+     "group": "",
+     "conversation": {
+      "id": "N7_E09",
+      "owner": "",
+      "nodes": [
+       {
+        "id": "n1",
+        "next": "n2",
+        "speaker": "",
+        "text": "Apagás la televisión y lavás el último bol."
+       },
+       {
+        "id": "n2",
+        "next": "n3",
+        "speaker": "",
+        "text": "Desde la calle llega el roce de una bicicleta; después, el silencio de la vía."
+       },
+       {
+        "id": "n3",
+        "next": "n4",
+        "speaker": "player",
+        "text": "Mañana voy a tener que comprar más huevos."
+       },
+       {
+        "id": "n4",
+        "next": "n5",
+        "speaker": "",
+        "text": "Guardás la libreta debajo del mostrador, al lado de los menús."
+       },
+       {
+        "id": "n5",
+        "next": "n6",
+        "speaker": "",
+        "text": "En la puerta del restaurante queda encendida una pequeña luz naranja."
+       },
+       {
+        "id": "n6",
+        "next": "",
+        "speaker": "system",
+        "text": "FIN — THE LAST SERVICE."
+       }
+      ]
+     },
+     "onGreat": {
+      "id": "N7_E09_excelente",
+      "owner": "",
+      "nodes": []
+     }
+    }
+   ]
+  }
+ ],
+ "clues": [
+  {
+   "id": "P01",
+   "text": "Explosión a las 22:46",
+   "kind": "pista"
+  },
+  {
+   "id": "P02",
+   "text": "Haru aparece con un bolso a las 22:28",
+   "kind": "pista"
+  },
+  {
+   "id": "P03",
+   "text": "Tomo vio a Haru fuera después de las 22:40",
+   "kind": "pista"
+  },
+  {
+   "id": "P04",
+   "text": "El tren estaba retrasado y seguía allí a las 22:43",
+   "kind": "pista"
+  },
+  {
+   "id": "P05",
+   "text": "Reina se guiaba por el horario regular de 22:30",
+   "kind": "pista"
+  },
+  {
+   "id": "P06",
+   "text": "El bolso contenía una placa histórica",
+   "kind": "pista"
+  },
+  {
+   "id": "P07",
+   "text": "Acceso lateral no equivale al recinto técnico",
+   "kind": "pista"
+  },
+  {
+   "id": "P08",
+   "text": "La zona de daño principal es el anexo de servicio",
+   "kind": "pista"
+  },
+  {
+   "id": "P09",
+   "text": "Había cajas con avisos en zona no habilitada",
+   "kind": "pista"
+  },
+  {
+   "id": "P10",
+   "text": "Existían advertencias de seguridad previas",
+   "kind": "pista"
+  },
+  {
+   "id": "P11",
+   "text": "La empresa admite almacenamiento inadecuado",
+   "kind": "pista"
+  },
+  {
+   "id": "P12",
+   "text": "Reina envió denuncias a Kaoru antes del incidente",
+   "kind": "pista"
+  },
+  {
+   "id": "P13",
+   "text": "Reina quería forzar una interrupción",
+   "kind": "pista"
+  },
+  {
+   "id": "D01",
+   "text": "Haru ocultaba un acto distinto al sabotaje",
+   "kind": "deduccion"
+  },
+  {
+   "id": "D02",
+   "text": "La estación no estaba vacía pese al plan de horario",
+   "kind": "deduccion"
+  },
+  {
+   "id": "D03",
+   "text": "El punto clave es el anexo, no el andén",
+   "kind": "deduccion"
+  },
+  {
+   "id": "D04",
+   "text": "Había advertencias y motivo para forzar un cierre",
+   "kind": "deduccion"
+  },
+  {
+   "id": "D05",
+   "text": "Hipótesis: Reina intervino el anexo",
+   "kind": "deduccion"
+  },
+  {
+   "id": "D06",
+   "text": "Cadena de responsabilidad y causa",
+   "kind": "deduccion"
+  }
+ ]
+}

@@ -1,27 +1,32 @@
 # The Last Service: cómo cargar contenido
 
-Todo el contenido está en `Assets/_Game/Resources/Data/`. Se edita con cualquier editor de texto; no hace falta tocar código.
+Todo el contenido está en `Assets/_Game/Resources/Data/`.
 
-| Archivo | Qué tiene |
-|---|---|
-| `cooking.json` | Ingredientes, especias, platos (ingredientes en orden + especias que combinan) y reglas de confianza |
-| `characters.json` | Personajes: nombre, color provisional, especia favorita y especia que odia |
-| `dialogue.json` | Todas las conversaciones |
-| `night_01.json` | Quién se sienta en la barra y en la mesa esa noche, y qué conversaciones usan |
+| Archivo | Qué tiene | Cómo se edita |
+|---|---|---|
+| `story.json` | Las 7 noches: escenas, líneas, elecciones, pistas, pedidos | **Se genera desde el Excel del guion** (ver abajo). No editar a mano. |
+| `cooking.json` | Ingredientes, especias, platos (orden de ingredientes + especia que combina) y reglas de confianza | A mano |
+| `characters.json` | Personajes: nombre, color provisional, especia favorita y la que odia | A mano |
 
-## Conversaciones
-Una conversación es una lista de nodos. Empieza en el primero.
-- `speaker`: id de personaje, `"player"` (el protagonista) o `""` (narración).
-- `next`: id del siguiente nodo. Vacío = termina.
-- `choices`: respuestas. Cada una tiene `text`, `next`, y opcionalmente:
-  - `trust`: suma/resta confianza (al dueño de la conversación, o a `target`).
-  - `minTrust`: solo aparece si la confianza es al menos ese número.
-  - `requireFlag` / `setFlag`: pistas o eventos.
-- `order`: id de plato. Al terminar la conversación se abre la cocina.
-- `setFlag`: marca que se vio ese nodo (sirve para pistas).
+## Regenerar story.json desde el Excel
+```
+pip install openpyxl
+python Tools/convertir_guion.py "ruta/al/The_Last_Service_Guion_7_Noches.xlsx"
+```
+El Excel tiene que mantener las mismas columnas (Escena, Voz, Diálogo, Orden, Bloque, Momento, Tipo, Activación, Condición, Pista...).
+Lo que el Excel describe en prosa está definido al principio de `Tools/convertir_guion.py`:
+- `ORDERS`: en qué línea de cada escena se cocina y qué plato.
+- `DEDUCTIONS`: qué pistas hacen falta para cada deducción.
+- `SCENES`: condiciones de escenas condicionales y de los finales.
 
-## Reacciones a la comida
-Si existe `<personaje>_reaction_great`, `_good` o `_bad`, se usa después de servir. Si no existe, aparece una línea genérica.
+## Cómo se juega cada tipo de escena
+- **Principal**: se reproduce sola al empezar su momento.
+- **Opcional**: el personaje aparece en la barra; si no lo atendés antes de terminar el momento (Tab), te la perdés.
+- **Ambiental**: el grupo aparece en la mesa; E para escuchar.
+- **Condicional / Final variable**: se reproduce sola solo si se cumplen sus pistas o deducciones.
+- **Sistema** con Pista (P01, D02...): se anota en la libreta (L). Las líneas de deducción solo aparecen si ya tenés las pistas necesarias.
+- `{nombre}` en cualquier línea se reemplaza por el nombre que eligió el jugador.
 
 ## Confianza por comida
-Plato correcto +1 · especia que combina con el plato +1 · especia favorita del cliente +2 · especia que odia −2 (y la reacción es mala). Con 3 o más, la reacción es "great". Los números se cambian en `cooking.json` → `trust`.
+Plato correcto +1 · especia que combina con el plato +1 · especia favorita del cliente +2 · especia que odia −2.
+Con 3 o más, "le encantó". Si la favorita es `ninguna`, le gusta sin especias (Reina). Los números se cambian en `cooking.json`.

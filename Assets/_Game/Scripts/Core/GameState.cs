@@ -25,6 +25,23 @@ namespace LastService
             Changed?.Invoke();
         }
 
+        public string PlayerName { get; set; } = "";
+
+        /// <summary>True si están todos los flags de "all" y, si "any" no está vacío, al menos uno de "any".</summary>
+        public bool Meets(string[] all, string[] any)
+        {
+            if (all != null)
+                foreach (var f in all)
+                    if (!string.IsNullOrEmpty(f) && !flags.Contains(f)) return false;
+            if (any != null && any.Length > 0)
+            {
+                foreach (var f in any)
+                    if (flags.Contains(f)) return true;
+                return false;
+            }
+            return true;
+        }
+
         public bool HasFlag(string flag) => !string.IsNullOrEmpty(flag) && flags.Contains(flag);
 
         public void SetFlag(string flag)

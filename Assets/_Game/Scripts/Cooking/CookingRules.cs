@@ -25,6 +25,8 @@ namespace LastService
     /// </summary>
     public static class CookingRules
     {
+        public const string NoSpice = "ninguna";
+
         public static CookingResult Evaluate(DishDef dish, IReadOnlyList<string> steps, string spiceId,
             CharacterDef customer, TrustRules rules)
         {
@@ -41,7 +43,8 @@ namespace LastService
 
             bool hasSpice = !string.IsNullOrEmpty(spiceId);
             r.pairedSpice = hasSpice && dish.pairsWith != null && Array.IndexOf(dish.pairsWith, spiceId) >= 0;
-            r.favoriteSpice = hasSpice && customer != null && spiceId == customer.favoriteSpice;
+            // "ninguna" = el cliente prefiere el plato sin especias
+            r.favoriteSpice = customer != null && (hasSpice ? spiceId == customer.favoriteSpice : customer.favoriteSpice == NoSpice);
             r.dislikedSpice = hasSpice && customer != null && spiceId == customer.dislikedSpice;
 
             int t = rules.correctDish;

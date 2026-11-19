@@ -5,11 +5,14 @@ using UnityEngine;
 namespace LastService
 {
     /// <summary>
-    /// Recorre una conversación (lista de nodos). Aplica confianza y flags de las respuestas,
-    /// filtra respuestas por confianza mínima / flags, y al terminar devuelve el plato pedido (si hubo).
+    /// Recorre una conversación (lista de nodos). Aplica confianza y flags, salta líneas cuyos
+    /// requisitos no se cumplen y, si una línea tiene "order", pausa para cocinar y después sigue.
     /// </summary>
     public class DialogueRunner
     {
+        /// <summary>(plato, continuar). Se llama cuando una línea con pedido termina.</summary>
+        public event Action<string, Action> OrderRequested;
+
         readonly GameDatabase db;
         readonly GameState state;
         readonly DialogueView view;
@@ -18,8 +21,10 @@ namespace LastService
 
         ConversationDef conversation;
         NodeDef node;
-        string pendingOrder;
-        Action<string> onFinished;
+        Action onFinished;
+
+        static readonly Color SystemColor = new Color(0.95f, 0.78f, 0.35f);
+        static readonly Color NarratorColor = new Color(0.78f, 0.76f, 0.82f);
 
         public bool IsRunning => conversation != null;
 
@@ -32,24 +37,53 @@ namespace LastService
             view.ChoicePressed += OnChoice;
         }
 
-        public void Play(ConversationDef conv, Action<string> finished)
+        public void Play(ConversationDef conv, Action finished)
         {
             if (conv == null || conv.nodes == null || conv.nodes.Length == 0)
             {
-                finished?.Invoke(null);
+                finished?.Invoke();
                 return;
             }
             conversation = conv;
             onFinished = finished;
-            pendingOrder = null;
+            Show(conv.nodes[0]);
+        }
+
+        /// <summary>Intercala otra conversación en medio de la actual (p. ej. reacción a la comida) y luego sigue.</summary>
+        public void Interject(ConversationDef conv, Action after)
+        {
+            if (conversation == null || conv == null || conv.nodes == null || conv.nodes.Length == 0)
+            {
+                after?.Invoke();
+                return;
+            }
+            var savedConversation = conversation;
+            var savedNode = node;
+            var savedFinished = onFinished;
+            conversation = conv;
+            onFinished = () =>
+            {
+                conversation = savedConversation;
+                node = savedNode;
+                onFinished = savedFinished;
+                after?.Invoke();
+            };
             Show(conv.nodes[0]);
         }
 
         void Show(NodeDef n)
         {
+            // Saltar líneas cuyos requisitos no se cumplen (p. ej. deducciones sin las pistas necesarias).
+            int guard = 0;
+            while (n != null && !state.Meets(n.requires, n.requiresAny) && guard++ < 500)
+            {
+                if (string.IsNullOrEmpty(n.next)) { End(); return; }
+                n = Find(n.next);
+            }
+            if (n == null) { End(); return; }
+
             node = n;
             state.SetFlag(n.setFlag);
-            if (!string.IsNullOrEmpty(n.order)) pendingOrder = n.order;
 
             visibleChoices.Clear();
             choiceLabels.Clear();
@@ -58,24 +92,39 @@ namespace LastService
                     if (IsAvailable(choice))
                     {
                         visibleChoices.Add(choice);
-                        choiceLabels.Add(choice.text);
+                        choiceLabels.Add(Format(choice.text));
                     }
 
-            ResolveSpeaker(n.speaker, out var speakerName, out var color);
-            view.Show(speakerName, color, n.text, choiceLabels);
+            ResolveSpeaker(n.speaker, out var speakerName, out var color, out var body);
+            view.Show(speakerName, color, Format(n.text), choiceLabels, body);
         }
 
-        void ResolveSpeaker(string speakerId, out string speakerName, out Color color)
+        string Format(string text)
         {
+            if (string.IsNullOrEmpty(text)) return text;
+            return text.Replace("{nombre}", state.PlayerName);
+        }
+
+        void ResolveSpeaker(string speakerId, out string speakerName, out Color color, out Color? body)
+        {
+            body = null;
             if (string.IsNullOrEmpty(speakerId))
             {
                 speakerName = "";
                 color = Color.gray;
+                body = NarratorColor;
+                return;
+            }
+            if (speakerId == "system")
+            {
+                speakerName = "";
+                color = SystemColor;
+                body = SystemColor;
                 return;
             }
             if (speakerId == "player")
             {
-                speakerName = "Tú";
+                speakerName = string.IsNullOrEmpty(state.PlayerName) ? "Vos" : state.PlayerName;
                 color = UIKit.Hex("#F2C14E");
                 return;
             }
@@ -96,7 +145,7 @@ namespace LastService
         void OnContinue()
         {
             if (conversation == null) return;
-            GoTo(node.next);
+            ContinueTo(node.next);
         }
 
         void OnChoice(int index)
@@ -105,36 +154,44 @@ namespace LastService
             var choice = visibleChoices[index];
             state.AddTrust(TargetOf(choice), choice.trust);
             state.SetFlag(choice.setFlag);
-            GoTo(choice.next);
+            ContinueTo(choice.next);
+        }
+
+        void ContinueTo(string nextId)
+        {
+            if (!string.IsNullOrEmpty(node.order) && OrderRequested != null)
+            {
+                var order = node.order;
+                view.Hide();
+                OrderRequested(order, () => GoTo(nextId));
+                return;
+            }
+            GoTo(nextId);
+        }
+
+        NodeDef Find(string id)
+        {
+            foreach (var n in conversation.nodes)
+                if (n.id == id) return n;
+            Debug.LogWarning($"[Diálogo] '{conversation.id}': no existe el nodo '{id}'");
+            return null;
         }
 
         void GoTo(string nodeId)
         {
-            if (string.IsNullOrEmpty(nodeId))
-            {
-                End();
-                return;
-            }
-            foreach (var n in conversation.nodes)
-                if (n.id == nodeId)
-                {
-                    Show(n);
-                    return;
-                }
-            Debug.LogWarning($"[Diálogo] '{conversation.id}': no existe el nodo '{nodeId}'");
-            End();
+            if (conversation == null) return;
+            if (string.IsNullOrEmpty(nodeId)) { End(); return; }
+            Show(Find(nodeId));
         }
 
         void End()
         {
             var callback = onFinished;
-            var order = pendingOrder;
             conversation = null;
             node = null;
             onFinished = null;
-            pendingOrder = null;
             view.Hide();
-            callback?.Invoke(order);
+            callback?.Invoke();
         }
     }
 }
