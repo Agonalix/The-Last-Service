@@ -1,0 +1,11 @@
+{
+  "night": 1,
+  "title": "Noche 1 (prueba de mecánicas)",
+  "counter": [
+    { "character": "cliente_a", "conversation": "cliente_a_intro", "afterServed": "cliente_a_after" },
+    { "character": "cliente_b", "conversation": "cliente_b_intro", "afterServed": "cliente_b_after" }
+  ],
+  "tables": [
+    { "a": "cliente_c", "b": "cliente_d", "listen": "mesa_cd_escuchar", "interact": "mesa_cd_intervenir" }
+  ]
+}

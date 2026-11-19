@@ -1,0 +1,29 @@
+{
+  "ingredients": [
+    { "id": "arroz",   "name": "Arroz",        "color": "#F3EEDF" },
+    { "id": "fideos",  "name": "Fideos",       "color": "#E9C46A" },
+    { "id": "caldo",   "name": "Caldo dashi",  "color": "#C98A4B" },
+    { "id": "huevo",   "name": "Huevo",        "color": "#F4A259" },
+    { "id": "pescado", "name": "Pescado",      "color": "#8EC1D6" }
+  ],
+  "spices": [
+    { "id": "pimenton",  "name": "Pimentón ahumado", "color": "#D0553B" },
+    { "id": "provenzal", "name": "Provenzal",        "color": "#7FB069" },
+    { "id": "oregano",   "name": "Orégano",          "color": "#A3B55A" },
+    { "id": "sesamo",    "name": "Sésamo tostado",   "color": "#D9B26F" }
+  ],
+  "dishes": [
+    { "id": "ramen",      "name": "Ramen de la casa",   "steps": ["caldo", "fideos", "huevo"],   "pairsWith": ["pimenton"] },
+    { "id": "onigiri",    "name": "Onigiri de pescado", "steps": ["arroz", "pescado"],           "pairsWith": ["sesamo"] },
+    { "id": "tamago_don", "name": "Tamago don",         "steps": ["arroz", "huevo", "caldo"],    "pairsWith": ["provenzal"] },
+    { "id": "ochazuke",   "name": "Ochazuke",           "steps": ["arroz", "pescado", "caldo"],  "pairsWith": ["oregano"] }
+  ],
+  "trust": {
+    "correctDish": 1,
+    "pairedSpice": 1,
+    "favoriteSpice": 2,
+    "dislikedSpice": -2,
+    "wrongDish": 0,
+    "greatThreshold": 3
+  }
+}

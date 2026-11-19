@@ -1,0 +1,88 @@
+{
+  "conversations": [
+    {
+      "id": "cliente_a_intro",
+      "owner": "cliente_a",
+      "nodes": [
+        { "id": "n1", "speaker": "cliente_a", "text": "(Provisional) Buenas noches. ¿Todavía está abierta la cocina?",
+          "choices": [
+            { "text": "Para vos, siempre.", "next": "n2", "trust": 1 },
+            { "text": "Por poco. ¿Qué te sirvo?", "next": "n2" }
+          ] },
+        { "id": "n2", "speaker": "cliente_a", "text": "(Provisional) Quiero algo con caldo. Un ramen... y si tiene algo ahumado, mejor.", "order": "ramen" }
+      ]
+    },
+    {
+      "id": "cliente_a_reaction_great",
+      "owner": "cliente_a",
+      "nodes": [
+        { "id": "n1", "speaker": "cliente_a", "text": "(Provisional) Esto está increíble. Hacía mucho que no comía algo así... ¿Te puedo contar algo?", "next": "n2", "setFlag": "cliente_a_se_abrio" },
+        { "id": "n2", "speaker": "player", "text": "(Provisional) Claro.", "next": "n3" },
+        { "id": "n3", "speaker": "cliente_a", "text": "(Provisional) [Acá va la información que solo aparece si la comida estuvo excelente.]" }
+      ]
+    },
+    {
+      "id": "cliente_a_reaction_good",
+      "owner": "cliente_a",
+      "nodes": [ { "id": "n1", "speaker": "cliente_a", "text": "(Provisional) Gracias. Estaba rico." } ]
+    },
+    {
+      "id": "cliente_a_reaction_bad",
+      "owner": "cliente_a",
+      "nodes": [ { "id": "n1", "speaker": "cliente_a", "text": "(Provisional) Mmm... esto no es lo que pedí." } ]
+    },
+    {
+      "id": "cliente_a_after",
+      "owner": "cliente_a",
+      "nodes": [
+        { "id": "n1", "speaker": "cliente_a", "text": "(Provisional) ¿Necesitás algo?",
+          "choices": [
+            { "text": "Preguntar por la otra noche (requiere confianza 3)", "next": "n2", "minTrust": 3 },
+            { "text": "Nada, que la disfrutes.", "next": "" }
+          ] },
+        { "id": "n2", "speaker": "cliente_a", "text": "(Provisional) [Respuesta que solo aparece con confianza 3 o más.]", "setFlag": "pista_otra_noche" }
+      ]
+    },
+    {
+      "id": "cliente_b_intro",
+      "owner": "cliente_b",
+      "nodes": [
+        { "id": "n1", "speaker": "cliente_b", "text": "(Provisional) Qué noche larga. Algo simple, con arroz y huevo.",
+          "choices": [
+            { "text": "Un tamago don, entonces.", "next": "n3" },
+            { "text": "¿Día difícil?", "next": "n2", "trust": 1 }
+          ] },
+        { "id": "n2", "speaker": "cliente_b", "text": "(Provisional) Algo así. En mi casa le poníamos orégano a todo, ¿sabés?", "next": "n3", "setFlag": "pista_b_oregano" },
+        { "id": "n3", "speaker": "cliente_b", "text": "(Provisional) Un tamago don, por favor.", "order": "tamago_don" }
+      ]
+    },
+    {
+      "id": "cliente_b_after",
+      "owner": "cliente_b",
+      "nodes": [ { "id": "n1", "speaker": "cliente_b", "text": "(Provisional) Gracias por la comida." } ]
+    },
+    {
+      "id": "mesa_cd_escuchar",
+      "owner": "cliente_c",
+      "nodes": [
+        { "id": "n1", "speaker": "cliente_c", "text": "(Provisional) ¿Viste lo que pasó el martes?", "next": "n2" },
+        { "id": "n2", "speaker": "cliente_d", "text": "(Provisional) Shh. No tan fuerte.", "next": "n3" },
+        { "id": "n3", "speaker": "cliente_c", "text": "(Provisional) Nadie nos está escuchando.", "next": "n4" },
+        { "id": "n4", "speaker": "cliente_d", "text": "(Provisional) El cocinero siempre escucha.", "setFlag": "escucho_mesa_cd" }
+      ]
+    },
+    {
+      "id": "mesa_cd_intervenir",
+      "owner": "cliente_c",
+      "nodes": [
+        { "id": "n1", "speaker": "", "text": "(Provisional) Te acercás a la mesa.",
+          "choices": [
+            { "text": "\"¿Les traigo algo más?\"", "next": "r1" },
+            { "text": "\"Perdón, no pude evitar escuchar...\"", "next": "r2", "trust": -1, "target": "cliente_d" }
+          ] },
+        { "id": "r1", "speaker": "cliente_c", "text": "(Provisional) No, gracias. Todo bien." },
+        { "id": "r2", "speaker": "cliente_d", "text": "(Provisional) ...Entonces escuchaste. Mejor olvidalo.", "setFlag": "mesa_cd_sospecha" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.UI;
+
+namespace LastService
+{
+    /// <summary>Caja de diálogo provisional: nombre, texto con efecto máquina de escribir y botones de respuesta.</summary>
+    public class DialogueView : MonoBehaviour
+    {
+        public event Action ContinuePressed;
+        public event Action<int> ChoicePressed;
+
+        public float charsPerSecond = 50f;
+
+        RectTransform root;
+        RectTransform choicesRoot;
+        Text nameText;
+        Text bodyText;
+        Text hintText;
+        readonly List<Button> choiceButtons = new List<Button>();
+
+        string fullText = "";
+        float visibleChars;
+        bool typing;
+        int choiceCount;
+        int shownFrame = -1;
+
+        public bool IsVisible => root != null && root.gameObject.activeSelf;
+
+        public void Build(RectTransform canvas)
+        {
+            root = UIKit.Create("Dialogo", canvas).Stretch(new Vector2(0.08f, 0.03f), new Vector2(0.92f, 0.32f));
+            var bg = root.gameObject.AddComponent<Image>();
+            bg.color = new Color(0.07f, 0.06f, 0.09f, 0.94f);
+            var clickArea = root.gameObject.AddComponent<Button>();
+            clickArea.targetGraphic = bg;
+            clickArea.transition = Selectable.Transition.None;
+            clickArea.onClick.AddListener(OnContinueInput);
+
+            nameText = UIKit.MakeLabel("Nombre", root, "", 34, TextAnchor.UpperLeft, Color.white);
+            nameText.fontStyle = FontStyle.Bold;
+            nameText.rectTransform.Stretch(new Vector2(0, 1), new Vector2(1, 1), new Vector2(36, -62), new Vector2(-36, -14));
+
+            bodyText = UIKit.MakeLabel("Texto", root, "", 32, TextAnchor.UpperLeft, new Color(0.93f, 0.91f, 0.87f));
+            bodyText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(36, 40), new Vector2(-36, -70));
+
+            hintText = UIKit.MakeLabel("Ayuda", root, "", 20, TextAnchor.LowerRight, new Color(1, 1, 1, 0.45f));
+            hintText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(36, 12), new Vector2(-24, -12));
+
+            choicesRoot = UIKit.Create("Respuestas", canvas).Stretch(new Vector2(0.5f, 0.34f), new Vector2(0.92f, 0.8f));
+            var layout = choicesRoot.gameObject.AddComponent<VerticalLayoutGroup>();
+            layout.childAlignment = TextAnchor.LowerRight;
+            layout.spacing = 12;
+            layout.childControlWidth = true;
+            layout.childControlHeight = true;
+            layout.childForceExpandWidth = true;
+            layout.childForceExpandHeight = false;
+
+            Hide();
+        }
+
+        public void Show(string speakerName, Color nameColor, string text, IReadOnlyList<string> choices)
+        {
+            root.gameObject.SetActive(true);
+            choicesRoot.gameObject.SetActive(true);
+            nameText.text = speakerName ?? "";
+            nameText.color = nameColor;
+            fullText = text ?? "";
+            visibleChars = 0;
+            typing = fullText.Length > 0;
+            bodyText.text = "";
+            shownFrame = Time.frameCount;
+
+            choiceCount = choices?.Count ?? 0;
+            while (choiceButtons.Count < choiceCount)
+            {
+                int index = choiceButtons.Count;
+                var b = UIKit.MakeButton($"Respuesta{index + 1}", choicesRoot, "", new Color(0.22f, 0.17f, 0.24f, 0.96f),
+                    Color.white, () => OnChoiceInput(index), 28);
+                var le = b.gameObject.AddComponent<LayoutElement>();
+                le.preferredHeight = 62;
+                UIKit.LabelOf(b).alignment = TextAnchor.MiddleLeft;
+                choiceButtons.Add(b);
+            }
+            for (int i = 0; i < choiceButtons.Count; i++)
+            {
+                bool used = i < choiceCount;
+                if (used) UIKit.LabelOf(choiceButtons[i]).text = $"  {i + 1}.  {choices[i]}";
+                choiceButtons[i].gameObject.SetActive(false); // aparecen al terminar de escribirse el texto
+            }
+            if (!typing) FinishTyping();
+            else hintText.text = "";
+        }
+
+        public void Hide()
+        {
+            root.gameObject.SetActive(false);
+            choicesRoot.gameObject.SetActive(false);
+        }
+
+        void Update()
+        {
+            if (!IsVisible) return;
+
+            if (typing)
+            {
+                visibleChars += charsPerSecond * Time.unscaledDeltaTime;
+                int n = Mathf.Min(fullText.Length, Mathf.FloorToInt(visibleChars));
+                bodyText.text = fullText.Substring(0, n);
+                if (n >= fullText.Length) FinishTyping();
+            }
+
+            if (Time.frameCount == shownFrame) return; // evita que la tecla que abrió el diálogo lo avance
+            var kb = Keyboard.current;
+            if (kb == null) return;
+
+            if (kb.spaceKey.wasPressedThisFrame || kb.enterKey.wasPressedThisFrame || kb.eKey.wasPressedThisFrame)
+                OnContinueInput();
+
+            if (!typing)
+                for (int i = 0; i < choiceCount && i < 9; i++)
+                    if (kb[(Key)((int)Key.Digit1 + i)].wasPressedThisFrame || kb[(Key)((int)Key.Numpad1 + i)].wasPressedThisFrame)
+                    {
+                        OnChoiceInput(i);
+                        break;
+                    }
+        }
+
+        void FinishTyping()
+        {
+            typing = false;
+            bodyText.text = fullText;
+            for (int i = 0; i < choiceButtons.Count; i++)
+                choiceButtons[i].gameObject.SetActive(i < choiceCount);
+            hintText.text = choiceCount > 0 ? "Elegí una respuesta (1-" + choiceCount + " o clic)" : "Espacio / clic para seguir";
+        }
+
+        void OnContinueInput()
+        {
+            if (!IsVisible || Time.frameCount == shownFrame) return;
+            if (typing) { FinishTyping(); return; }
+            if (choiceCount == 0) ContinuePressed?.Invoke();
+        }
+
+        void OnChoiceInput(int index)
+        {
+            if (!IsVisible || typing || index >= choiceCount) return;
+            ChoicePressed?.Invoke(index);
+        }
+    }
+}
