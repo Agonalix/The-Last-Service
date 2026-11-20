@@ -30,8 +30,11 @@ namespace LastService
 
         // Fondo: env_back (pared, ventana, banquetas) detrás, env_front (barra) delante; personajes en el medio.
         const float ArtWidthPx = 1672f, ArtHeightPx = 941f, WorldHeight = 10f;
-        static readonly float[] StoolPx = { 337f, 645f, 955f, 1265f, 1530f };
-        const float CharTopPx = 360f, CharBottomPx = 700f, CharWidthPx = 140f;
+        static readonly float[] StoolPx = { 316f, 550f, 784f, 1028f, 1274f, 1500f };
+        const float CharTopPx = 360f, CharBottomPx = 700f, CharWidthPx = 140f;   // rectángulo provisional
+        const float PortraitBottomPx = 630f, PortraitHeightPx = 300f;           // retratos reales
+        static readonly Color Dimmed = new Color(0.72f, 0.72f, 0.72f, 1f);
+        readonly Dictionary<string, SpriteRenderer> bodiesById = new Dictionary<string, SpriteRenderer>();
 
         public GameDatabase Db { get; private set; }
         public GameState State { get; private set; }
@@ -212,8 +215,13 @@ namespace LastService
                 State.AddTrust(customer.id, result.trustDelta);
                 State.SetFlag($"plato_{customer.id}_{result.quality.ToString().ToLowerInvariant()}");
                 ShowToast(Describe(customer, result));
+                SetExpression(customer.id, result.quality == DishQuality.Great ? "happy"
+                    : result.quality == DishQuality.Bad ? "uncomfortable" : "neutral");
                 SetMode(GameMode.Dialogue);
+                // Las líneas "extra de comida" del guion requieren este flag.
                 if (result.quality == DishQuality.Great && currentScene != null)
+                    State.SetFlag("excelente_" + currentScene.id);
+                if (result.quality == DishQuality.Great && currentScene?.onGreat?.nodes != null && currentScene.onGreat.nodes.Length > 0)
                     dialogue.Interject(currentScene.onGreat, resume);
                 else
                     resume();
@@ -314,6 +322,7 @@ namespace LastService
         {
             foreach (var go in spawned) if (go != null) Destroy(go);
             spawned.Clear();
+            bodiesById.Clear();
             foreach (var l in labels) if (l.text != null) Destroy(l.text.gameObject);
             labels.Clear();
             spots.Clear();
@@ -387,16 +396,80 @@ namespace LastService
 
         SpriteRenderer SpawnBody(CharacterDef c, int stool)
         {
-            var top = PxToWorld(StoolPx[stool], CharTopPx);
-            var bottom = PxToWorld(StoolPx[stool], CharBottomPx);
-            float width = CharWidthPx / ArtHeightPx * WorldHeight;
-            var size = new Vector2(width, top.y - bottom.y);
-            var center = new Vector2(top.x, (top.y + bottom.y) * 0.5f);
-            // Provisional: rectángulo de color. Cuando haya retratos, se reemplaza el sprite acá.
-            var body = Shapes.Rect(c.name, world, center, size, GameDatabase.ParseColor(c.color, Color.gray), 5);
+            SpriteRenderer body;
+            float labelHeight;
+            var portrait = Portrait(c.id, "neutral");
+            if (portrait != null)
+            {
+                var go = new GameObject(c.name);
+                go.transform.SetParent(world, false);
+                body = go.AddComponent<SpriteRenderer>();
+                body.sprite = portrait;
+                body.sortingOrder = 5;
+                float h = PortraitHeightPx / ArtHeightPx * WorldHeight;
+                float scale = h / portrait.bounds.size.y;
+                go.transform.localScale = new Vector3(scale, scale, 1f);
+                var bottom = PxToWorld(StoolPx[stool], PortraitBottomPx);
+                go.transform.localPosition = new Vector2(bottom.x, bottom.y + h * 0.5f);
+                labelHeight = h * 0.5f + 0.1f;
+            }
+            else
+            {
+                // Sin retrato: rectángulo de color provisional.
+                var top = PxToWorld(StoolPx[stool], CharTopPx);
+                var bot = PxToWorld(StoolPx[stool], CharBottomPx);
+                float width = CharWidthPx / ArtHeightPx * WorldHeight;
+                var size = new Vector2(width, top.y - bot.y);
+                body = Shapes.Rect(c.name, world, new Vector2(top.x, (top.y + bot.y) * 0.5f), size,
+                    GameDatabase.ParseColor(c.color, Color.gray), 5);
+                labelHeight = size.y * 0.5f + 0.15f;
+            }
             spawned.Add(body.gameObject);
-            AddLabel(body.transform, size.y * 0.5f + 0.15f, c.name);
+            bodiesById[c.id] = body;
+            AddLabel(body.transform, labelHeight, c.name);
             return body;
+        }
+
+        // ---- Retratos y expresiones (Resources/Art/Characters/<id>_<expresión>.png) ----
+
+        readonly Dictionary<string, Sprite> portraitCache = new Dictionary<string, Sprite>();
+
+        Sprite Portrait(string characterId, string expression)
+        {
+            var key = characterId + "_" + (string.IsNullOrEmpty(expression) ? "neutral" : expression.ToLowerInvariant());
+            if (!portraitCache.TryGetValue(key, out var sprite))
+            {
+                sprite = Resources.Load<Sprite>("Art/Characters/" + key);
+                portraitCache[key] = sprite;
+            }
+            return sprite;
+        }
+
+        void SetExpression(string characterId, string expression)
+        {
+            if (!bodiesById.TryGetValue(characterId, out var body) || body == null) return;
+            var sprite = Portrait(characterId, expression);
+            if (sprite != null && body.sprite != Shapes.Square) body.sprite = sprite;
+        }
+
+        /// <summary>Mientras alguien habla, se ilumina quien habla y se atenúan los demás.</summary>
+        void OnLineShown(string speakerId, string expression)
+        {
+            // La expresión va a quien habla; si habla la protagonista o el narrador, al cliente de la escena.
+            if (!string.IsNullOrEmpty(expression))
+            {
+                var target = !string.IsNullOrEmpty(speakerId) && bodiesById.ContainsKey(speakerId)
+                    ? speakerId
+                    : currentScene != null ? FirstNonEmpty(currentScene.host, currentScene.participants) : null;
+                if (target != null) SetExpression(target, expression);
+            }
+            bool castSpeaks = !string.IsNullOrEmpty(speakerId) && bodiesById.ContainsKey(speakerId);
+            foreach (var kv in bodiesById)
+            {
+                if (kv.Value == null) continue;
+                if (kv.Value.sprite != Shapes.Square)
+                    kv.Value.color = !castSpeaks || kv.Key == speakerId ? Color.white : Dimmed;
+            }
         }
 
         void AddLabel(Transform target, float height, string text)
@@ -462,6 +535,7 @@ namespace LastService
             view.Build(canvasRect);
             dialogue = new DialogueRunner(Db, State, view);
             dialogue.OrderRequested += OnOrderRequested;
+            dialogue.LineShown += OnLineShown;
 
             cooking = go.AddComponent<CookingStation>();
             cooking.Build(canvasRect, Db);
@@ -470,12 +544,12 @@ namespace LastService
             toast.rectTransform.Stretch(new Vector2(0.2f, 0.8f), new Vector2(0.8f, 0.88f));
             toast.gameObject.AddComponent<Outline>().effectColor = new Color(0, 0, 0, 0.8f);
 
-            var notebookImage = UIKit.MakePanel("Libreta", canvasRect, new Color(0.96f, 0.93f, 0.85f, 0.98f));
+            var notebookImage = UIKit.MakeSkinnedPanel("Libreta", canvasRect, "paper", new Color(0.96f, 0.93f, 0.85f, 0.98f));
             notebookImage.raycastTarget = false; // no bloquea clics del diálogo
             notebook = notebookImage.gameObject;
             ((RectTransform)notebook.transform).Stretch(new Vector2(0.22f, 0.36f), new Vector2(0.78f, 0.92f));
             notebookText = UIKit.MakeLabel("Texto", notebook.transform, "", 22, TextAnchor.UpperLeft, new Color(0.12f, 0.1f, 0.1f));
-            notebookText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(22, 18), new Vector2(-22, -18));
+            notebookText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(56, 48), new Vector2(-56, -48));
             notebook.SetActive(false);
 
             card = go.AddComponent<CardScreen>();

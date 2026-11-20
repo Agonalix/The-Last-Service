@@ -45,7 +45,7 @@ namespace LastService
         {
             for (int i = 0; i < Bodies.Count; i++)
                 if (Bodies[i] != null)
-                    Bodies[i].color = on ? Color.Lerp(BaseColors[i], Color.white, 0.35f) : BaseColors[i];
+                    Bodies[i].color = on ? BaseColors[i] : BaseColors[i] * new Color(0.72f, 0.72f, 0.72f, 1f);
         }
     }
 }

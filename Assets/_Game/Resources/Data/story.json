@@ -30,43 +30,50 @@
         "id": "n2",
         "next": "n3",
         "speaker": "kaoru",
-        "text": "¿Siempre estuvo tan silenciosa esta calle?"
+        "text": "¿Siempre estuvo tan silenciosa esta calle?",
+        "expression": "sad"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "player",
-        "text": "Ayer tampoco se escuchaban los trenes."
+        "text": "Ayer tampoco se escuchaban los trenes.",
+        "expression": "neutral"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "kaoru",
-        "text": "Ayer todavía no sabíamos a quién faltaba buscar."
+        "text": "Ayer todavía no sabíamos a quién faltaba buscar.",
+        "expression": "sad"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
-        "text": "Dicen que hubo una víctima."
+        "text": "Dicen que hubo una víctima.",
+        "expression": "neutral"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "kaoru",
-        "text": "Eiji Morita. Revisaba instalaciones. Venía a veces a pedir arroz extra. Nunca dejaba un grano."
+        "text": "Eiji Morita. Revisaba instalaciones. Venía a veces a pedir arroz extra. Nunca dejaba un grano.",
+        "expression": "sad"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "Lo siento."
+        "text": "Lo siento.",
+        "expression": "sad"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "kaoru",
-        "text": "No me digas eso a mí. Mañana viene su familia."
+        "text": "No me digas eso a mí. Mañana viene su familia.",
+        "expression": "sad"
        },
        {
         "id": "n9",
@@ -78,25 +85,29 @@
         "id": "n10",
         "next": "n11",
         "speaker": "player",
-        "text": "¿A las diez cuarenta y seis?"
+        "text": "¿A las diez cuarenta y seis?",
+        "expression": "surprised"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "kaoru",
-        "text": "Es la hora que repiten todos. No significa que ya sepan qué pasó."
+        "text": "Es la hora que repiten todos. No significa que ya sepan qué pasó.",
+        "expression": "neutral"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "player",
-        "text": "¿Querés lo de siempre?"
+        "text": "¿Querés lo de siempre?",
+        "expression": "neutral"
        },
        {
         "id": "n13",
         "next": "n14",
         "speaker": "kaoru",
-        "text": "Sí. Y no escatimes con el caldo. Hoy necesito que sobre algo caliente."
+        "text": "Sí. Y no escatimes con el caldo. Hoy necesito que sobre algo caliente.",
+        "expression": "sad"
        },
        {
         "id": "n14",
@@ -132,94 +143,110 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "{nombre}, traigo novedades terribles: la bici sigue andando y mi jefe descubrió que existo."
+        "text": "{nombre}, traigo novedades terribles: la bici sigue andando y mi jefe descubrió que existo.",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿En qué orden pasaron esas dos tragedias?"
+        "text": "¿En qué orden pasaron esas dos tragedias?",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "tomo",
-        "text": "La segunda es peor. Ahora me puede asignar turnos."
+        "text": "La segunda es peor. Ahora me puede asignar turnos.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "tomo",
-        "text": "Anoche pedaleé de más porque la estación estaba cerrada. Yo seguí trabajando, como un héroe poco remunerado."
+        "text": "Anoche pedaleé de más porque la estación estaba cerrada. Yo seguí trabajando, como un héroe poco remunerado.",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
-        "text": "¿Estabas cerca cuando explotó?"
+        "text": "¿Estabas cerca cuando explotó?",
+        "expression": "neutral"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "tomo",
-        "text": "Cerca como para escuchar el ruido. Lejos como para seguir teniendo esta hermosa cara."
+        "text": "Cerca como para escuchar el ruido. Lejos como para seguir teniendo esta hermosa cara.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Qué se dice afuera?"
+        "text": "¿Qué se dice afuera?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "tomo",
-        "text": "Que fue gas, que fue una bomba, que fue una señal del fin de los tiempos. Mi tía vota por la última."
+        "text": "Que fue gas, que fue una bomba, que fue una señal del fin de los tiempos. Mi tía vota por la última.",
+        "expression": "happy"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "tomo",
         "text": "Quiero arroz con huevo. El huevo bien hecho: mi abogado me aconseja evitar riesgos.",
+        "expression": "happy",
         "order": "arroz_huevo"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "player",
-        "text": "¿Tenés abogado?"
+        "text": "¿Tenés abogado?",
+        "expression": "happy"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "tomo",
-        "text": "No, pero es importante parecer alguien con abogado."
+        "text": "No, pero es importante parecer alguien con abogado.",
+        "expression": "happy"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "tomo",
-        "text": "Hoy no tengo ganas de comer solo. ¿Puedo quedarme un rato?"
+        "text": "Esto está tan bueno que voy a dejar de quejarme por diez minutos. Récord personal.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N1_E02"
+        ]
        },
        {
         "id": "n13",
+        "next": "n14",
+        "speaker": "tomo",
+        "text": "Hoy no tengo ganas de comer solo. ¿Puedo quedarme un rato?",
+        "expression": "uncomfortable"
+       },
+       {
+        "id": "n14",
         "next": "",
         "speaker": "player",
-        "text": "La barra no cobra alquiler."
+        "text": "La barra no cobra alquiler.",
+        "expression": "happy"
        }
       ]
      },
      "onGreat": {
       "id": "N1_E02_excelente",
       "owner": "tomo",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "tomo",
-        "text": "Esto está tan bueno que voy a dejar de quejarme por diez minutos. Récord personal.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -242,94 +269,113 @@
         "id": "n1",
         "next": "n2",
         "speaker": "mika",
-        "text": "En la oficina hicieron una reunión de emergencia para decirnos que no entremos en pánico."
+        "text": "En la oficina hicieron una reunión de emergencia para decirnos que no entremos en pánico.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Funcionó?"
+        "text": "¿Funcionó?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "mika",
-        "text": "Terminamos buscando en internet cuánto mide un radio de explosión."
+        "text": "Terminamos buscando en internet cuánto mide un radio de explosión.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "mika",
         "text": "Una sopa de verduras, por favor. Algo que parezca una decisión responsable.",
+        "expression": "happy",
         "order": "sopa_verduras"
        },
        {
         "id": "n5",
         "next": "n6",
-        "speaker": "player",
-        "text": "¿Vos qué creés que pasó?"
+        "speaker": "mika",
+        "text": "Mirá vos. Una sopa que no me juzga.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N1_E03"
+        ]
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "mika",
-        "text": "Creo que treinta personas encontraron una forma de no hablar de sus trabajos durante un día."
+        "text": "Si en la oficina sirvieran esto, las reuniones de emergencia durarían la mitad.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N1_E03"
+        ]
        },
        {
         "id": "n7",
         "next": "n8",
-        "speaker": "mika",
-        "text": "También creo que alguien está mintiendo. Es imposible que todos hayan visto algo diferente."
+        "speaker": "player",
+        "text": "¿Vos qué creés que pasó?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
-        "speaker": "player",
-        "text": "A veces la gente recuerda distinto."
+        "speaker": "mika",
+        "text": "Creo que treinta personas encontraron una forma de no hablar de sus trabajos durante un día.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "mika",
-        "text": "Sí. Sobre todo cuando no quiere explicar por qué estaba en un lugar."
+        "text": "También creo que alguien está mintiendo. Es imposible que todos hayan visto algo diferente.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "player",
-        "text": "Eso sonó bastante específico."
+        "text": "A veces la gente recuerda distinto.",
+        "expression": "neutral"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "mika",
-        "text": "Soy una mujer profunda. Y necesito más sal."
+        "text": "Sí. Sobre todo cuando no quiere explicar por qué estaba en un lugar.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n12",
+        "next": "n13",
+        "speaker": "player",
+        "text": "Eso sonó bastante específico.",
+        "expression": "surprised"
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "mika",
+        "text": "Soy una mujer profunda. Y necesito más sal.",
+        "expression": "happy"
+       },
+       {
+        "id": "n14",
         "next": "",
         "speaker": "mika",
-        "text": "Hablando de cosas importantes, ¿te conté que Sota me regaló una planta de cumpleaños? Ya murió. La planta, aclaro."
+        "text": "Hablando de cosas importantes, ¿te conté que Sota me regaló una planta de cumpleaños? Ya murió. La planta, aclaro.",
+        "expression": "happy"
        }
       ]
      },
      "onGreat": {
       "id": "N1_E03_excelente",
       "owner": "mika",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "mika",
-        "text": "Mirá vos. Una sopa que no me juzga.",
-        "next": "x2"
-       },
-       {
-        "id": "x2",
-        "speaker": "mika",
-        "text": "Si en la oficina sirvieran esto, las reuniones de emergencia durarían la mitad.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -352,88 +398,103 @@
         "id": "n1",
         "next": "n2",
         "speaker": "haru",
-        "text": "¿Podés cerrar la cortina? Los fotógrafos están filmando hasta las palomas."
+        "text": "¿Podés cerrar la cortina? Los fotógrafos están filmando hasta las palomas.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Normalmente saludo primero."
+        "text": "Normalmente saludo primero.",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "Buenas noches. ¿Podés cerrar la cortina?"
+        "text": "Buenas noches. ¿Podés cerrar la cortina?",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Viniste de la estación?"
+        "text": "¿Viniste de la estación?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "haru",
-        "text": "Vivo acá. No hace falta inventarme una historia para estar en mi barrio."
+        "text": "Vivo acá. No hace falta inventarme una historia para estar en mi barrio.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "haru",
         "text": "Arroz con verduras. Si queda lindo, lo subo; si queda feo, digo que fue arte conceptual.",
+        "expression": "happy",
         "order": "arroz_verduras"
        },
        {
         "id": "n7",
         "next": "n8",
-        "speaker": "player",
-        "text": "¿Seguís pintando por la zona?"
+        "speaker": "haru",
+        "text": "Bueno. Esto lo subo. Sin filtro, que en mí ya es mucho decir.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N1_E04"
+        ]
        },
        {
         "id": "n8",
         "next": "n9",
-        "speaker": "haru",
-        "text": "Mientras no me cobren por mirar paredes, sí."
+        "speaker": "player",
+        "text": "¿Seguís pintando por la zona?",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "haru",
-        "text": "Van a demoler medio andén viejo. Como si lo anterior no hubiera existido."
+        "text": "Mientras no me cobren por mirar paredes, sí.",
+        "expression": "happy"
        },
        {
         "id": "n10",
         "next": "n11",
-        "speaker": "player",
-        "text": "¿El cartel de cerámica también?"
+        "speaker": "haru",
+        "text": "Van a demoler medio andén viejo. Como si lo anterior no hubiera existido.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n11",
         "next": "n12",
-        "speaker": "haru",
-        "text": "Si depende de esos tipos, mañana lo usan de escombro."
+        "speaker": "player",
+        "text": "¿El cartel de cerámica también?",
+        "expression": "neutral"
        },
        {
         "id": "n12",
+        "next": "n13",
+        "speaker": "haru",
+        "text": "Si depende de esos tipos, mañana lo usan de escombro.",
+        "expression": "uncomfortable"
+       },
+       {
+        "id": "n13",
         "next": "",
         "speaker": "haru",
-        "text": "No me mires así. Estoy enojado con la empresa, no con toda la humanidad."
+        "text": "No me mires así. Estoy enojado con la empresa, no con toda la humanidad.",
+        "expression": "uncomfortable"
        }
       ]
      },
      "onGreat": {
       "id": "N1_E04_excelente",
       "owner": "haru",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "haru",
-        "text": "Bueno. Esto lo subo. Sin filtro, que en mí ya es mucho decir.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -457,88 +518,112 @@
         "next": "n2",
         "speaker": "reina",
         "text": "Caldo con huevo. Poco condimento.",
+        "expression": "neutral",
         "order": "caldo_huevo"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Turno largo?"
+        "text": "¿Turno largo?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "reina",
-        "text": "No tengo turno. Nos dijeron que esperemos instrucciones."
+        "text": "No tengo turno. Nos dijeron que esperemos instrucciones.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Trabajás en la estación?"
+        "text": "¿Trabajás en la estación?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "reina",
-        "text": "Mantenimiento ferroviario. O trabajaba, según lo que decidan mañana."
+        "text": "Mantenimiento ferroviario. O trabajaba, según lo que decidan mañana.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "Dicen que explotó el andén."
+        "text": "Dicen que explotó el andén.",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "reina",
-        "text": "La gente dice «andén» cuando no sabe el nombre de las otras cosas."
+        "text": "La gente dice «andén» cuando no sabe el nombre de las otras cosas.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "player",
-        "text": "¿Y vos sabés dónde empezó?"
+        "text": "¿Y vos sabés dónde empezó?",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "reina",
-        "text": "No vi la investigación."
+        "text": "No vi la investigación.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "reina",
-        "text": "Los rumores no son pruebas. Y un horario publicado no garantiza que los trenes lo cumplan."
+        "text": "Los rumores no son pruebas. Y un horario publicado no garantiza que los trenes lo cumplan.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "player",
-        "text": "¿Tenés familia cerca?"
+        "text": "¿Tenés familia cerca?",
+        "expression": "neutral"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "reina",
-        "text": "Una hija. Me dejó un mensaje preguntando si puedo ir a su función escolar."
+        "text": "Una hija. Me dejó un mensaje preguntando si puedo ir a su función escolar.",
+        "expression": "sad"
        },
        {
         "id": "n13",
         "next": "n14",
         "speaker": "player",
-        "text": "¿Vas a ir?"
+        "text": "¿Vas a ir?",
+        "expression": "neutral"
        },
        {
         "id": "n14",
         "next": "n15",
         "speaker": "reina",
-        "text": "Hoy no sé ni qué voy a hacer mañana."
+        "text": "Hoy no sé ni qué voy a hacer mañana.",
+        "expression": "sad"
        },
        {
         "id": "n15",
+        "next": "n16",
+        "speaker": "reina",
+        "text": "Así. Justo así. Gracias por no improvisar.",
+        "expression": "neutral",
+        "requires": [
+         "excelente_N1_E05"
+        ]
+       },
+       {
+        "id": "n16",
         "next": "",
         "speaker": "",
         "text": "Reina revuelve el caldo hasta que deja de salir vapor."
@@ -548,14 +633,7 @@
      "onGreat": {
       "id": "N1_E05_excelente",
       "owner": "reina",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "reina",
-        "text": "Así. Justo así. Gracias por no improvisar.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -580,55 +658,64 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "Escuché que el tren explotó porque llevaba algo secreto."
+        "text": "Escuché que el tren explotó porque llevaba algo secreto.",
+        "expression": "neutral"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "mika",
-        "text": "¿Qué sería «algo secreto»?"
+        "text": "¿Qué sería «algo secreto»?",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "tomo",
-        "text": "Por eso es secreto."
+        "text": "Por eso es secreto.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "kaoru",
-        "text": "Antes este barrio se enteraba de los problemas por la señora de la verdulería."
+        "text": "Antes este barrio se enteraba de los problemas por la señora de la verdulería.",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "mika",
-        "text": "Ahora por tipos con foto de un lobo en redes sociales."
+        "text": "Ahora por tipos con foto de un lobo en redes sociales.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "tomo",
-        "text": "Mi foto es de un mapache."
+        "text": "Mi foto es de un mapache.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "kaoru",
-        "text": "No estaba hablando de vos."
+        "text": "No estaba hablando de vos.",
+        "expression": "happy"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "tomo",
-        "text": "Eso me tranquiliza y me ofende."
+        "text": "Eso me tranquiliza y me ofende.",
+        "expression": "happy"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "mika",
-        "text": "Lo único cierto es que hubo una persona que no volvió a casa."
+        "text": "Lo único cierto es que hubo una persona que no volvió a casa.",
+        "expression": "sad"
        },
        {
         "id": "n10",
@@ -670,25 +757,29 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Una recompensa..."
+        "text": "Una recompensa...",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "{nombre}, no conviertas una desgracia en una cacería de chismes."
+        "text": "{nombre}, no conviertas una desgracia en una cacería de chismes.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Escucho cosas acá todo el tiempo."
+        "text": "Escucho cosas acá todo el tiempo.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "Escuchar no es lo mismo que saber."
+        "text": "Escuchar no es lo mismo que saber.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
@@ -749,25 +840,29 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "La campera se parece a la de Haru."
+        "text": "La campera se parece a la de Haru.",
+        "expression": "surprised"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "Y a la de quinientas personas que compran ropa negra."
+        "text": "Y a la de quinientas personas que compran ropa negra.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "La cámara marca las 22:28."
+        "text": "La cámara marca las 22:28.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "Entonces sabemos que alguien entró a las 22:28. Nada más."
+        "text": "Entonces sabemos que alguien entró a las 22:28. Nada más.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
@@ -779,13 +874,15 @@
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "Haru se había peleado con ellos."
+        "text": "Haru se había peleado con ellos.",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "kaoru",
-        "text": "Pelearse con una empresa es casi una obligación barrial. No confundas eso con provocar una explosión."
+        "text": "Pelearse con una empresa es casi una obligación barrial. No confundas eso con provocar una explosión.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n9",
@@ -822,43 +919,50 @@
         "id": "n1",
         "next": "n2",
         "speaker": "haru",
-        "text": "Si vas a mostrarme la foto, hacelo antes de que pida."
+        "text": "Si vas a mostrarme la foto, hacelo antes de que pida.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Sos vos?"
+        "text": "¿Sos vos?",
+        "expression": "surprised"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "La silueta, sí. La cara pixelada podría ser cualquier imbécil con mi peinado."
+        "text": "La silueta, sí. La cara pixelada podría ser cualquier imbécil con mi peinado.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Qué llevabas en el bolso?"
+        "text": "¿Qué llevabas en el bolso?",
+        "expression": "uncomfortable"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "haru",
-        "text": "Cosas mías."
+        "text": "Cosas mías.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "Eso no ayuda."
+        "text": "Eso no ayuda.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "haru",
-        "text": "¿Me vas a detener entre el arroz y la cuenta?"
+        "text": "¿Me vas a detener entre el arroz y la cuenta?",
+        "expression": "happy"
        },
        {
         "id": "n8",
@@ -882,41 +986,57 @@
         "id": "n9",
         "next": "n10",
         "speaker": "haru",
-        "text": "Había ido a buscar algo que iban a tirar. No estaba planeando matar a nadie."
+        "text": "Había ido a buscar algo que iban a tirar. No estaba planeando matar a nadie.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "player",
-        "text": "¿Qué cosa?"
+        "text": "¿Qué cosa?",
+        "expression": "neutral"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "haru",
-        "text": "Algo que era del barrio. Todavía no puedo contarte lo demás."
+        "text": "Algo que era del barrio. Todavía no puedo contarte lo demás.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "haru",
-        "text": "Mi viejo va a ver esa imagen y va a decir que «siempre supo que iba a terminar así»."
+        "text": "Mi viejo va a ver esa imagen y va a decir que «siempre supo que iba a terminar así».",
+        "expression": "sad"
        },
        {
         "id": "n13",
         "next": "n14",
         "speaker": "player",
-        "text": "¿Querés comer acá o llevarte el plato?"
+        "text": "¿Querés comer acá o llevarte el plato?",
+        "expression": "neutral"
        },
        {
         "id": "n14",
         "next": "n15",
         "speaker": "haru",
         "text": "Acá. Si salgo corriendo, mañana la noticia es «el criminal huyó sin pagar».",
+        "expression": "happy",
         "order": "arroz_verduras"
        },
        {
         "id": "n15",
+        "next": "n16",
+        "speaker": "haru",
+        "text": "Esto está demasiado bueno para un prófugo. Me vas a arruinar la imagen.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N2_E02"
+        ]
+       },
+       {
+        "id": "n16",
         "next": "",
         "speaker": "",
         "text": "Por primera vez, Haru no revisa el teléfono mientras come."
@@ -926,14 +1046,7 @@
      "onGreat": {
       "id": "N2_E02_excelente",
       "owner": "haru",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "haru",
-        "text": "Esto está demasiado bueno para un prófugo. Me vas a arruinar la imagen.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -956,82 +1069,96 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "Traigo pruebas irrefutables. Mirá este gráfico que hice en una servilleta."
+        "text": "Traigo pruebas irrefutables. Mirá este gráfico que hice en una servilleta.",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Es un dibujo de una bicicleta."
+        "text": "Es un dibujo de una bicicleta.",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "tomo",
-        "text": "Es el mapa del complot. La bicicleta soy yo, que fui testigo indirecto de todo."
+        "text": "Es el mapa del complot. La bicicleta soy yo, que fui testigo indirecto de todo.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Viste a Haru?"
+        "text": "¿Viste a Haru?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "tomo",
-        "text": "Esa noche vi demasiadas espaldas con capucha. No apostaría mi bici por una."
+        "text": "Esa noche vi demasiadas espaldas con capucha. No apostaría mi bici por una.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "tomo",
-        "text": "Sí recuerdo que cerca de la estación seguía habiendo entregas después de la hora de cierre."
+        "text": "Sí recuerdo que cerca de la estación seguía habiendo entregas después de la hora de cierre.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿A qué hora?"
+        "text": "¿A qué hora?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "tomo",
-        "text": "Mi aplicación lo guarda. Si la encuentro entre cincuenta fotos de mi gato, te aviso."
+        "text": "Mi aplicación lo guarda. Si la encuentro entre cincuenta fotos de mi gato, te aviso.",
+        "expression": "happy"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "tomo",
-        "text": "¿Viste que alguien puso «sopa de misterio» en las reseñas de tu local?"
+        "text": "¿Viste que alguien puso «sopa de misterio» en las reseñas de tu local?",
+        "expression": "happy"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "player",
-        "text": "Fuiste vos."
+        "text": "Fuiste vos.",
+        "expression": "happy"
        },
        {
         "id": "n11",
-        "next": "",
+        "next": "n12",
         "speaker": "tomo",
         "text": "No puedo comentar una investigación en curso.",
+        "expression": "happy",
         "order": "arroz_huevo"
+       },
+       {
+        "id": "n12",
+        "next": "",
+        "speaker": "tomo",
+        "text": "Retiro lo de «sopa de misterio». Voy a poner «arroz de culto». Cinco estrellas.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N2_E03"
+        ]
        }
       ]
      },
      "onGreat": {
       "id": "N2_E03_excelente",
       "owner": "tomo",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "tomo",
-        "text": "Retiro lo de «sopa de misterio». Voy a poner «arroz de culto». Cinco estrellas.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -1054,82 +1181,96 @@
         "id": "n1",
         "next": "n2",
         "speaker": "mika",
-        "text": "Sota me preguntó si vi la noticia. Le dije que estaba ocupada."
+        "text": "Sota me preguntó si vi la noticia. Le dije que estaba ocupada.",
+        "expression": "sad"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Ocupada en qué?"
+        "text": "¿Ocupada en qué?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "mika",
-        "text": "En evitar que me pregunte otras cosas."
+        "text": "En evitar que me pregunte otras cosas.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "mika",
-        "text": "Me ofrecieron un puesto en Nagoya. Mejor sueldo, peor distancia."
+        "text": "Me ofrecieron un puesto en Nagoya. Mejor sueldo, peor distancia.",
+        "expression": "sad"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
-        "text": "¿Se lo contaste?"
+        "text": "¿Se lo contaste?",
+        "expression": "neutral"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "mika",
-        "text": "Todavía no. Hasta que no decida, es una noticia imaginaria."
+        "text": "Todavía no. Hasta que no decida, es una noticia imaginaria.",
+        "expression": "sad"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Y qué vas a hacer?"
+        "text": "¿Y qué vas a hacer?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "mika",
-        "text": "Cenar. Esa es la única decisión que puedo tomar sin arruinarle la semana a nadie."
+        "text": "Cenar. Esa es la única decisión que puedo tomar sin arruinarle la semana a nadie.",
+        "expression": "sad"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "mika",
         "text": "Una sopa, pero por favor no me digas que la vida es como una sopa.",
+        "expression": "happy",
         "order": "sopa_verduras"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "player",
-        "text": "Ni se me había ocurrido."
+        "text": "Ni se me había ocurrido.",
+        "expression": "happy"
        },
        {
         "id": "n11",
+        "next": "n12",
+        "speaker": "mika",
+        "text": "Se te acaba de ocurrir.",
+        "expression": "happy"
+       },
+       {
+        "id": "n12",
         "next": "",
         "speaker": "mika",
-        "text": "Se te acaba de ocurrir."
+        "text": "Bueno, está bien. Esta sopa sí se parece a la vida. A la parte buena.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N2_E04"
+        ]
        }
       ]
      },
      "onGreat": {
       "id": "N2_E04_excelente",
       "owner": "mika",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "mika",
-        "text": "Bueno, está bien. Esta sopa sí se parece a la vida. A la parte buena.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -1152,71 +1293,92 @@
         "id": "n1",
         "next": "n2",
         "speaker": "reina",
-        "text": "La estación tiene cámaras en accesos, no en cada rincón. Una imagen no cuenta toda una historia."
+        "text": "La estación tiene cámaras en accesos, no en cada rincón. Una imagen no cuenta toda una historia.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Podrían haber detenido el servicio por mantenimiento esa noche?"
+        "text": "¿Podrían haber detenido el servicio por mantenimiento esa noche?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "reina",
-        "text": "Había una ventana programada después del último tren."
+        "text": "Había una ventana programada después del último tren.",
+        "expression": "neutral"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿A qué hora era el último?"
+        "text": "¿A qué hora era el último?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "reina",
-        "text": "Las 22:30, según el horario regular."
+        "text": "Las 22:30, según el horario regular.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "¿Y se cumplió?"
+        "text": "¿Y se cumplió?",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "reina",
-        "text": "No llevo la cuenta de todos los retrasos."
+        "text": "No llevo la cuenta de todos los retrasos.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "reina",
-        "text": "Disculpá. Estoy respondiendo como si me estuvieras interrogando."
+        "text": "Disculpá. Estoy respondiendo como si me estuvieras interrogando.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "Solo estaba charlando."
+        "text": "Solo estaba charlando.",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "reina",
-        "text": "Eso dicen todos hasta que necesitan una respuesta exacta."
+        "text": "Eso dicen todos hasta que necesitan una respuesta exacta.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "reina",
         "text": "Mi hija odia cuando hablo así. Tiene razón.",
+        "expression": "sad",
         "order": "caldo_huevo"
        },
        {
         "id": "n12",
+        "next": "n13",
+        "speaker": "reina",
+        "text": "Esto le gustaría a mi hija. De chica solo comía huevo si alguien se lo cortaba en tiras.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N2_E05"
+        ]
+       },
+       {
+        "id": "n13",
         "next": "",
         "speaker": "system",
         "text": "PISTA: mantenimiento posterior al último tren (según horario).",
@@ -1227,14 +1389,7 @@
      "onGreat": {
       "id": "N2_E05_excelente",
       "owner": "reina",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "reina",
-        "text": "Esto le gustaría a mi hija. De chica solo comía huevo si alguien se lo cortaba en tiras.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -1258,55 +1413,64 @@
         "id": "n1",
         "next": "n2",
         "speaker": "haru",
-        "text": "¿Trabajás para los que salen en la televisión a decir que todo estaba perfecto?"
+        "text": "¿Trabajás para los que salen en la televisión a decir que todo estaba perfecto?",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "reina",
-        "text": "Trabajo reparando lo que otras personas rompen."
+        "text": "Trabajo reparando lo que otras personas rompen.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "Qué casualidad. Yo hago arte con lo que otras personas tiran."
+        "text": "Qué casualidad. Yo hago arte con lo que otras personas tiran.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "reina",
-        "text": "No es lo mismo."
+        "text": "No es lo mismo.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "haru",
-        "text": "Nunca dije que fuera lo mismo."
+        "text": "Nunca dije que fuera lo mismo.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "Les traje las verduras aparte. Para que tengan algo neutral sobre lo que discutir."
+        "text": "Les traje las verduras aparte. Para que tengan algo neutral sobre lo que discutir.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "haru",
-        "text": "A mí me gusta como están."
+        "text": "A mí me gusta como están.",
+        "expression": "happy"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "reina",
-        "text": "Están bien."
+        "text": "Están bien.",
+        "expression": "happy"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "haru",
-        "text": "Mirá, coincidimos en algo."
+        "text": "Mirá, coincidimos en algo.",
+        "expression": "happy"
        },
        {
         "id": "n10",
@@ -1348,25 +1512,29 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Ayer era una silueta. Hoy todos parecen saber su nombre."
+        "text": "Ayer era una silueta. Hoy todos parecen saber su nombre.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "Los nombres son más fáciles de recordar que las dudas."
+        "text": "Los nombres son más fáciles de recordar que las dudas.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Dice que el bolso no tenía nada peligroso."
+        "text": "Dice que el bolso no tenía nada peligroso.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "Entonces habrá que saber qué tenía. Sin convertir lo que ignoramos en una condena."
+        "text": "Entonces habrá que saber qué tenía. Sin convertir lo que ignoramos en una condena.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
@@ -1414,83 +1582,106 @@
         "id": "n1",
         "next": "n2",
         "speaker": "mika",
-        "text": "Ayer mentí por una pavada. Estuve en la estación esa noche."
+        "text": "Ayer mentí por una pavada. Estuve en la estación esa noche.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Cuando explotó?"
+        "text": "¿Cuando explotó?",
+        "expression": "surprised"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "mika",
-        "text": "En el andén, sí. Iba a tomar el último tren."
+        "text": "En el andén, sí. Iba a tomar el último tren.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Reina dijo que salía a las 22:30."
+        "text": "Reina dijo que salía a las 22:30.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "mika",
-        "text": "Tenía que salir a las 22:30. Lo demoraron hasta las 22:50."
+        "text": "Tenía que salir a las 22:30. Lo demoraron hasta las 22:50.",
+        "expression": "neutral"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "mika",
-        "text": "Mirá: fotografié el cartel a las 22:43 para que Sota no pensara que inventaba la demora."
+        "text": "Mirá: fotografié el cartel a las 22:43 para que Sota no pensara que inventaba la demora.",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Por qué no se lo mostraste a la policía?"
+        "text": "¿Por qué no se lo mostraste a la policía?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "mika",
-        "text": "Lo hice. Me dijeron que lo iban a revisar. No volvió a llamarme nadie."
+        "text": "Lo hice. Me dijeron que lo iban a revisar. No volvió a llamarme nadie.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "¿Por qué no lo contaste acá?"
+        "text": "¿Por qué no lo contaste acá?",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "mika",
-        "text": "Porque Sota cree que esa noche estaba trabajando hasta tarde."
+        "text": "Porque Sota cree que esa noche estaba trabajando hasta tarde.",
+        "expression": "sad"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "player",
-        "text": "¿Y no estabas?"
+        "text": "¿Y no estabas?",
+        "expression": "neutral"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "mika",
-        "text": "Estaba considerando viajar a Nagoya para la entrevista. No fui. Ni siquiera eso me salió."
+        "text": "Estaba considerando viajar a Nagoya para la entrevista. No fui. Ni siquiera eso me salió.",
+        "expression": "sad"
        },
        {
         "id": "n13",
         "next": "n14",
         "speaker": "mika",
         "text": "No cambies de tema: el tren seguía ahí a las 22:43.",
+        "expression": "uncomfortable",
         "order": "sopa_verduras"
        },
        {
         "id": "n14",
+        "next": "n15",
+        "speaker": "mika",
+        "text": "Perdón. Me puse intensa y la sopa no tiene la culpa. Está muy rica.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N3_E01"
+        ]
+       },
+       {
+        "id": "n15",
         "next": "",
         "speaker": "system",
         "text": "PISTA: cartel del tren retrasado, foto de las 22:43.",
@@ -1501,14 +1692,7 @@
      "onGreat": {
       "id": "N3_E01_excelente",
       "owner": "mika",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "mika",
-        "text": "Perdón. Me puse intensa y la sopa no tiene la culpa. Está muy rica.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -1531,71 +1715,92 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "Encontré la entrega. ¡Ganó el archivo de mi aplicación contra el archivo de mi gato!"
+        "text": "Encontré la entrega. ¡Ganó el archivo de mi aplicación contra el archivo de mi gato!",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Qué dice?"
+        "text": "¿Qué dice?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "tomo",
-        "text": "«Pedido entregado: 22:40, calle del depósito». El cliente puso que llegué tarde."
+        "text": "«Pedido entregado: 22:40, calle del depósito». El cliente puso que llegué tarde.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Había gente afuera de la estación?"
+        "text": "¿Había gente afuera de la estación?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "tomo",
-        "text": "Vi una campera de trabajo entrando por la zona de servicio. No vi la cara."
+        "text": "Vi una campera de trabajo entrando por la zona de servicio. No vi la cara.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "tomo",
-        "text": "Y vi a Haru después, al lado del estacionamiento de bicis."
+        "text": "Y vi a Haru después, al lado del estacionamiento de bicis.",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Cómo sabés que era él?"
+        "text": "¿Cómo sabés que era él?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "tomo",
-        "text": "Me gritó que mi rueda estaba floja. Mi rueda estaba floja. Lo sé por el trauma."
+        "text": "Me gritó que mi rueda estaba floja. Mi rueda estaba floja. Lo sé por el trauma.",
+        "expression": "happy"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "¿A qué hora?"
+        "text": "¿A qué hora?",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "tomo",
-        "text": "Después de entregar, antes de escuchar la explosión. No te prometo un minuto exacto."
+        "text": "Después de entregar, antes de escuchar la explosión. No te prometo un minuto exacto.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "tomo",
         "text": "Mi aplicación sí promete que la comida llegó caliente. Es una aplicación mentirosa.",
+        "expression": "happy",
         "order": "arroz_huevo"
        },
        {
         "id": "n12",
+        "next": "n13",
+        "speaker": "tomo",
+        "text": "Este arroz es lo único de esta semana que llegó a horario y caliente.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N3_E02"
+        ]
+       },
+       {
+        "id": "n13",
         "next": "",
         "speaker": "system",
         "text": "PISTA: Tomo entrega a las 22:40 y ve a Haru después.",
@@ -1606,14 +1811,7 @@
      "onGreat": {
       "id": "N3_E02_excelente",
       "owner": "tomo",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "tomo",
-        "text": "Este arroz es lo único de esta semana que llegó a horario y caliente.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -1636,61 +1834,71 @@
         "id": "n1",
         "next": "n2",
         "speaker": "player",
-        "text": "Mika tiene una foto del cartel a las 22:43."
+        "text": "Mika tiene una foto del cartel a las 22:43.",
+        "expression": "neutral"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "reina",
-        "text": "¿Qué cartel?"
+        "text": "¿Qué cartel?",
+        "expression": "surprised"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "player",
-        "text": "«Último tren: salida reprogramada 22:50»."
+        "text": "«Último tren: salida reprogramada 22:50».",
+        "expression": "neutral"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "reina",
-        "text": "Entonces había un retraso."
+        "text": "Entonces había un retraso.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
-        "text": "¿No lo sabías?"
+        "text": "¿No lo sabías?",
+        "expression": "surprised"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "reina",
-        "text": "No esa noche. No estaba atendiendo los servicios de pasajeros."
+        "text": "No esa noche. No estaba atendiendo los servicios de pasajeros.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "Pero sabías que el mantenimiento se hacía después del último tren."
+        "text": "Pero sabías que el mantenimiento se hacía después del último tren.",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "reina",
-        "text": "Se planifica así para minimizar riesgos."
+        "text": "Se planifica así para minimizar riesgos.",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "Y esa noche había pasajeros todavía."
+        "text": "Y esa noche había pasajeros todavía.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "reina",
-        "text": "Sí."
+        "text": "Sí.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n11",
@@ -1702,19 +1910,22 @@
         "id": "n12",
         "next": "n13",
         "speaker": "reina",
-        "text": "Eso cambia mucho. Más de lo que parece."
+        "text": "Eso cambia mucho. Más de lo que parece.",
+        "expression": "sad"
        },
        {
         "id": "n13",
         "next": "n14",
         "speaker": "player",
-        "text": "¿Querés que te caliente el caldo?"
+        "text": "¿Querés que te caliente el caldo?",
+        "expression": "neutral"
        },
        {
         "id": "n14",
         "next": "",
         "speaker": "reina",
-        "text": "No. Así está bien."
+        "text": "No. Así está bien.",
+        "expression": "uncomfortable"
        }
       ]
      },
@@ -1744,61 +1955,71 @@
         "id": "n1",
         "next": "n2",
         "speaker": "kaoru",
-        "text": "Antes, cuando salía del ferrocarril, me sentaba donde está ese chico y me dormía sobre el plato."
+        "text": "Antes, cuando salía del ferrocarril, me sentaba donde está ese chico y me dormía sobre el plato.",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Siempre decís que fuiste cocinero toda la vida."
+        "text": "Siempre decís que fuiste cocinero toda la vida.",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "Mentí por elegancia. Primero fui ferroviario, después cocinero."
+        "text": "Mentí por elegancia. Primero fui ferroviario, después cocinero.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "kaoru",
-        "text": "Mi hermana dice que tendría que mudarme con ella. Yo digo que no pienso vivir en un lugar donde cierran los negocios a las seis."
+        "text": "Mi hermana dice que tendría que mudarme con ella. Yo digo que no pienso vivir en un lugar donde cierran los negocios a las seis.",
+        "expression": "sad"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
-        "text": "Podrías abrir un comedor."
+        "text": "Podrías abrir un comedor.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "kaoru",
-        "text": "A mi edad, abrir una lata ya es suficiente aventura."
+        "text": "A mi edad, abrir una lata ya es suficiente aventura.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Conocías a Reina de antes?"
+        "text": "¿Conocías a Reina de antes?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "kaoru",
-        "text": "La vi crecer en el trabajo. Es de esas personas que anotan tres veces lo que otros ni leen."
+        "text": "La vi crecer en el trabajo. Es de esas personas que anotan tres veces lo que otros ni leen.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "¿Y la escuchaban?"
+        "text": "¿Y la escuchaban?",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "",
         "speaker": "kaoru",
-        "text": "Escuchar y hacer caso son dos oficios muy distintos."
+        "text": "Escuchar y hacer caso son dos oficios muy distintos.",
+        "expression": "uncomfortable"
        }
       ]
      },
@@ -1834,49 +2055,57 @@
         "id": "n2",
         "next": "n3",
         "speaker": "fumio",
-        "text": "¿Te parece buena idea estar haciendo sociales?"
+        "text": "¿Te parece buena idea estar haciendo sociales?",
+        "expression": "uncomfortable"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "Papá, estoy comiendo. Es una actividad legal."
+        "text": "Papá, estoy comiendo. Es una actividad legal.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "fumio",
-        "text": "Te llamaron otra vez para declarar."
+        "text": "Te llamaron otra vez para declarar.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "haru",
-        "text": "Y voy a ir. No soy un fantasma."
+        "text": "Y voy a ir. No soy un fantasma.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "fumio",
-        "text": "Entonces dejá de actuar como uno."
+        "text": "Entonces dejá de actuar como uno.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Quieren que les prepare algo?"
+        "text": "¿Quieren que les prepare algo?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "fumio",
-        "text": "No, gracias. Él todavía me debe el desayuno."
+        "text": "No, gracias. Él todavía me debe el desayuno.",
+        "expression": "happy"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "haru",
-        "text": "También me debe la confianza, pero estamos negociando."
+        "text": "También me debe la confianza, pero estamos negociando.",
+        "expression": "happy"
        },
        {
         "id": "n10",
@@ -1888,13 +2117,15 @@
         "id": "n11",
         "next": "n12",
         "speaker": "haru",
-        "text": "Mi viejo arreglaba los carteles de la estación cuando yo era chico."
+        "text": "Mi viejo arreglaba los carteles de la estación cuando yo era chico.",
+        "expression": "sad"
        },
        {
         "id": "n12",
         "next": "",
         "speaker": "haru",
-        "text": "Pensé que si salvaba uno, iba a entender por qué me importaba tanto."
+        "text": "Pensé que si salvaba uno, iba a entender por qué me importaba tanto.",
+        "expression": "sad"
        }
       ]
      },
@@ -1926,61 +2157,71 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "Mi entrega fue a las 22:40. Mi jefa dice que a esa hora yo tenía que estar en otro barrio."
+        "text": "Mi entrega fue a las 22:40. Mi jefa dice que a esa hora yo tenía que estar en otro barrio.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "mika",
-        "text": "Y mi tren salía a las 22:50, si el cartel no mentía."
+        "text": "Y mi tren salía a las 22:50, si el cartel no mentía.",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "reina",
-        "text": "La salida programada era a las 22:30."
+        "text": "La salida programada era a las 22:30.",
+        "expression": "neutral"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "tomo",
-        "text": "Entonces todos tenemos razón y nadie tiene razón."
+        "text": "Entonces todos tenemos razón y nadie tiene razón.",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "mika",
-        "text": "No. Hay una diferencia entre la hora prevista y la real."
+        "text": "No. Hay una diferencia entre la hora prevista y la real.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "tomo",
-        "text": "Eso es lo que le digo a mi jefa cuando llego tarde."
+        "text": "Eso es lo que le digo a mi jefa cuando llego tarde.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "reina",
-        "text": "En una estación, esa diferencia importa."
+        "text": "En una estación, esa diferencia importa.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "player",
-        "text": "¿Por qué alguien habría dado por vacía la estación?"
+        "text": "¿Por qué alguien habría dado por vacía la estación?",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "reina",
-        "text": "Porque se habría guiado por el horario antiguo."
+        "text": "Porque se habría guiado por el horario antiguo.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "mika",
-        "text": "O porque no quiso mirar el nuevo."
+        "text": "O porque no quiso mirar el nuevo.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n11",
@@ -2031,7 +2272,8 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Si el último tren se retrasó, alguien pudo calcular mal."
+        "text": "Si el último tren se retrasó, alguien pudo calcular mal.",
+        "expression": "neutral"
        },
        {
         "id": "n3",
@@ -2103,25 +2345,29 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Ni siquiera dijeron si encontraron algo en el bolso."
+        "text": "Ni siquiera dijeron si encontraron algo en el bolso.",
+        "expression": "surprised"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "El titular no necesita pruebas; necesita un nombre."
+        "text": "El titular no necesita pruebas; necesita un nombre.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿La recompensa sigue vigente?"
+        "text": "¿La recompensa sigue vigente?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "Eso dice el aviso. Aunque ahora parece que todos preferirían que nadie encontrara nada distinto."
+        "text": "Eso dice el aviso. Aunque ahora parece que todos preferirían que nadie encontrara nada distinto.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
@@ -2133,13 +2379,15 @@
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Lo borramos?"
+        "text": "¿Lo borramos?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "",
         "speaker": "kaoru",
-        "text": "Primero que termine de llover. Así lo hago con menos bronca."
+        "text": "Primero que termine de llover. Así lo hago con menos bronca.",
+        "expression": "happy"
        }
       ]
      },
@@ -2169,61 +2417,71 @@
         "id": "n1",
         "next": "n2",
         "speaker": "haru",
-        "text": "Era una placa de cerámica. Decía KUROSE con las letras antiguas."
+        "text": "Era una placa de cerámica. Decía KUROSE con las letras antiguas.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Eso estaba en el bolso?"
+        "text": "¿Eso estaba en el bolso?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "Sí. Me enteré de que la iban a tirar con la reforma."
+        "text": "Sí. Me enteré de que la iban a tirar con la reforma.",
+        "expression": "neutral"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Entraste sin permiso."
+        "text": "Entraste sin permiso.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "haru",
-        "text": "Sí. Soy un idiota con buen gusto, no un terrorista."
+        "text": "Sí. Soy un idiota con buen gusto, no un terrorista.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "haru",
-        "text": "Mi padre la había restaurado hace años. Cuando le dije que la salvé, me gritó."
+        "text": "Mi padre la había restaurado hace años. Cuando le dije que la salvé, me gritó.",
+        "expression": "sad"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Por qué?"
+        "text": "¿Por qué?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "haru",
-        "text": "Porque no soporta la idea de deberme algo."
+        "text": "Porque no soporta la idea de deberme algo.",
+        "expression": "sad"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "¿Dónde está la placa ahora?"
+        "text": "¿Dónde está la placa ahora?",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "haru",
-        "text": "En su taller. Podés verla si querés. O preguntarle a él."
+        "text": "En su taller. Podés verla si querés. O preguntarle a él.",
+        "expression": "neutral"
        },
        {
         "id": "n11",
@@ -2236,10 +2494,21 @@
         "next": "n13",
         "speaker": "haru",
         "text": "No sé si esto me vuelve inocente de algo. Sí sé que no lastimé a nadie.",
+        "expression": "sad",
         "order": "arroz_verduras"
        },
        {
         "id": "n13",
+        "next": "n14",
+        "speaker": "haru",
+        "text": "Gracias por la comida. Y por no preguntarme si también la robé.",
+        "expression": "sad",
+        "requires": [
+         "excelente_N4_E02"
+        ]
+       },
+       {
+        "id": "n14",
         "next": "",
         "speaker": "system",
         "text": "PISTA: contenido del bolso, placa histórica recuperada.",
@@ -2250,14 +2519,7 @@
      "onGreat": {
       "id": "N4_E02_excelente",
       "owner": "haru",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "haru",
-        "text": "Gracias por la comida. Y por no preguntarme si también la robé.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -2280,65 +2542,85 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "Si mirás la foto de Haru, la campera tiene una mancha blanca en la manga."
+        "text": "Si mirás la foto de Haru, la campera tiene una mancha blanca en la manga.",
+        "expression": "neutral"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Y?"
+        "text": "¿Y?",
+        "expression": "surprised"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "tomo",
-        "text": "La tenía cuando lo vi junto a las bicis, después de mi entrega de las 22:40."
+        "text": "La tenía cuando lo vi junto a las bicis, después de mi entrega de las 22:40.",
+        "expression": "neutral"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Entonces ya había salido de la estación."
+        "text": "Entonces ya había salido de la estación.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "tomo",
-        "text": "Eso parece. Pero no sé qué hizo en el medio."
+        "text": "Eso parece. Pero no sé qué hizo en el medio.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "¿Lo contaste?"
+        "text": "¿Lo contaste?",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "tomo",
-        "text": "Sí. Me pidieron que lo repitiera sin chistes. Fue la entrevista más difícil de mi vida."
+        "text": "Sí. Me pidieron que lo repitiera sin chistes. Fue la entrevista más difícil de mi vida.",
+        "expression": "happy"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "tomo",
-        "text": "Después mi jefe me pidió que devolviera un casco que me había llevado por error."
+        "text": "Después mi jefe me pidió que devolviera un casco que me había llevado por error.",
+        "expression": "happy"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "¿Lo devolviste?"
+        "text": "¿Lo devolviste?",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "tomo",
         "text": "No cambies de tema. Estamos en un thriller.",
+        "expression": "happy",
         "order": "arroz_huevo"
        },
        {
         "id": "n11",
+        "next": "n12",
+        "speaker": "tomo",
+        "text": "Si algún día escriben un thriller sobre esto, quiero que el detective coma este arroz.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N4_E03"
+        ]
+       },
+       {
+        "id": "n12",
         "next": "",
         "speaker": "system",
         "text": "PISTA: Tomo ubica a Haru fuera de la estación antes de la explosión.",
@@ -2349,14 +2631,7 @@
      "onGreat": {
       "id": "N4_E03_excelente",
       "owner": "tomo",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "tomo",
-        "text": "Si algún día escriben un thriller sobre esto, quiero que el detective coma este arroz.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -2379,59 +2654,78 @@
         "id": "n1",
         "next": "n2",
         "speaker": "mika",
-        "text": "Sota me preguntó dónde estaba durante la explosión."
+        "text": "Sota me preguntó dónde estaba durante la explosión.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Qué le dijiste?"
+        "text": "¿Qué le dijiste?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "mika",
-        "text": "Que en el tren. No le dije qué pensaba hacer en Nagoya."
+        "text": "Que en el tren. No le dije qué pensaba hacer en Nagoya.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "mika",
-        "text": "Es absurdo: puede creer que me salvé de casualidad, pero no que quizá quiera otro trabajo."
+        "text": "Es absurdo: puede creer que me salvé de casualidad, pero no que quizá quiera otro trabajo.",
+        "expression": "sad"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
         "text": "Hay mentiras para proteger y mentiras para escapar.",
+        "expression": "uncomfortable",
         "order": "sopa_verduras"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "mika",
-        "text": "Gracias por convertir mi sopa en un juicio oral."
+        "text": "Gracias por convertir mi sopa en un juicio oral.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "Es mi especialidad."
+        "text": "Es mi especialidad.",
+        "expression": "happy"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "mika",
-        "text": "No sé si irme. Sé que no quiero enterarme de que pasaron ocho años porque nunca decidí nada."
+        "text": "Está muy buena. Es injusto discutir en serio con algo tan rico enfrente.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N4_E04"
+        ]
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "mika",
-        "text": "Te dejo la foto del cartel, si sirve para que al menos una historia quede bien contada."
+        "text": "No sé si irme. Sé que no quiero enterarme de que pasaron ocho años porque nunca decidí nada.",
+        "expression": "sad"
        },
        {
         "id": "n10",
+        "next": "n11",
+        "speaker": "mika",
+        "text": "Te dejo la foto del cartel, si sirve para que al menos una historia quede bien contada.",
+        "expression": "uncomfortable"
+       },
+       {
+        "id": "n11",
         "next": "",
         "speaker": "system",
         "text": "PISTA: copia del cartel demorado, 22:43.",
@@ -2442,14 +2736,7 @@
      "onGreat": {
       "id": "N4_E04_excelente",
       "owner": "mika",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "mika",
-        "text": "Está muy buena. Es injusto discutir en serio con algo tan rico enfrente.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -2472,61 +2759,71 @@
         "id": "n1",
         "next": "n2",
         "speaker": "kaoru",
-        "text": "¿Ves la estación desde acá? Antes se distinguían las puertas por los colores."
+        "text": "¿Ves la estación desde acá? Antes se distinguían las puertas por los colores.",
+        "expression": "neutral"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Ahora son todas grises."
+        "text": "Ahora son todas grises.",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "La que da al andén es pública. La del fondo lleva a los cuartos de servicio."
+        "text": "La que da al andén es pública. La del fondo lleva a los cuartos de servicio.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "La foto de Haru parece sacada de un acceso lateral."
+        "text": "La foto de Haru parece sacada de un acceso lateral.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "Eso no significa que pudiera entrar al cuarto técnico."
+        "text": "Eso no significa que pudiera entrar al cuarto técnico.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "¿Se necesita una credencial?"
+        "text": "¿Se necesita una credencial?",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "kaoru",
-        "text": "Para trabajar allí, sí. Una puerta abierta no es lo mismo que tener autorización."
+        "text": "Para trabajar allí, sí. Una puerta abierta no es lo mismo que tener autorización.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "kaoru",
-        "text": "Cuando yo trabajaba, un papel mal firmado podía dejar un equipo sin revisar un mes."
+        "text": "Cuando yo trabajaba, un papel mal firmado podía dejar un equipo sin revisar un mes.",
+        "expression": "sad"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "¿Pasaba seguido?"
+        "text": "¿Pasaba seguido?",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "kaoru",
-        "text": "Lo suficiente para que me acuerde de las firmas. No de las caras."
+        "text": "Lo suficiente para que me acuerde de las firmas. No de las caras.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n11",
@@ -2563,76 +2860,89 @@
         "id": "n1",
         "next": "n2",
         "speaker": "reina",
-        "text": "Ayer entrevistaron a tres compañeros. A todos les hicieron las mismas preguntas."
+        "text": "Ayer entrevistaron a tres compañeros. A todos les hicieron las mismas preguntas.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿A vos también?"
+        "text": "¿A vos también?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "reina",
-        "text": "Sí. Preguntaron por las rutinas de mantenimiento, no por los retrasos."
+        "text": "Sí. Preguntaron por las rutinas de mantenimiento, no por los retrasos.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Les dijiste que hubo un tren demorado?"
+        "text": "¿Les dijiste que hubo un tren demorado?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "reina",
-        "text": "Después de que Mika lo mencionó, sí."
+        "text": "Después de que Mika lo mencionó, sí.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "¿Y qué dijeron?"
+        "text": "¿Y qué dijeron?",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "reina",
-        "text": "Que tomaban nota."
+        "text": "Que tomaban nota.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "player",
-        "text": "Eso no suena muy tranquilizador."
+        "text": "Eso no suena muy tranquilizador.",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "reina",
-        "text": "Tener una libreta no vuelve inteligente a nadie."
+        "text": "Tener una libreta no vuelve inteligente a nadie.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n10",
-        "next": "",
+        "next": "n11",
         "speaker": "reina",
         "text": "Perdón, {nombre}. A vos sí te está sirviendo la tuya.",
+        "expression": "happy",
         "order": "caldo_huevo"
+       },
+       {
+        "id": "n11",
+        "next": "",
+        "speaker": "reina",
+        "text": "Gracias. Es lo primero en todo el día que no me hace preguntas.",
+        "expression": "uncomfortable",
+        "requires": [
+         "excelente_N4_E06"
+        ]
        }
       ]
      },
      "onGreat": {
       "id": "N4_E06_excelente",
       "owner": "reina",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "reina",
-        "text": "Gracias. Es lo primero en todo el día que no me hace preguntas.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -2656,55 +2966,64 @@
         "id": "n1",
         "next": "n2",
         "speaker": "haru",
-        "text": "Mi viejo quiere que cierre mi cuenta de arte."
+        "text": "Mi viejo quiere que cierre mi cuenta de arte.",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "kaoru",
-        "text": "Tu padre quería cerrar todas las cuentas antes de que inventaran internet."
+        "text": "Tu padre quería cerrar todas las cuentas antes de que inventaran internet.",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "Dice que si sigo pintando no voy a tener jubilación."
+        "text": "Dice que si sigo pintando no voy a tener jubilación.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "kaoru",
-        "text": "En eso quizá tenga un punto."
+        "text": "En eso quizá tenga un punto.",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "haru",
-        "text": "¿Vos de qué lado estás?"
+        "text": "¿Vos de qué lado estás?",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "kaoru",
-        "text": "Del lado del que pague la próxima sopa."
+        "text": "Del lado del que pague la próxima sopa.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "Nunca te había visto cobrar tan rápido."
+        "text": "Nunca te había visto cobrar tan rápido.",
+        "expression": "happy"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "kaoru",
-        "text": "La edad enseña a aprovechar las treguas."
+        "text": "La edad enseña a aprovechar las treguas.",
+        "expression": "happy"
        },
        {
         "id": "n9",
         "next": "",
         "speaker": "haru",
-        "text": "Le voy a llevar la cena a mi viejo. Eso también cuenta como tregua."
+        "text": "Le voy a llevar la cena a mi viejo. Eso también cuenta como tregua.",
+        "expression": "happy"
        }
       ]
      },
@@ -2738,7 +3057,8 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "La prueba de que estuvo ahí no es la prueba de que lo hizo."
+        "text": "La prueba de que estuvo ahí no es la prueba de que lo hizo.",
+        "expression": "neutral"
        },
        {
         "id": "n3",
@@ -2816,37 +3136,43 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Entonces la primera noticia estaba mal."
+        "text": "Entonces la primera noticia estaba mal.",
+        "expression": "surprised"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "Decía «explosión en la estación». Eso era verdad. Nosotros completamos lo demás."
+        "text": "Decía «explosión en la estación». Eso era verdad. Nosotros completamos lo demás.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "La puerta del anexo quedó arrancada."
+        "text": "La puerta del anexo quedó arrancada.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "Y las ventanas del andén se rompieron hacia afuera. La foto muestra dónde fue peor, no por qué."
+        "text": "Y las ventanas del andén se rompieron hacia afuera. La foto muestra dónde fue peor, no por qué.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "¿Lo van a investigar?"
+        "text": "¿Lo van a investigar?",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "kaoru",
-        "text": "Espero que sí."
+        "text": "Espero que sí.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n8",
@@ -2883,61 +3209,71 @@
         "id": "n1",
         "next": "n2",
         "speaker": "haru",
-        "text": "Estuve fotografiando las paredes antes de que las pintaran de gris. No te rías."
+        "text": "Estuve fotografiando las paredes antes de que las pintaran de gris. No te rías.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "No iba a reírme."
+        "text": "No iba a reírme.",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "Una vez te reíste de mi dibujo de una alcantarilla."
+        "text": "Una vez te reíste de mi dibujo de una alcantarilla.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Parecía una papa."
+        "text": "Parecía una papa.",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "haru",
-        "text": "Era una alcantarilla expresionista."
+        "text": "Era una alcantarilla expresionista.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "haru",
-        "text": "Mirá esta foto, de la semana pasada. Atrás de la reja del anexo hay cajas del contratista."
+        "text": "Mirá esta foto, de la semana pasada. Atrás de la reja del anexo hay cajas del contratista.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "Tienen etiquetas de advertencia."
+        "text": "Tienen etiquetas de advertencia.",
+        "expression": "surprised"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "haru",
-        "text": "Mi papá dijo que ese sector no era un depósito. Pensé que estaba exagerando, como siempre."
+        "text": "Mi papá dijo que ese sector no era un depósito. Pensé que estaba exagerando, como siempre.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "¿Podés compartir la imagen original?"
+        "text": "¿Podés compartir la imagen original?",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "haru",
-        "text": "Sí. Está fechada, si eso sirve. Por una vez mis fotos de basura podrían tener valor."
+        "text": "Sí. Está fechada, si eso sirve. Por una vez mis fotos de basura podrían tener valor.",
+        "expression": "happy"
        },
        {
         "id": "n11",
@@ -2974,31 +3310,36 @@
         "id": "n1",
         "next": "n2",
         "speaker": "reina",
-        "text": "Mi hija hizo su presentación hoy. Fui. Llegué tarde, pero fui."
+        "text": "Mi hija hizo su presentación hoy. Fui. Llegué tarde, pero fui.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Y cómo estuvo?"
+        "text": "¿Y cómo estuvo?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "reina",
-        "text": "Bailó sin mirarme una sola vez."
+        "text": "Bailó sin mirarme una sola vez.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Puede que estuviera nerviosa."
+        "text": "Puede que estuviera nerviosa.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "reina",
-        "text": "Puede. O puede que esté cansada de esperarme."
+        "text": "Puede. O puede que esté cansada de esperarme.",
+        "expression": "sad"
        },
        {
         "id": "n6",
@@ -3010,52 +3351,62 @@
         "id": "n7",
         "next": "n8",
         "speaker": "reina",
-        "text": "Es una experta en perdonarme sin hacer ruido. No debería tener que serlo."
+        "text": "Es una experta en perdonarme sin hacer ruido. No debería tener que serlo.",
+        "expression": "sad"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "player",
-        "text": "Podés volver a verla mañana."
+        "text": "Podés volver a verla mañana.",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "reina",
-        "text": "A veces no sabés si mañana vas a tener esa oportunidad."
+        "text": "A veces no sabés si mañana vas a tener esa oportunidad.",
+        "expression": "sad"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "reina",
         "text": "¿Me preparás el caldo como el primer día? Hoy necesito algo que conozca.",
+        "expression": "sad",
         "order": "caldo_huevo"
        },
        {
         "id": "n11",
-        "next": "",
+        "next": "n12",
         "speaker": "",
         "text": "Su mano tiembla brevemente al guardar el teléfono."
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "reina",
+        "text": "Igual que el primer día.",
+        "expression": "sad",
+        "requires": [
+         "excelente_N5_E03"
+        ]
+       },
+       {
+        "id": "n13",
+        "next": "",
+        "speaker": "",
+        "text": "Reina cierra los ojos un segundo antes de seguir comiendo.",
+        "requires": [
+         "excelente_N5_E03"
+        ]
        }
       ]
      },
      "onGreat": {
       "id": "N5_E03_excelente",
       "owner": "reina",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "reina",
-        "text": "Igual que el primer día.",
-        "next": "x2"
-       },
-       {
-        "id": "x2",
-        "speaker": "",
-        "text": "Reina cierra los ojos un segundo antes de seguir comiendo.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -3078,55 +3429,64 @@
         "id": "n1",
         "next": "n2",
         "speaker": "mika",
-        "text": "Sota viene a buscarme. Dice que tiene que preguntarme algo importante."
+        "text": "Sota viene a buscarme. Dice que tiene que preguntarme algo importante.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿La planta volvió a vivir?"
+        "text": "¿La planta volvió a vivir?",
+        "expression": "surprised"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "mika",
-        "text": "No. Eso sí sería noticia."
+        "text": "No. Eso sí sería noticia.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "sota",
-        "text": "Estoy afuera, ¿seguís en el restaurante?"
+        "text": "Estoy afuera, ¿seguís en el restaurante?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "mika",
-        "text": "Sí. No, no estoy sola. Estoy con mi sopa."
+        "text": "Sí. No, no estoy sola. Estoy con mi sopa.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "sota",
-        "text": "Mika, ¿querías irte de la ciudad?"
+        "text": "Mika, ¿querías irte de la ciudad?",
+        "expression": "surprised"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "mika",
-        "text": "Sí. Quería ver si todavía podía elegir otra cosa."
+        "text": "Sí. Quería ver si todavía podía elegir otra cosa.",
+        "expression": "sad"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "sota",
-        "text": "Podrías habérmelo dicho."
+        "text": "Podrías habérmelo dicho.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "mika",
-        "text": "Lo sé."
+        "text": "Lo sé.",
+        "expression": "sad"
        },
        {
         "id": "n10",
@@ -3138,19 +3498,22 @@
         "id": "n11",
         "next": "n12",
         "speaker": "mika",
-        "text": "Aparentemente sobreviví a esa conversación."
+        "text": "Aparentemente sobreviví a esa conversación.",
+        "expression": "happy"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "player",
-        "text": "¿Querés otra sopa?"
+        "text": "¿Querés otra sopa?",
+        "expression": "neutral"
        },
        {
         "id": "n13",
         "next": "",
         "speaker": "mika",
-        "text": "No. Quiero salir antes de inventar una tercera mentira."
+        "text": "No. Quiero salir antes de inventar una tercera mentira.",
+        "expression": "sad"
        }
       ]
      },
@@ -3180,44 +3543,51 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "Hoy nace el futuro de la gastronomía: arroz, verduras, huevo y caldo. Todo junto."
+        "text": "Hoy nace el futuro de la gastronomía: arroz, verduras, huevo y caldo. Todo junto.",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Eso existe."
+        "text": "Eso existe.",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "tomo",
         "text": "No con mi nombre. Voy a llamarlo «Tomo Supremo».",
+        "expression": "happy",
         "order": "tomo_supremo"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Suena a empresa que vende colchones."
+        "text": "Suena a empresa que vende colchones.",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "tomo",
-        "text": "Me estás boicoteando como la industria boicotea a los genios."
+        "text": "Me estás boicoteando como la industria boicotea a los genios.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "Te lo preparo, pero solo con lo que hay."
+        "text": "Te lo preparo, pero solo con lo que hay.",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "tomo",
-        "text": "El límite es el comienzo de la creatividad."
+        "text": "El límite es el comienzo de la creatividad.",
+        "expression": "happy"
        },
        {
         "id": "n8",
@@ -3229,45 +3599,59 @@
         "id": "n9",
         "next": "n10",
         "speaker": "tomo",
-        "text": "Ayer soñé que iba a buscar una entrega a la estación y todavía seguía sonando todo."
+        "text": "¿Ves? Supremo. Lo dije antes de probarlo y tenía razón.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N5_E05"
+        ]
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "player",
-        "text": "¿Querés hablar de eso?"
+        "text": "Lo cociné yo.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N5_E05"
+        ]
        },
        {
         "id": "n11",
+        "next": "n12",
+        "speaker": "tomo",
+        "text": "Detalles de producción, {nombre}.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N5_E05"
+        ]
+       },
+       {
+        "id": "n12",
+        "next": "n13",
+        "speaker": "tomo",
+        "text": "Ayer soñé que iba a buscar una entrega a la estación y todavía seguía sonando todo.",
+        "expression": "sad"
+       },
+       {
+        "id": "n13",
+        "next": "n14",
+        "speaker": "player",
+        "text": "¿Querés hablar de eso?",
+        "expression": "neutral"
+       },
+       {
+        "id": "n14",
         "next": "",
         "speaker": "tomo",
-        "text": "Mañana. Hoy prefiero discutir el nombre del plato."
+        "text": "Mañana. Hoy prefiero discutir el nombre del plato.",
+        "expression": "sad"
        }
       ]
      },
      "onGreat": {
       "id": "N5_E05_excelente",
       "owner": "tomo",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "tomo",
-        "text": "¿Ves? Supremo. Lo dije antes de probarlo y tenía razón.",
-        "next": "x2"
-       },
-       {
-        "id": "x2",
-        "speaker": "player",
-        "text": "Lo cociné yo.",
-        "next": "x3"
-       },
-       {
-        "id": "x3",
-        "speaker": "tomo",
-        "text": "Detalles de producción, {nombre}.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -3290,55 +3674,64 @@
         "id": "n1",
         "next": "n2",
         "speaker": "kaoru",
-        "text": "Esa reja daba a un pasillo técnico. Nadie debía usarlo como almacén."
+        "text": "Esa reja daba a un pasillo técnico. Nadie debía usarlo como almacén.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Reconocés las cajas?"
+        "text": "¿Reconocés las cajas?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "Reconozco los avisos. Había normas para mantener ese lugar despejado."
+        "text": "Reconozco los avisos. Había normas para mantener ese lugar despejado.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Quién supervisaba a la contratista?"
+        "text": "¿Quién supervisaba a la contratista?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "La ferroviaria y sus inspectores. Después los papeles pasan de oficina en oficina."
+        "text": "La ferroviaria y sus inspectores. Después los papeles pasan de oficina en oficina.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "¿Lo sabías antes de la explosión?"
+        "text": "¿Lo sabías antes de la explosión?",
+        "expression": "uncomfortable"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "kaoru",
-        "text": "Sabía que había quejas por seguridad. No sabía que esas cajas estaban ahí."
+        "text": "Sabía que había quejas por seguridad. No sabía que esas cajas estaban ahí.",
+        "expression": "sad"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "player",
-        "text": "¿Qué quejas?"
+        "text": "¿Qué quejas?",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "kaoru",
-        "text": "No es una historia para contar de memoria. Dejame buscar algo."
+        "text": "No es una historia para contar de memoria. Dejame buscar algo.",
+        "expression": "sad"
        },
        {
         "id": "n10",
@@ -3376,55 +3769,64 @@
         "id": "n1",
         "next": "n2",
         "speaker": "kaoru",
-        "text": "Leí que van a revisar el sector de servicio."
+        "text": "Leí que van a revisar el sector de servicio.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "reina",
-        "text": "Tendrían que haberlo revisado hace meses."
+        "text": "Tendrían que haberlo revisado hace meses.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "En eso estamos de acuerdo."
+        "text": "En eso estamos de acuerdo.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "reina",
-        "text": "Antes no parecía que lo estuviéramos."
+        "text": "Antes no parecía que lo estuviéramos.",
+        "expression": "sad"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "Antes creía que las cosas se resolvían con paciencia."
+        "text": "Antes creía que las cosas se resolvían con paciencia.",
+        "expression": "sad"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "reina",
-        "text": "La paciencia también tiene consecuencias."
+        "text": "La paciencia también tiene consecuencias.",
+        "expression": "sad"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Se conocen desde hace mucho?"
+        "text": "¿Se conocen desde hace mucho?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "kaoru",
-        "text": "De antes de que este local tuviera estas cortinas."
+        "text": "De antes de que este local tuviera estas cortinas.",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "reina",
-        "text": "No tenemos nada más que decirnos hoy."
+        "text": "No tenemos nada más que decirnos hoy.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n10",
@@ -3464,7 +3866,8 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "La historia que cuentan los medios empieza con Haru. La que encuentro empieza con una instalación que nadie debía usar así."
+        "text": "La historia que cuentan los medios empieza con Haru. La que encuentro empieza con una instalación que nadie debía usar así.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n3",
@@ -3523,25 +3926,29 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Entonces la fotografía de Haru era importante."
+        "text": "Entonces la fotografía de Haru era importante.",
+        "expression": "surprised"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "Sí. Pero no explica quién intervino en el anexo esa noche."
+        "text": "Sí. Pero no explica quién intervino en el anexo esa noche.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Haru no podía acceder al recinto técnico como trabajador."
+        "text": "Haru no podía acceder al recinto técnico como trabajador.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "Y eso tampoco nos dice quién sí lo hizo."
+        "text": "Y eso tampoco nos dice quién sí lo hizo.",
+        "expression": "neutral"
        },
        {
         "id": "n6",
@@ -3584,89 +3991,113 @@
         "id": "n1",
         "next": "n2",
         "speaker": "kaoru",
-        "text": "Tengo algo que debí enseñarte hace días."
+        "text": "Tengo algo que debí enseñarte hace días.",
+        "expression": "sad"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Qué es?"
+        "text": "¿Qué es?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "Una copia de las advertencias de Reina. Me escribió antes del incidente."
+        "text": "Una copia de las advertencias de Reina. Me escribió antes del incidente.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "kaoru",
-        "text": "Decía que ciertos controles estaban siendo ignorados y que nadie quería detener el servicio para revisar todo."
+        "text": "Decía que ciertos controles estaban siendo ignorados y que nadie quería detener el servicio para revisar todo.",
+        "expression": "sad"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
-        "text": "¿Vos qué le contestaste?"
+        "text": "¿Vos qué le contestaste?",
+        "expression": "neutral"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "kaoru",
-        "text": "Que cuidara su trabajo. Que no se enfrentara sola a sus jefes. Que esperara."
+        "text": "Que cuidara su trabajo. Que no se enfrentara sola a sus jefes. Que esperara.",
+        "expression": "sad"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Y ahora?"
+        "text": "¿Y ahora?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "kaoru",
-        "text": "Ahora Eiji está muerto y yo sigo diciendo que esperemos."
+        "text": "Ahora Eiji está muerto y yo sigo diciendo que esperemos.",
+        "expression": "sad"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "Vos no provocaste la explosión."
+        "text": "Vos no provocaste la explosión.",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "kaoru",
-        "text": "No necesito ser el responsable para haberme equivocado."
+        "text": "No necesito ser el responsable para haberme equivocado.",
+        "expression": "sad"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "kaoru",
-        "text": "Cuando dejé el ferrocarril pensé que dejaría atrás la costumbre de callarme."
+        "text": "Cuando dejé el ferrocarril pensé que dejaría atrás la costumbre de callarme.",
+        "expression": "sad"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "player",
-        "text": "¿Por qué guardaste la copia?"
+        "text": "¿Por qué guardaste la copia?",
+        "expression": "uncomfortable"
        },
        {
         "id": "n13",
         "next": "n14",
         "speaker": "kaoru",
-        "text": "Porque sabía que lo correcto era hacer algo. Y quise tener una excusa por si un día me preguntaban."
+        "text": "Porque sabía que lo correcto era hacer algo. Y quise tener una excusa por si un día me preguntaban.",
+        "expression": "sad",
+        "order": "arroz_caldo"
        },
        {
         "id": "n14",
         "next": "n15",
         "speaker": "kaoru",
-        "text": "Si vas a entregar algo, entregá esto. Aunque me obligue a explicarme.",
-        "order": "arroz_caldo"
+        "text": "Lo hiciste como lo hacía yo. Mejor, quizás. No se lo digas a nadie.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N6_E02"
+        ]
        },
        {
         "id": "n15",
+        "next": "n16",
+        "speaker": "kaoru",
+        "text": "Si vas a entregar algo, entregá esto. Aunque me obligue a explicarme.",
+        "expression": "sad"
+       },
+       {
+        "id": "n16",
         "next": "",
         "speaker": "system",
         "text": "PISTA: denuncia anterior al incidente, conservada por Kaoru.",
@@ -3677,14 +4108,7 @@
      "onGreat": {
       "id": "N6_E02_excelente",
       "owner": "kaoru",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "kaoru",
-        "text": "Lo hiciste como lo hacía yo. Mejor, quizás. No se lo digas a nadie.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -3707,73 +4131,85 @@
         "id": "n1",
         "next": "n2",
         "speaker": "reina",
-        "text": "Yuna me preguntó hoy si las personas buenas pueden hacer algo terrible."
+        "text": "Yuna me preguntó hoy si las personas buenas pueden hacer algo terrible.",
+        "expression": "sad"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Qué le respondiste?"
+        "text": "¿Qué le respondiste?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "reina",
-        "text": "Que sí. Después me preguntó si eso las vuelve malas."
+        "text": "Que sí. Después me preguntó si eso las vuelve malas.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Y?"
+        "text": "¿Y?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "reina",
-        "text": "No supe qué decir."
+        "text": "No supe qué decir.",
+        "expression": "sad"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "reina",
-        "text": "Pasé meses convencida de que alguien tenía que hacer que escucharan."
+        "text": "Pasé meses convencida de que alguien tenía que hacer que escucharan.",
+        "expression": "sad"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Quiénes?"
+        "text": "¿Quiénes?",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "reina",
-        "text": "Las personas que podían cerrar la estación y preferían firmar que todo seguía bien."
+        "text": "Las personas que podían cerrar la estación y preferían firmar que todo seguía bien.",
+        "expression": "sad"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "¿Qué hiciste para que te escucharan?"
+        "text": "¿Qué hiciste para que te escucharan?",
+        "expression": "uncomfortable"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "reina",
-        "text": "Todavía no puedo hablar de eso."
+        "text": "Todavía no puedo hablar de eso.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "player",
-        "text": "No tenés que contarme algo que no podés sostener."
+        "text": "No tenés que contarme algo que no podés sostener.",
+        "expression": "neutral"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "reina",
-        "text": "No es por vos. Es porque si lo digo en voz alta ya no puedo fingir que hubo otra salida."
+        "text": "No es por vos. Es porque si lo digo en voz alta ya no puedo fingir que hubo otra salida.",
+        "expression": "sad"
        },
        {
         "id": "n13",
@@ -3816,88 +4252,103 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "Dormí con la tele encendida. Mal plan. Soñé que todos los clientes pedían en el mismo minuto."
+        "text": "Dormí con la tele encendida. Mal plan. Soñé que todos los clientes pedían en el mismo minuto.",
+        "expression": "sad"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Esa sí sería una tragedia."
+        "text": "Esa sí sería una tragedia.",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "tomo",
-        "text": "¿Sabés qué es peor? No recuerdo si ayudé a alguien esa noche."
+        "text": "¿Sabés qué es peor? No recuerdo si ayudé a alguien esa noche.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Estabas trabajando."
+        "text": "Estabas trabajando.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "tomo",
-        "text": "Exacto. Hice entregas, escuché un ruido y después seguí pedaleando hasta que me temblaron las manos."
+        "text": "Exacto. Hice entregas, escuché un ruido y después seguí pedaleando hasta que me temblaron las manos.",
+        "expression": "sad"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "No tenías cómo saber qué estaba pasando."
+        "text": "No tenías cómo saber qué estaba pasando.",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "tomo",
-        "text": "Ya sé. Solo que a veces me da vergüenza haber tenido miedo."
+        "text": "Ya sé. Solo que a veces me da vergüenza haber tenido miedo.",
+        "expression": "sad"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "player",
-        "text": "El miedo no es una falta."
+        "text": "El miedo no es una falta.",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "tomo",
-        "text": "Decilo más alto, así lo escuchan mis rodillas."
+        "text": "Decilo más alto, así lo escuchan mis rodillas.",
+        "expression": "happy"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "tomo",
-        "text": "Mañana voy a cocinar el «Tomo Supremo» yo solo. ¿Me prestás la cocina?"
+        "text": "Mañana voy a cocinar el «Tomo Supremo» yo solo. ¿Me prestás la cocina?",
+        "expression": "happy"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "player",
-        "text": "No."
+        "text": "No.",
+        "expression": "neutral"
        },
        {
         "id": "n12",
-        "next": "",
+        "next": "n13",
         "speaker": "tomo",
         "text": "La respuesta más honesta que escuché esta semana.",
+        "expression": "happy",
         "order": "arroz_huevo"
+       },
+       {
+        "id": "n13",
+        "next": "",
+        "speaker": "tomo",
+        "text": "Bueno, si cocinás así, retiro la oferta. La cocina es tuya.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N6_E04"
+        ]
        }
       ]
      },
      "onGreat": {
       "id": "N6_E04_excelente",
       "owner": "tomo",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "tomo",
-        "text": "Bueno, si cocinás así, retiro la oferta. La cocina es tuya.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -3920,64 +4371,75 @@
         "id": "n1",
         "next": "n2",
         "speaker": "mika",
-        "text": "Sota vio la foto del cartel. Le conté lo de Nagoya."
+        "text": "Sota vio la foto del cartel. Le conté lo de Nagoya.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Y qué pasó?"
+        "text": "¿Y qué pasó?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "mika",
-        "text": "Se enojó por no saberlo, no por el trabajo."
+        "text": "Se enojó por no saberlo, no por el trabajo.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "mika",
-        "text": "Lo más humillante es que esperaba que me leyera la mente y además me felicitara."
+        "text": "Lo más humillante es que esperaba que me leyera la mente y además me felicitara.",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
-        "text": "Ambicioso."
+        "text": "Ambicioso.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "mika",
-        "text": "La imagen también la envié a los investigadores. Me respondieron que sirve para revisar la cronología."
+        "text": "La imagen también la envié a los investigadores. Me respondieron que sirve para revisar la cronología.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "mika",
-        "text": "Esta semana me enseñó que esconder una cosa chica puede volver enorme todo lo que la rodea."
+        "text": "Esta semana me enseñó que esconder una cosa chica puede volver enorme todo lo que la rodea.",
+        "expression": "sad"
        },
        {
         "id": "n8",
-        "next": "",
+        "next": "n9",
         "speaker": "mika",
         "text": "¿Una sopa como siempre? Esta noche sí puedo terminarla tranquila.",
+        "expression": "uncomfortable",
         "order": "sopa_verduras"
+       },
+       {
+        "id": "n9",
+        "next": "",
+        "speaker": "mika",
+        "text": "Está igual que la primera noche. Por suerte algunas cosas no cambian.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N6_E05"
+        ]
        }
       ]
      },
      "onGreat": {
       "id": "N6_E05_excelente",
       "owner": "mika",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "mika",
-        "text": "Está igual que la primera noche. Por suerte algunas cosas no cambian.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -4000,70 +4462,81 @@
         "id": "n1",
         "next": "n2",
         "speaker": "haru",
-        "text": "El viejo colgó la placa en el taller."
+        "text": "El viejo colgó la placa en el taller.",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Y te agradeció?"
+        "text": "¿Y te agradeció?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "Dijo: «Quedó torcida». En nuestro idioma significa «te quiero»."
+        "text": "Dijo: «Quedó torcida». En nuestro idioma significa «te quiero».",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Te pidió perdón?"
+        "text": "¿Te pidió perdón?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "haru",
-        "text": "Dijo que no cree que yo hiciera esto. Después señaló que robar una placa sigue estando mal."
+        "text": "Dijo que no cree que yo hiciera esto. Después señaló que robar una placa sigue estando mal.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "Tiene razón en una de las dos cosas."
+        "text": "Tiene razón en una de las dos cosas.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "haru",
-        "text": "En las dos, lamentablemente."
+        "text": "En las dos, lamentablemente.",
+        "expression": "happy"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "haru",
         "text": "Voy a llevarle arroz. Quiero que vea que alguien me da de comer sin que me entregue a la policía.",
+        "expression": "happy",
         "order": "arroz_verduras"
        },
        {
         "id": "n9",
-        "next": "",
+        "next": "n10",
         "speaker": "",
         "text": "Haru sonríe sin ironía por primera vez."
+       },
+       {
+        "id": "n10",
+        "next": "",
+        "speaker": "haru",
+        "text": "Le va a encantar. Va a decir que le falta sal, pero le va a encantar.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N6_E06"
+        ]
        }
       ]
      },
      "onGreat": {
       "id": "N6_E06_excelente",
       "owner": "haru",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "haru",
-        "text": "Le va a encantar. Va a decir que le falta sal, pero le va a encantar.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -4091,73 +4564,85 @@
         "id": "n1",
         "next": "n2",
         "speaker": "kaoru",
-        "text": "Le mostré la carta. Ya no voy a fingir que no la recibí."
+        "text": "Le mostré la carta. Ya no voy a fingir que no la recibí.",
+        "expression": "sad"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "reina",
-        "text": "Nunca te pedí que fingieras."
+        "text": "Nunca te pedí que fingieras.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "Te pedí que esperaras. Eso fue lo que hice."
+        "text": "Te pedí que esperaras. Eso fue lo que hice.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "En la carta decís que iban a negar los riesgos hasta que alguien detuviera el servicio."
+        "text": "En la carta decís que iban a negar los riesgos hasta que alguien detuviera el servicio.",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "reina",
-        "text": "Era una manera de hablar."
+        "text": "Era una manera de hablar.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "Esa noche el mantenimiento estaba previsto para después del último tren. Pero el tren seguía en la estación."
+        "text": "Esa noche el mantenimiento estaba previsto para después del último tren. Pero el tren seguía en la estación.",
+        "expression": "neutral"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "reina",
-        "text": "Lo sé ahora."
+        "text": "Lo sé ahora.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "player",
-        "text": "¿Lo sabías a las 22:46?"
+        "text": "¿Lo sabías a las 22:46?",
+        "expression": "uncomfortable"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "reina",
-        "text": "No."
+        "text": "No.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "kaoru",
-        "text": "Reina..."
+        "text": "Reina...",
+        "expression": "uncomfortable"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "reina",
-        "text": "No voy a explicar lo que hice delante de todos."
+        "text": "No voy a explicar lo que hice delante de todos.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "player",
-        "text": "No te lo pedí delante de todos."
+        "text": "No te lo pedí delante de todos.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n13",
@@ -4169,7 +4654,8 @@
         "id": "n14",
         "next": "n15",
         "speaker": "reina",
-        "text": "Mañana, cuando termines el turno. Si todavía querés saberlo."
+        "text": "Mañana, cuando termines el turno. Si todavía querés saberlo.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n15",
@@ -4214,13 +4700,15 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Un tren que debía haberse ido. Un sector usado como depósito. Una advertencia que nadie atendió."
+        "text": "Un tren que debía haberse ido. Un sector usado como depósito. Una advertencia que nadie atendió.",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "player",
-        "text": "Y alguien que sabía que el turno de mantenimiento estaba programado para más tarde."
+        "text": "Y alguien que sabía que el turno de mantenimiento estaba programado para más tarde.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n4",
@@ -4302,25 +4790,29 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Una semana sin escuchar pasar uno. Ya me había acostumbrado."
+        "text": "Una semana sin escuchar pasar uno. Ya me había acostumbrado.",
+        "expression": "sad"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "El barrio hace eso. Se acostumbra incluso a lo que le duele."
+        "text": "El barrio hace eso. Se acostumbra incluso a lo que le duele.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Te vas a mudar con tu hermana?"
+        "text": "¿Te vas a mudar con tu hermana?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "Voy a visitarla. Una mudanza todavía suena demasiado definitivo."
+        "text": "Voy a visitarla. Una mudanza todavía suena demasiado definitivo.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
@@ -4332,7 +4824,8 @@
         "id": "n7",
         "next": "",
         "speaker": "kaoru",
-        "text": "Si descubrís algo, {nombre}, decidí qué hacer con eso antes de pensar en la plata."
+        "text": "Si descubrís algo, {nombre}, decidí qué hacer con eso antes de pensar en la plata.",
+        "expression": "sad"
        }
       ]
      },
@@ -4362,61 +4855,71 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "Presento la versión definitiva: Tomo Supremo 2.0."
+        "text": "Presento la versión definitiva: Tomo Supremo 2.0.",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Qué pasó con la versión uno?"
+        "text": "¿Qué pasó con la versión uno?",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "tomo",
-        "text": "La probó mi gato. Tenemos diferencias creativas."
+        "text": "La probó mi gato. Tenemos diferencias creativas.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "Tu gato no debería comer eso."
+        "text": "Tu gato no debería comer eso.",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "tomo",
-        "text": "No lo comió. Me juzgó con la mirada y se fue."
+        "text": "No lo comió. Me juzgó con la mirada y se fue.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "tomo",
-        "text": "Voy a guardar el dinero del reparto y alquilar un puesto los domingos."
+        "text": "Voy a guardar el dinero del reparto y alquilar un puesto los domingos.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "¿Y el nombre?"
+        "text": "¿Y el nombre?",
+        "expression": "happy"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "tomo",
-        "text": "Todavía lo discutimos. Mi madre propone «Arroz normal»."
+        "text": "Todavía lo discutimos. Mi madre propone «Arroz normal».",
+        "expression": "happy"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "Es un nombre sincero."
+        "text": "Es un nombre sincero.",
+        "expression": "happy"
        },
        {
         "id": "n10",
         "next": "",
         "speaker": "tomo",
-        "text": "Cuando vuelva a pasar el tren quiero estar vendiendo comida acá. Que el primer recuerdo nuevo del barrio sea rico."
+        "text": "Cuando vuelva a pasar el tren quiero estar vendiendo comida acá. Que el primer recuerdo nuevo del barrio sea rico.",
+        "expression": "happy"
        }
       ]
      },
@@ -4446,55 +4949,64 @@
         "id": "n1",
         "next": "n2",
         "speaker": "haru",
-        "text": "Mi viejo escribió el nombre de la estación en un pedazo de madera para colgar junto a la placa."
+        "text": "Mi viejo escribió el nombre de la estación en un pedazo de madera para colgar junto a la placa.",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Te dejó ayudar?"
+        "text": "¿Te dejó ayudar?",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "Me pidió opinión. No sé qué está pasando con el mundo."
+        "text": "Me pidió opinión. No sé qué está pasando con el mundo.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "haru",
-        "text": "Me siguen mirando raro algunos vecinos."
+        "text": "Me siguen mirando raro algunos vecinos.",
+        "expression": "sad"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
-        "text": "Las noticias viajan más rápido que las rectificaciones."
+        "text": "Las noticias viajan más rápido que las rectificaciones.",
+        "expression": "sad"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "haru",
-        "text": "Entonces voy a seguir acá hasta que se aburran de verme."
+        "text": "Entonces voy a seguir acá hasta que se aburran de verme.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "haru",
-        "text": "Y voy a pintar un mural de Eiji. Si la familia está de acuerdo."
+        "text": "Y voy a pintar un mural de Eiji. Si la familia está de acuerdo.",
+        "expression": "sad"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "player",
-        "text": "Preguntales primero."
+        "text": "Preguntales primero.",
+        "expression": "neutral"
        },
        {
         "id": "n9",
         "next": "",
         "speaker": "haru",
-        "text": "Sí. Esta vez estoy intentando ser menos idiota."
+        "text": "Sí. Esta vez estoy intentando ser menos idiota.",
+        "expression": "happy"
        }
       ]
      },
@@ -4524,64 +5036,75 @@
         "id": "n1",
         "next": "n2",
         "speaker": "mika",
-        "text": "Voy a ir a la entrevista en Nagoya. Eso no significa que ya me mude."
+        "text": "Voy a ir a la entrevista en Nagoya. Eso no significa que ya me mude.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Y Sota?"
+        "text": "¿Y Sota?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "mika",
-        "text": "Dijo que me acompañaría a conocer la ciudad, si lo dejo."
+        "text": "Dijo que me acompañaría a conocer la ciudad, si lo dejo.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Eso es bueno?"
+        "text": "¿Eso es bueno?",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "mika",
-        "text": "No sé. Pero por primera vez estamos hablando de algo que todavía no pasó."
+        "text": "No sé. Pero por primera vez estamos hablando de algo que todavía no pasó.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "mika",
-        "text": "Me preguntó si quería llevar una planta al viaje. Creo que es una amenaza."
+        "text": "Me preguntó si quería llevar una planta al viaje. Creo que es una amenaza.",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "Pedile que empiece con una que se pueda regar."
+        "text": "Pedile que empiece con una que se pueda regar.",
+        "expression": "happy"
        },
        {
         "id": "n8",
-        "next": "",
+        "next": "n9",
         "speaker": "mika",
         "text": "O con una de plástico. Estoy dispuesta a negociar.",
+        "expression": "happy",
         "order": "sopa_verduras"
+       },
+       {
+        "id": "n9",
+        "next": "",
+        "speaker": "mika",
+        "text": "Voy a extrañar esta sopa. Si me mudo, quiero la receta. Si no me mudo, también.",
+        "expression": "happy",
+        "requires": [
+         "excelente_N7_E04"
+        ]
        }
       ]
      },
      "onGreat": {
       "id": "N7_E04_excelente",
       "owner": "mika",
-      "nodes": [
-       {
-        "id": "x1",
-        "speaker": "mika",
-        "text": "Voy a extrañar esta sopa. Si me mudo, quiero la receta. Si no me mudo, también.",
-        "next": ""
-       }
-      ]
+      "nodes": []
      }
     },
     {
@@ -4604,49 +5127,57 @@
         "id": "n1",
         "next": "n2",
         "speaker": "kaoru",
-        "text": "Mañana voy a dar mi testimonio. Con o sin recompensa."
+        "text": "Mañana voy a dar mi testimonio. Con o sin recompensa.",
+        "expression": "sad"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Por la carta?"
+        "text": "¿Por la carta?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "kaoru",
-        "text": "Por la carta y por haberle pedido a Reina que se callara."
+        "text": "Por la carta y por haberle pedido a Reina que se callara.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "No sabías lo que iba a suceder."
+        "text": "No sabías lo que iba a suceder.",
+        "expression": "sad"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "kaoru",
-        "text": "No. Pero sí sabía que estaba asustada. Y preferí tranquilizarla antes que averiguar por qué."
+        "text": "No. Pero sí sabía que estaba asustada. Y preferí tranquilizarla antes que averiguar por qué.",
+        "expression": "sad"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "kaoru",
-        "text": "No quiero que me recuerden como el sabio de la barra. A veces fui un cobarde de la barra."
+        "text": "No quiero que me recuerden como el sabio de la barra. A veces fui un cobarde de la barra.",
+        "expression": "sad"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "Podés seguir viniendo a comer."
+        "text": "Podés seguir viniendo a comer.",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "kaoru",
-        "text": "Eso espero, {nombre}. Te estoy enseñando a hacer el caldo con demasiada paciencia como para perder el descuento de cliente antiguo."
+        "text": "Eso espero, {nombre}. Te estoy enseñando a hacer el caldo con demasiada paciencia como para perder el descuento de cliente antiguo.",
+        "expression": "happy"
        },
        {
         "id": "n9",
@@ -4684,85 +5215,99 @@
         "id": "n1",
         "next": "n2",
         "speaker": "reina",
-        "text": "Prometí hablar. No te voy a pedir que me perdones."
+        "text": "Prometí hablar. No te voy a pedir que me perdones.",
+        "expression": "sad"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Creo que intentaste detener la estación sin esperar autorización."
+        "text": "Creo que intentaste detener la estación sin esperar autorización.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "reina",
-        "text": "Sí."
+        "text": "Sí.",
+        "expression": "neutral"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "reina",
-        "text": "Quería que suspendieran el servicio y revisaran lo que llevábamos meses denunciando."
+        "text": "Quería que suspendieran el servicio y revisaran lo que llevábamos meses denunciando.",
+        "expression": "sad"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "player",
-        "text": "Elegiste una intervención peligrosa."
+        "text": "Elegiste una intervención peligrosa.",
+        "expression": "uncomfortable"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "reina",
-        "text": "Elegí algo que no debía hacer. Pensé que no quedaría nadie cuando llegara ese momento."
+        "text": "Elegí algo que no debía hacer. Pensé que no quedaría nadie cuando llegara ese momento.",
+        "expression": "sad"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "player",
-        "text": "El tren estaba retrasado."
+        "text": "El tren estaba retrasado.",
+        "expression": "neutral"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "reina",
-        "text": "No consulté la información actualizada. Supuse que el horario se había cumplido."
+        "text": "No consulté la información actualizada. Supuse que el horario se había cumplido.",
+        "expression": "sad"
        },
        {
         "id": "n9",
         "next": "n10",
         "speaker": "player",
-        "text": "Y había materiales almacenados donde no debían."
+        "text": "Y había materiales almacenados donde no debían.",
+        "expression": "neutral"
        },
        {
         "id": "n10",
         "next": "n11",
         "speaker": "reina",
-        "text": "No sabía que estaban ahí. Eso no deshace lo que hice."
+        "text": "No sabía que estaban ahí. Eso no deshace lo que hice.",
+        "expression": "sad"
        },
        {
         "id": "n11",
         "next": "n12",
         "speaker": "player",
-        "text": "¿Por qué no lo contaste?"
+        "text": "¿Por qué no lo contaste?",
+        "expression": "uncomfortable"
        },
        {
         "id": "n12",
         "next": "n13",
         "speaker": "reina",
-        "text": "Porque durante días quise creer que el error de los demás borraba el mío."
+        "text": "Porque durante días quise creer que el error de los demás borraba el mío.",
+        "expression": "sad"
        },
        {
         "id": "n13",
         "next": "n14",
         "speaker": "player",
-        "text": "No puedo decidir por la familia de Eiji."
+        "text": "No puedo decidir por la familia de Eiji.",
+        "expression": "sad"
        },
        {
         "id": "n14",
         "next": "n15",
         "speaker": "reina",
-        "text": "Ni yo. Voy a contar todo ante quienes puedan investigarlo."
+        "text": "Ni yo. Voy a contar todo ante quienes puedan investigarlo.",
+        "expression": "sad"
        },
        {
         "id": "n15",
@@ -4811,43 +5356,50 @@
         "id": "n1",
         "next": "n2",
         "speaker": "reina",
-        "text": "Vine porque quería ver el lugar tranquilo una vez más."
+        "text": "Vine porque quería ver el lugar tranquilo una vez más.",
+        "expression": "sad"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "¿Vas a seguir viniendo?"
+        "text": "¿Vas a seguir viniendo?",
+        "expression": "neutral"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "reina",
-        "text": "No lo sé. Tengo que hablar con gente que debería haber escuchado hace tiempo."
+        "text": "No lo sé. Tengo que hablar con gente que debería haber escuchado hace tiempo.",
+        "expression": "sad"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "player",
-        "text": "¿Tiene que ver con la explosión?"
+        "text": "¿Tiene que ver con la explosión?",
+        "expression": "neutral"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "reina",
-        "text": "Sí. Pero no puedo contártelo en una barra."
+        "text": "Sí. Pero no puedo contártelo en una barra.",
+        "expression": "sad"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "player",
-        "text": "Entonces espero que se lo digas a quienes corresponda."
+        "text": "Entonces espero que se lo digas a quienes corresponda.",
+        "expression": "sad"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "reina",
-        "text": "Eso voy a hacer."
+        "text": "Eso voy a hacer.",
+        "expression": "sad"
        },
        {
         "id": "n8",
@@ -4886,49 +5438,57 @@
         "id": "n1",
         "next": "n2",
         "speaker": "tomo",
-        "text": "Dicen que mañana vuelve a sonar la campana del paso a nivel."
+        "text": "Dicen que mañana vuelve a sonar la campana del paso a nivel.",
+        "expression": "happy"
        },
        {
         "id": "n2",
         "next": "n3",
         "speaker": "mika",
-        "text": "Dicen tantas cosas que ya deberían cobrar entrada."
+        "text": "Dicen tantas cosas que ya deberían cobrar entrada.",
+        "expression": "happy"
        },
        {
         "id": "n3",
         "next": "n4",
         "speaker": "haru",
-        "text": "Yo digo que habría que pintarla de rojo."
+        "text": "Yo digo que habría que pintarla de rojo.",
+        "expression": "happy"
        },
        {
         "id": "n4",
         "next": "n5",
         "speaker": "kaoru",
-        "text": "Dejá la campana quieta."
+        "text": "Dejá la campana quieta.",
+        "expression": "happy"
        },
        {
         "id": "n5",
         "next": "n6",
         "speaker": "haru",
-        "text": "Era una propuesta estética."
+        "text": "Era una propuesta estética.",
+        "expression": "happy"
        },
        {
         "id": "n6",
         "next": "n7",
         "speaker": "tomo",
-        "text": "Yo tengo un nombre comercial para la estación: «Gran Reapertura de Kurose»."
+        "text": "Yo tengo un nombre comercial para la estación: «Gran Reapertura de Kurose».",
+        "expression": "happy"
        },
        {
         "id": "n7",
         "next": "n8",
         "speaker": "mika",
-        "text": "Suena a supermercado."
+        "text": "Suena a supermercado.",
+        "expression": "happy"
        },
        {
         "id": "n8",
         "next": "n9",
         "speaker": "tomo",
-        "text": "Estoy abierto a inversiones."
+        "text": "Estoy abierto a inversiones.",
+        "expression": "happy"
        },
        {
         "id": "n9",
@@ -4973,7 +5533,8 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Reina tomó una decisión que no tenía derecho a tomar. Otros habían permitido riesgos que tampoco debían existir."
+        "text": "Reina tomó una decisión que no tenía derecho a tomar. Otros habían permitido riesgos que tampoco debían existir.",
+        "expression": "sad"
        },
        {
         "id": "n3",
@@ -5028,7 +5589,8 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Haru estaba allí, pero el bolso no explica la explosión. Y la estación no estaba vacía."
+        "text": "Haru estaba allí, pero el bolso no explica la explosión. Y la estación no estaba vacía.",
+        "expression": "sad"
        },
        {
         "id": "n3",
@@ -5080,7 +5642,8 @@
         "id": "n2",
         "next": "n3",
         "speaker": "player",
-        "text": "Hubo una explosión, un sospechoso y muchas cosas que nadie quiso decir."
+        "text": "Hubo una explosión, un sospechoso y muchas cosas que nadie quiso decir.",
+        "expression": "sad"
        },
        {
         "id": "n3",
@@ -5138,7 +5701,8 @@
         "id": "n3",
         "next": "n4",
         "speaker": "player",
-        "text": "Mañana voy a tener que comprar más huevos."
+        "text": "Mañana voy a tener que comprar más huevos.",
+        "expression": "happy"
        },
        {
         "id": "n4",

@@ -83,6 +83,7 @@ namespace LastService
         public string setFlag;
         public string[] requires;     // la línea solo aparece si están todos estos flags
         public string[] requiresAny;  // ...y al menos uno de estos (si hay)
+        public string expression;     // neutral | happy | sad | surprised | uncomfortable (opcional)
     }
 
     [Serializable]

@@ -8,7 +8,55 @@ namespace LastService
     public static class UIKit
     {
         static Font font;
-        public static Font Font => font != null ? font : (font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"));
+        public static Font Font
+        {
+            get
+            {
+                if (font == null) font = Resources.Load<Font>("Fonts/DotGothic16");
+                if (font == null) font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+                return font;
+            }
+        }
+
+        public static readonly Color Cream = new Color(0.95f, 0.88f, 0.74f);
+        static readonly System.Collections.Generic.Dictionary<string, Sprite> sprites =
+            new System.Collections.Generic.Dictionary<string, Sprite>();
+
+        /// <summary>Sprite de Resources/Art/UI (null si no existe: se usa el panel de color provisional).</summary>
+        public static Sprite UISprite(string name)
+        {
+            if (!sprites.TryGetValue(name, out var s))
+            {
+                s = Resources.Load<Sprite>("Art/UI/" + name);
+                sprites[name] = s;
+            }
+            return s;
+        }
+
+        /// <summary>Panel 9-slice con el arte de UI; si falta el sprite, panel liso del color dado.</summary>
+        public static Image MakeSkinnedPanel(string name, Transform parent, string spriteName, Color fallback)
+        {
+            var img = MakePanel(name, parent, fallback);
+            var sp = UISprite(spriteName);
+            if (sp != null)
+            {
+                img.sprite = sp;
+                img.type = sp.border != Vector4.zero ? Image.Type.Sliced : Image.Type.Simple;
+                img.color = Color.white;
+            }
+            return img;
+        }
+
+        public static Image MakeIcon(string name, Transform parent, string spriteName)
+        {
+            var sp = UISprite(spriteName);
+            if (sp == null) return null;
+            var img = Create(name, parent).gameObject.AddComponent<Image>();
+            img.sprite = sp;
+            img.preserveAspect = true;
+            img.raycastTarget = false;
+            return img;
+        }
 
         public static RectTransform Create(string name, Transform parent)
         {
@@ -55,6 +103,21 @@ namespace LastService
             var img = MakePanel(name, parent, background);
             var button = img.gameObject.AddComponent<Button>();
             button.targetGraphic = img;
+            var normal = UISprite("button_normal");
+            if (normal != null)
+            {
+                img.sprite = normal;
+                img.type = Image.Type.Sliced;
+                img.color = Color.white;
+                button.transition = Selectable.Transition.SpriteSwap;
+                button.spriteState = new SpriteState
+                {
+                    highlightedSprite = UISprite("button_highlighted"),
+                    pressedSprite = UISprite("button_pressed"),
+                    selectedSprite = null
+                };
+                textColor = Cream;
+            }
             if (onClick != null) button.onClick.AddListener(() => onClick());
             var text = MakeLabel("Label", img.transform, label, fontSize, TextAnchor.MiddleCenter, textColor);
             text.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(10, 4), new Vector2(-10, -4));

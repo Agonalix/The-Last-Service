@@ -26,19 +26,30 @@ TYPES = {"Principal": "principal", "Opcional": "opcional", "Ambiental": "ambient
 CAST = {"Kaoru": "kaoru", "Reina": "reina", "Tomo": "tomo", "Haru": "haru", "Mika": "mika"}
 VOICES = {"Fumio (voz)": "fumio", "Sota (teléfono)": "sota"}
 
-# Pedido: escena -> (orden de la línea DESPUÉS de la cual se cocina, plato)
+# Pedido: escena -> (fragmento de la línea DESPUÉS de la cual se cocina, plato).
+# Se busca por texto para que no se rompa si cambia la numeración del Excel.
 ORDERS = {
-    "N1_E02": (9, "arroz_huevo"), "N1_E03": (4, "sopa_verduras"), "N1_E04": (6, "arroz_verduras"),
-    "N1_E05": (1, "caldo_huevo"),
-    "N2_E02": (14, "arroz_verduras"), "N2_E03": (11, "arroz_huevo"), "N2_E04": (9, "sopa_verduras"),
-    "N2_E05": (11, "caldo_huevo"),
-    "N3_E01": (13, "sopa_verduras"), "N3_E02": (11, "arroz_huevo"),
-    "N4_E02": (12, "arroz_verduras"), "N4_E03": (10, "arroz_huevo"), "N4_E04": (5, "sopa_verduras"),
-    "N4_E06": (10, "caldo_huevo"),
-    "N5_E03": (10, "caldo_huevo"), "N5_E05": (3, "tomo_supremo"),
-    "N6_E02": (14, "arroz_caldo"), "N6_E04": (12, "arroz_huevo"), "N6_E05": (8, "sopa_verduras"),
-    "N6_E06": (8, "arroz_verduras"),
-    "N7_E04": (8, "sopa_verduras"),
+    "N1_E02": ("Quiero arroz con huevo", "arroz_huevo"),
+    "N1_E03": ("Una sopa de verduras, por favor", "sopa_verduras"),
+    "N1_E04": ("Arroz con verduras. Si queda lindo", "arroz_verduras"),
+    "N1_E05": ("Caldo con huevo. Poco condimento", "caldo_huevo"),
+    "N2_E02": ("Acá. Si salgo corriendo", "arroz_verduras"),
+    "N2_E03": ("No puedo comentar una investigación en curso", "arroz_huevo"),
+    "N2_E04": ("Una sopa, pero por favor", "sopa_verduras"),
+    "N2_E05": ("Mi hija odia cuando hablo así", "caldo_huevo"),
+    "N3_E01": ("No cambies de tema: el tren seguía ahí", "sopa_verduras"),
+    "N3_E02": ("Mi aplicación sí promete", "arroz_huevo"),
+    "N4_E02": ("No sé si esto me vuelve inocente", "arroz_verduras"),
+    "N4_E03": ("No cambies de tema. Estamos en un thriller", "arroz_huevo"),
+    "N4_E04": ("Hay mentiras para proteger", "sopa_verduras"),
+    "N4_E06": ("A vos sí te está sirviendo la tuya", "caldo_huevo"),
+    "N5_E03": ("¿Me preparás el caldo como el primer día?", "caldo_huevo"),
+    "N5_E05": ("Voy a llamarlo «Tomo Supremo»", "tomo_supremo"),
+    "N6_E02": ("Porque sabía que lo correcto era hacer algo", "arroz_caldo"),
+    "N6_E04": ("La respuesta más honesta que escuché", "arroz_huevo"),
+    "N6_E05": ("¿Una sopa como siempre?", "sopa_verduras"),
+    "N6_E06": ("Voy a llevarle arroz", "arroz_verduras"),
+    "N7_E04": ("O con una de plástico", "sopa_verduras"),
 }
 
 # Requisitos de las deducciones (líneas de Sistema con D0x). Solo se muestran/otorgan si se cumplen.
@@ -64,14 +75,18 @@ SCENES = {
 GROUP_ORDER = {"final": ["N7_E08C", "N7_E08B", "N7_E08A"]}
 
 
-# Inserciones del nombre del jugador: (escena, orden) -> (texto original, texto nuevo)
+# Inserciones del nombre del jugador: escena -> [(texto original, texto nuevo)]
 NAME_INSERTS = {
-    ("N1_E02", 1): ("Traigo novedades terribles", "{nombre}, traigo novedades terribles"),
-    ("N1_E07", 3): ("No conviertas", "{nombre}, no conviertas"),
-    ("N4_E06", 10): ("Perdón. A vos", "Perdón, {nombre}. A vos"),
-    ("N7_E01", 7): ("Si descubrís algo, decidí", "Si descubrís algo, {nombre}, decidí"),
-    ("N7_E05", 8): ("Eso espero. Te estoy", "Eso espero, {nombre}. Te estoy"),
+    "N1_E02": [("Traigo novedades terribles", "{nombre}, traigo novedades terribles")],
+    "N1_E07": [("No conviertas", "{nombre}, no conviertas")],
+    "N4_E06": [("Perdón. A vos", "Perdón, {nombre}. A vos")],
+    "N7_E01": [("Si descubrís algo, decidí", "Si descubrís algo, {nombre}, decidí")],
+    "N7_E05": [("Eso espero. Te estoy", "Eso espero, {nombre}. Te estoy")],
+    "N5_E05": [("Detalles de producción.", "Detalles de producción, {nombre}.")],
 }
+
+# Líneas extra de comida dentro del guion: se reconocen por la Activación.
+EXTRA_MARKER = "justo después de servir"
 
 DEFAULT_EXTRAS = ROOT / "Guion" / "The_Last_Service_Extras_Comida.xlsx"
 
@@ -100,6 +115,14 @@ def load_extras(path):
     return extras
 
 
+# Columna opcional "Expresión" en el Excel (por línea). Acepta español o inglés.
+EXPRESSIONS = {"neutral": "neutral", "neutro": "neutral", "feliz": "happy", "contento": "happy", "contenta": "happy",
+               "happy": "happy", "triste": "sad", "sad": "sad", "sorprendido": "surprised", "sorprendida": "surprised",
+               "surprised": "surprised", "incómodo": "uncomfortable", "incomodo": "uncomfortable",
+               "incómoda": "uncomfortable", "incomoda": "uncomfortable", "uncomfortable": "uncomfortable",
+               "unconfortable": "uncomfortable", "uncomfortble": "uncomfortable"}
+
+
 def cell(v):
     return "" if v is None else str(v).strip()
 
@@ -111,7 +134,12 @@ def parse_choice(text):
 
 def convert(xlsx, extras_path=None):
     wb = openpyxl.load_workbook(xlsx, data_only=True)
-    extras = load_extras(extras_path or DEFAULT_EXTRAS)
+    extras = {}
+    inline = any(cell(r[7]).lower().startswith(EXTRA_MARKER)
+                 for ws in wb.worksheets if re.match(r"0\d_Noche_\d", ws.title)
+                 for r in ws.iter_rows(values_only=True) if len(r) > 7)
+    if not inline:
+        extras = load_extras(extras_path or DEFAULT_EXTRAS)
     nights = []
     for ws in wb.worksheets:
         m = re.match(r"0(\d)_Noche_(\d)", ws.title)
@@ -121,26 +149,48 @@ def convert(xlsx, extras_path=None):
         header = cell(ws.cell(1, 1).value)
         title = header.split("/")[-1].strip().capitalize() if "/" in header else header
         scenes = {}
-        for row in ws.iter_rows(min_row=5, values_only=True):
-            row = [cell(c) for c in row[:12]] + [""] * max(0, 12 - len(row))
+        header_row = next(i for i, r in enumerate(ws.iter_rows(min_row=1, max_row=12, values_only=True), 1)
+                          if cell(r[0]) == "Escena")
+        header = [cell(c).lower() for c in next(ws.iter_rows(min_row=header_row, max_row=header_row, values_only=True))]
+        expr_col = next((i for i, h in enumerate(header) if h.startswith("expresi")), None)
+        for full in ws.iter_rows(min_row=header_row + 1, values_only=True):
+            row = [cell(c) for c in full[:12]] + [""] * max(0, 12 - len(full))
             sid, voice, text, order, block, moment, kind, activation, cond, clue = row[:10]
+            expr = EXPRESSIONS.get(cell(full[expr_col]).lower(), "") if expr_col is not None and expr_col < len(full) else ""
             if not sid or sid == "Escena" or not text:
                 continue
+            extra = activation.lower().startswith(EXTRA_MARKER)
             s = scenes.setdefault(sid, {"id": sid, "title": block, "phase": PHASES.index(moment),
-                                        "type": TYPES[kind], "activation": activation, "rows": []})
-            s["rows"].append((int(float(order)) if order else len(s["rows"]) + 1, voice, text, clue))
+                                        "types": [], "rows": []})
+            if not extra:
+                s["types"].append(TYPES[kind])
+            s["rows"].append((int(float(order)) if order else len(s["rows"]) + 1, voice, text, clue, expr, extra))
 
         out_scenes = []
         for sid, s in scenes.items():
+            s["type"] = max(set(s["types"]), key=s["types"].count) if s["types"] else "principal"
             rows = sorted(s["rows"], key=lambda r: r[0])
+            order_at = ORDERS.get(sid)
+            # Si una línea extra de comida quedó antes del pedido, se mueve justo después del pedido.
+            if order_at:
+                idx = next((i for i, r in enumerate(rows) if order_at[0] in r[2]), None)
+                if idx is None:
+                    print(f"AVISO {sid}: no encontré la línea del pedido «{order_at[0]}»")
+                    order_at = None
+                else:
+                    early = [r for r in rows[:idx] if r[5]]
+                    if early:
+                        print(f"AVISO {sid}: {len(early)} línea(s) extra estaban antes del pedido; las muevo después.")
+                        rest = [r for r in rows if r not in early]
+                        j = rest.index(rows[idx]) + 1
+                        rows = rest[:j] + early + rest[j:]
             participants = []
-            for _, voice, _, _ in rows:
+            for _, voice, _, _, _, _ in rows:
                 if voice in CAST and CAST[voice] not in participants:
                     participants.append(CAST[voice])
             nodes = []
-            order_at = ORDERS.get(sid)
-            for i, (num, voice, text, clue) in enumerate(rows):
-                node = {"id": f"n{num}", "next": f"n{rows[i + 1][0]}" if i + 1 < len(rows) else ""}
+            for i, (num, voice, text, clue, expr, is_extra) in enumerate(rows):
+                node = {"id": f"n{i + 1}", "next": f"n{i + 2}" if i + 1 < len(rows) else ""}
                 if voice == "Jugador - elección":
                     node["speaker"] = "player"
                     node["text"] = ""
@@ -155,19 +205,17 @@ def convert(xlsx, extras_path=None):
                             node.update(DEDUCTIONS[clue])
                     elif "TABLERO DESBLOQUEADO" in text:
                         node["setFlag"] = "tablero"
-                elif voice == "Narrador":
-                    node["speaker"] = ""
-                    node["text"] = text
-                elif voice == "Protagonista":
-                    node["speaker"] = "player"
-                    node["text"] = text
                 else:
-                    node["speaker"] = CAST.get(voice) or VOICES.get(voice) or voice.lower()
+                    node["speaker"] = speaker_id(voice)
                     node["text"] = text
-                ins = NAME_INSERTS.get((sid, num))
-                if ins and ins[0] in node.get("text", ""):
-                    node["text"] = node["text"].replace(ins[0], ins[1], 1)
-                if order_at and order_at[0] == num:
+                if expr:
+                    node["expression"] = expr
+                if is_extra:
+                    node["requires"] = ["excelente_" + sid]
+                for old_t, new_t in NAME_INSERTS.get(sid, []):
+                    if old_t in node.get("text", ""):
+                        node["text"] = node["text"].replace(old_t, new_t, 1)
+                if order_at and order_at[0] in text and not is_extra:
                     node["order"] = order_at[1]
                 nodes.append(node)
 

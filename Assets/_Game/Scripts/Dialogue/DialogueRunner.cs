@@ -13,6 +13,9 @@ namespace LastService
         /// <summary>(plato, continuar). Se llama cuando una línea con pedido termina.</summary>
         public event Action<string, Action> OrderRequested;
 
+        /// <summary>(id de quien habla, expresión o vacío). Se llama al mostrar cada línea.</summary>
+        public event Action<string, string> LineShown;
+
         readonly GameDatabase db;
         readonly GameState state;
         readonly DialogueView view;
@@ -95,6 +98,7 @@ namespace LastService
                         choiceLabels.Add(Format(choice.text));
                     }
 
+            LineShown?.Invoke(n.speaker, n.expression);
             ResolveSpeaker(n.speaker, out var speakerName, out var color, out var body);
             view.Show(speakerName, color, Format(n.text), choiceLabels, body);
         }

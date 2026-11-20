@@ -20,12 +20,14 @@ namespace LastService
             root = UIKit.Create("Nombre", canvas).Stretch(Vector2.zero, Vector2.one);
             root.gameObject.AddComponent<Image>().color = new Color(0.05f, 0.04f, 0.07f, 1f);
 
-            UIKit.MakeLabel("Titulo", root, "THE LAST SERVICE", 72, TextAnchor.MiddleCenter, UIKit.Hex("#F2C14E"))
+            var logo = UIKit.MakeIcon("Logo", root, "logo");
+            if (logo != null) logo.rectTransform.Stretch(new Vector2(0.3f, 0.62f), new Vector2(0.7f, 0.92f));
+            else UIKit.MakeLabel("Titulo", root, "THE LAST SERVICE", 72, TextAnchor.MiddleCenter, UIKit.Hex("#F2C14E"))
                 .rectTransform.Stretch(new Vector2(0, 0.66f), new Vector2(1, 0.82f));
             UIKit.MakeLabel("Pregunta", root, "¿Cómo te llamás?", 40, TextAnchor.MiddleCenter, Color.white)
                 .rectTransform.Stretch(new Vector2(0, 0.52f), new Vector2(1, 0.6f));
 
-            var field = UIKit.MakePanel("Campo", root, new Color(0.95f, 0.93f, 0.88f));
+            var field = UIKit.MakeSkinnedPanel("Campo", root, "clue_card", new Color(0.95f, 0.93f, 0.88f));
             field.rectTransform.Stretch(new Vector2(0.35f, 0.4f), new Vector2(0.65f, 0.49f));
             var text = UIKit.MakeLabel("Text", field.transform, "", 40, TextAnchor.MiddleCenter, new Color(0.1f, 0.08f, 0.08f));
             text.supportRichText = false;

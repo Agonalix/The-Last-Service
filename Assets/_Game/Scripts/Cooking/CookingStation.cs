@@ -20,6 +20,7 @@ namespace LastService
             public Image image;
             public Text label;
             public Color color;
+            public Sprite normalSprite;
         }
 
         const int MaxSteps = 6;
@@ -51,7 +52,7 @@ namespace LastService
             root = UIKit.Create("Cocina", canvas).Stretch(Vector2.zero, Vector2.one);
             root.gameObject.AddComponent<Image>().color = new Color(0, 0, 0, 0.65f);
 
-            var win = UIKit.MakePanel("Ventana", root, new Color(0.17f, 0.12f, 0.1f, 0.98f)).rectTransform
+            var win = UIKit.MakeSkinnedPanel("Ventana", root, "dialogue_box", new Color(0.17f, 0.12f, 0.1f, 0.98f)).rectTransform
                 .Stretch(new Vector2(0.1f, 0.07f), new Vector2(0.9f, 0.93f));
 
             title = UIKit.MakeLabel("Pedido", win, "", 40, TextAnchor.MiddleCenter, Color.white);
@@ -79,8 +80,9 @@ namespace LastService
             {
                 var ing = db.Cooking.ingredients[i];
                 string id = ing.id;
-                UIKit.MakeButton(id, ingRow, $"{i + 1}. {ing.name}", GameDatabase.ParseColor(ing.color, Color.white),
+                var b = UIKit.MakeButton(id, ingRow, $"{i + 1}. {ing.name}", GameDatabase.ParseColor(ing.color, Color.white),
                     DarkText, () => AddIngredient(id), 26);
+                AddIcon(b, "icon_" + id);
             }
 
             UIKit.MakeLabel("EspTitulo", win, "Especia (opcional, una sola)", 26, TextAnchor.LowerLeft, grey)
@@ -90,8 +92,10 @@ namespace LastService
             {
                 string id = s.id;
                 var color = GameDatabase.ParseColor(s.color, Color.white);
-                var b = UIKit.MakeButton(id, spiceRow, s.name, color, DarkText, () => ToggleSpice(id), 26);
-                spiceButtons.Add(new SpiceButton { id = id, name = s.name, image = (Image)b.targetGraphic, label = UIKit.LabelOf(b), color = color });
+                var b = UIKit.MakeButton(id, spiceRow, s.name, color, DarkText, () => ToggleSpice(id), 24);
+                AddIcon(b, "icon_" + id);
+                var img = (Image)b.targetGraphic;
+                spiceButtons.Add(new SpiceButton { id = id, name = s.name, image = img, label = UIKit.LabelOf(b), color = color, normalSprite = img.sprite });
             }
 
             var actions = Row("Acciones", win, new Vector2(0.04f, 0.03f), new Vector2(0.96f, 0.14f));
@@ -101,13 +105,24 @@ namespace LastService
             UIKit.MakeButton("Recetario", actions, "Recetario [R]", btnColor, Color.white, ToggleRecipes, 24);
             UIKit.MakeButton("Servir", actions, "Servir [Enter]", UIKit.Hex("#C0392B"), Color.white, Serve, 26);
 
-            recipePanel = UIKit.MakePanel("RecetarioPanel", root, new Color(0.96f, 0.93f, 0.85f, 0.98f)).gameObject;
+            recipePanel = UIKit.MakeSkinnedPanel("RecetarioPanel", root, "paper", new Color(0.96f, 0.93f, 0.85f, 0.98f)).gameObject;
             ((RectTransform)recipePanel.transform).Stretch(new Vector2(0.56f, 0.2f), new Vector2(0.88f, 0.86f));
             var recipeText = UIKit.MakeLabel("Texto", recipePanel.transform, BuildRecipeText(), 24, TextAnchor.UpperLeft, DarkText);
-            recipeText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(24, 20), new Vector2(-24, -20));
+            recipeText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(48, 44), new Vector2(-48, -44));
             recipePanel.SetActive(false);
 
             root.gameObject.SetActive(false);
+        }
+
+        /// <summary>Ícono a la izquierda del botón (si existe el sprite); corre el texto a la derecha.</summary>
+        static void AddIcon(Button b, string spriteName)
+        {
+            var icon = UIKit.MakeIcon("Icono", b.transform, spriteName);
+            if (icon == null) return;
+            icon.rectTransform.Stretch(new Vector2(0, 0), new Vector2(0, 1), new Vector2(10, 6), new Vector2(76, -6));
+            var label = UIKit.LabelOf(b);
+            label.rectTransform.offsetMin = new Vector2(80, label.rectTransform.offsetMin.y);
+            label.alignment = TextAnchor.MiddleLeft;
         }
 
         static RectTransform Row(string name, Transform parent, Vector2 min, Vector2 max)
@@ -243,7 +258,10 @@ namespace LastService
             foreach (var sb in spiceButtons)
             {
                 bool selected = sb.id == spice;
-                sb.image.color = selected ? sb.color : Color.Lerp(sb.color, Color.black, 0.45f);
+                if (sb.normalSprite != null && sb.normalSprite != Shapes.Square && UIKit.UISprite("button_highlighted") != null)
+                    sb.image.sprite = selected ? UIKit.UISprite("button_highlighted") : sb.normalSprite;
+                else
+                    sb.image.color = selected ? sb.color : Color.Lerp(sb.color, Color.black, 0.45f);
                 sb.label.text = selected ? "● " + sb.name : sb.name;
             }
         }

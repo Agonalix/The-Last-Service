@@ -18,6 +18,7 @@ namespace LastService
         RectTransform root;
         RectTransform choicesRoot;
         Text nameText;
+        Image namePlate;
         Text bodyText;
         Text hintText;
         readonly List<Button> choiceButtons = new List<Button>();
@@ -35,17 +36,28 @@ namespace LastService
             root = UIKit.Create("Dialogo", canvas).Stretch(new Vector2(0.08f, 0.03f), new Vector2(0.92f, 0.32f));
             var bg = root.gameObject.AddComponent<Image>();
             bg.color = new Color(0.07f, 0.06f, 0.09f, 0.94f);
+            var boxSprite = UIKit.UISprite("dialogue_box");
+            if (boxSprite != null)
+            {
+                bg.sprite = boxSprite;
+                bg.type = Image.Type.Sliced;
+                bg.color = Color.white;
+            }
             var clickArea = root.gameObject.AddComponent<Button>();
             clickArea.targetGraphic = bg;
             clickArea.transition = Selectable.Transition.None;
             clickArea.onClick.AddListener(OnContinueInput);
 
-            nameText = UIKit.MakeLabel("Nombre", root, "", 34, TextAnchor.UpperLeft, Color.white);
-            nameText.fontStyle = FontStyle.Bold;
-            nameText.rectTransform.Stretch(new Vector2(0, 1), new Vector2(1, 1), new Vector2(36, -62), new Vector2(-36, -14));
+            namePlate = UIKit.MakeSkinnedPanel("Placa", root, "nameplate", new Color(0, 0, 0, 0));
+            namePlate.rectTransform.anchorMin = namePlate.rectTransform.anchorMax = new Vector2(0, 1);
+            namePlate.rectTransform.pivot = new Vector2(0, 0.5f);
+            namePlate.rectTransform.sizeDelta = new Vector2(320, 62);
+            namePlate.rectTransform.anchoredPosition = new Vector2(28, 0);
+            nameText = UIKit.MakeLabel("Nombre", namePlate.transform, "", 32, TextAnchor.MiddleCenter, Color.white);
+            nameText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(12, 4), new Vector2(-12, -4));
 
             bodyText = UIKit.MakeLabel("Texto", root, "", 32, TextAnchor.UpperLeft, DefaultBody);
-            bodyText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(36, 40), new Vector2(-36, -70));
+            bodyText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(48, 40), new Vector2(-48, -48));
 
             hintText = UIKit.MakeLabel("Ayuda", root, "", 20, TextAnchor.LowerRight, new Color(1, 1, 1, 0.45f));
             hintText.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(36, 12), new Vector2(-24, -12));
@@ -67,6 +79,7 @@ namespace LastService
             root.gameObject.SetActive(true);
             choicesRoot.gameObject.SetActive(true);
             nameText.text = speakerName ?? "";
+            namePlate.gameObject.SetActive(!string.IsNullOrEmpty(speakerName));
             nameText.color = nameColor;
             bodyText.color = bodyColor ?? DefaultBody;
             fullText = text ?? "";
