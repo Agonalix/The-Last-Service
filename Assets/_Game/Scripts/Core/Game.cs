@@ -33,7 +33,8 @@ namespace LastService
         static readonly float[] StoolPx = { 316f, 550f, 784f, 1028f, 1274f, 1500f };
         const float CharTopPx = 360f, CharBottomPx = 700f, CharWidthPx = 140f;   // rectángulo provisional
         const float PortraitBottomPx = 630f, PortraitHeightPx = 300f;           // retratos reales
-        const float DishCenterYPx = 606f, DishSizePx = 118f;
+        const float DishCenterYPx = 610f, DishSizePx = 130f;
+        const float ShadowTopPx = 586f; // borde de atrás de la barra: ahí empieza la sombra de cada personaje
         static readonly Color Dimmed = new Color(0.72f, 0.72f, 0.72f, 1f);
 
         // Ritmo: la barra queda un momento como está antes de que entre alguien (acá irá la campanita),
@@ -62,9 +63,11 @@ namespace LastService
         CorkBoard board;
         SettingsScreen settings;
         Button settingsButton, notebookButton;
+        Image notebookOutline; // contorno amarillo del cuaderno al pasar el mouse
         RectTransform topBar;
         // Nombres: visibles durante la primera visita de cada personaje; después, solo al pasar el mouse.
         readonly HashSet<string> namesAlways = new HashSet<string>();
+        readonly Dictionary<string, SpriteRenderer> shadowsById = new Dictionary<string, SpriteRenderer>();
         readonly HashSet<string> leaving = new HashSet<string>();
         readonly Dictionary<string, SpriteRenderer[]> outlines = new Dictionary<string, SpriteRenderer[]>();
         string hovered;
@@ -655,11 +658,14 @@ namespace LastService
             go.transform.SetParent(world, false);
             var sr = go.AddComponent<SpriteRenderer>();
             sr.sprite = sprite;
-            sr.sortingOrder = 11; // delante de la barra
+            sr.sortingOrder = 12; // delante de la barra y de las sombras
             float size = DishSizePx / ArtHeightPx * WorldHeight;
             float scale = size / Mathf.Max(sprite.bounds.size.x, sprite.bounds.size.y);
             go.transform.localScale = new Vector3(scale, scale, 1f);
             go.transform.localPosition = PxToWorld(xPx, DishCenterYPx);
+            // El plato queda dentro de la sombra del cliente (la luz viene de atrás): más oscuro.
+            float k = Mathf.Clamp01(Tuning.Get.dishBrightness);
+            sr.color = new Color(k, k * 0.95f, k * 0.9f, 1f);
             return sr;
         }
 
@@ -671,6 +677,8 @@ namespace LastService
             labelsById.Remove(id);
             if (dishesById.TryGetValue(id, out var dish) && dish != null) Destroy(dish);
             dishesById.Remove(id);
+            if (shadowsById.TryGetValue(id, out var shadow) && shadow != null) Destroy(shadow.gameObject);
+            shadowsById.Remove(id);
             seats.Remove(id);
             outlines.Remove(id);
             namesAlways.Remove(id);
@@ -726,6 +734,13 @@ namespace LastService
 
         void LateUpdate()
         {
+            // La sombra aparece y se va junto con el personaje.
+            foreach (var kv in shadowsById)
+            {
+                if (kv.Value == null) continue;
+                float a = bodiesById.TryGetValue(kv.Key, out var b) && b != null ? b.color.a : 0f;
+                kv.Value.color = new Color(1f, 1f, 1f, a * Tuning.Get.characterShadowAlpha);
+            }
             if (cam == null) return;
             foreach (var l in labelsById.Values)
             {
@@ -783,6 +798,7 @@ namespace LastService
                 labelHeight = size.y * 0.5f + 0.15f;
             }
             bodiesById[c.id] = body;
+            SpawnShadow(c.id, stool);
             AddLabel(c.id, body.transform, labelHeight, c.name);
             if (portrait != null) outlines[c.id] = MakeOutline(body);
             // Nombre fijo solo la primera vez que aparece cada personaje en la noche 1; después, solo con el mouse encima.
@@ -793,6 +809,28 @@ namespace LastService
                 namesAlways.Add(c.id);
             }
             return body;
+        }
+
+        /// <summary>
+        /// Sombra del personaje sobre la barra (la luz viene de atrás, de las ventanas y las lámparas).
+        /// Arte: Resources/Art/Shadows/&lt;id&gt;.png, hecho a 2x (la mitad de sus píxeles = píxeles del fondo).
+        /// La intensidad se ajusta con characterShadowAlpha en tuning.json.
+        /// </summary>
+        void SpawnShadow(string id, int stool)
+        {
+            var sprite = Resources.Load<Sprite>("Art/Shadows/" + id);
+            if (sprite == null) return;
+            var go = new GameObject("Sombra_" + id);
+            go.transform.SetParent(world, false);
+            var sr = go.AddComponent<SpriteRenderer>();
+            sr.sprite = sprite;
+            sr.sortingOrder = 11; // sobre la barra, debajo de los platos
+            float widthPx = sprite.rect.width * 0.5f, heightPx = sprite.rect.height * 0.5f;
+            float scale = widthPx / ArtHeightPx * WorldHeight / sprite.bounds.size.x;
+            go.transform.localScale = new Vector3(scale, scale, 1f);
+            go.transform.localPosition = PxToWorld(StoolPx[stool], ShadowTopPx + heightPx * 0.5f);
+            sr.color = new Color(1f, 1f, 1f, 0f);
+            shadowsById[id] = sr;
         }
 
         /// <summary>Contorno para el mouse: cuatro copias del retrato corridas un poquito, detrás, en color claro.</summary>
@@ -1023,6 +1061,17 @@ namespace LastService
                 nbRect.pivot = new Vector2(1f, 1f);
                 nbRect.sizeDelta = new Vector2(130, 130);
                 nbRect.anchoredPosition = new Vector2(-20, -80);
+                // Contorno (Art/UI/notebook_button_outline.png: mismo dibujo con 16 px de margen por lado sobre 256).
+                var outlineSprite = UIKit.UISprite("notebook_button_outline");
+                if (outlineSprite != null)
+                {
+                    notebookOutline = UIKit.MakePanel("Contorno", nbRect, Color.white);
+                    notebookOutline.sprite = outlineSprite;
+                    notebookOutline.raycastTarget = false;
+                    float m = 130f * 16f / 256f;
+                    notebookOutline.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(-m, -m), new Vector2(m, m));
+                    notebookOutline.gameObject.SetActive(false);
+                }
             }
             else nbRect.Stretch(new Vector2(0.865f, 0.865f), new Vector2(0.99f, 0.92f));
 
@@ -1038,6 +1087,13 @@ namespace LastService
             if (settingsButton.gameObject.activeSelf != show) settingsButton.gameObject.SetActive(show);
             bool showNotebook = show && nightIndex >= 0 && !card.IsOpen && !crawl.IsOpen && !nameEntry.IsOpen;
             if (notebookButton.gameObject.activeSelf != showNotebook) notebookButton.gameObject.SetActive(showNotebook);
+            if (notebookOutline != null)
+            {
+                var mouse = Mouse.current;
+                bool over = showNotebook && mouse != null && notebookButton.interactable
+                    && RectTransformUtility.RectangleContainsScreenPoint((RectTransform)notebookButton.transform, mouse.position.ReadValue(), null);
+                if (notebookOutline.gameObject.activeSelf != over) notebookOutline.gameObject.SetActive(over);
+            }
             if (topBar.GetSiblingIndex() != topBar.parent.childCount - 1) topBar.SetAsLastSibling();
         }
 

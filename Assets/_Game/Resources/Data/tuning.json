@@ -50,6 +50,10 @@
   "_final": "endingCrawlSpeed = velocidad del texto del final (píxeles por segundo). endingCrawlFastMultiplier = cuánto acelera al mantener clic / Espacio.",
   "endingCrawlSpeed": 38,
   "endingCrawlFastMultiplier": 4,
+  "_sombras": "characterShadowAlpha = qué tan oscura es la sombra de los personajes sobre la barra (0 = sin sombra, 1 = máxima).",
+  "characterShadowAlpha": 0.8,
+  "_platos": "dishBrightness = brillo de los platos servidos (1 = como el dibujo, menos = más en sombra).",
+  "dishBrightness": 0.7,
   "_cocina_pausa": "pauseBeforeCookingWindow = respiro antes de que aparezca la ventana de cocina.",
   "pauseBeforeCookingWindow": 0.6,
 
