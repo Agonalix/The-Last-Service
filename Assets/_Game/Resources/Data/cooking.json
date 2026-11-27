@@ -1,30 +1,51 @@
 {
-  "ingredients": [
-    { "id": "arroz",    "name": "Arroz",    "color": "#F3EEDF" },
-    { "id": "huevo",    "name": "Huevo",    "color": "#F4A259" },
-    { "id": "verduras", "name": "Verduras", "color": "#7FB069" },
-    { "id": "caldo",    "name": "Caldo",    "color": "#C98A4B" }
-  ],
   "spices": [
-    { "id": "pimenton",  "name": "Pimentón ahumado", "color": "#D0553B" },
-    { "id": "provenzal", "name": "Provenzal",        "color": "#8FBF7A" },
-    { "id": "oregano",   "name": "Orégano",          "color": "#A3B55A" },
-    { "id": "sesamo",    "name": "Sésamo tostado",   "color": "#D9B26F" }
+    {
+      "id": "smoked_paprika",
+      "name": "Pimentón ahumado",
+      "color": "#D0553B"
+    },
+    {
+      "id": "herbes_de_provence",
+      "name": "Hierbas de Provenza",
+      "color": "#8FBF7A"
+    },
+    {
+      "id": "oregano",
+      "name": "Orégano",
+      "color": "#A3B55A"
+    },
+    {
+      "id": "toasted_sesame",
+      "name": "Sésamo tostado",
+      "color": "#D9B26F"
+    }
   ],
   "dishes": [
-    { "id": "arroz_huevo",    "name": "Arroz con huevo",    "steps": ["arroz", "huevo"],                       "pairsWith": ["sesamo"] },
-    { "id": "sopa_verduras",  "name": "Sopa de verduras",   "steps": ["caldo", "verduras"],                    "pairsWith": ["provenzal"] },
-    { "id": "arroz_verduras", "name": "Arroz con verduras", "steps": ["arroz", "verduras"],                    "pairsWith": ["oregano"] },
-    { "id": "caldo_huevo",    "name": "Caldo con huevo",    "steps": ["caldo", "huevo"],                       "pairsWith": ["sesamo"] },
-    { "id": "arroz_caldo",    "name": "Arroz con caldo",    "steps": ["arroz", "caldo"],                       "pairsWith": ["pimenton"] },
-    { "id": "tomo_supremo",   "name": "Tomo Supremo",       "steps": ["arroz", "verduras", "huevo", "caldo"],  "pairsWith": ["pimenton"] }
+    {
+      "id": "arroz_huevo",
+      "name": "Arroz con huevo"
+    },
+    {
+      "id": "sopa_verduras",
+      "name": "Sopa de verduras"
+    },
+    {
+      "id": "arroz_verduras",
+      "name": "Arroz con verduras"
+    },
+    {
+      "id": "caldo_huevo",
+      "name": "Caldo con huevo"
+    },
+    {
+      "id": "arroz_caldo",
+      "name": "Arroz con caldo"
+    },
+    {
+      "id": "tomo_supremo",
+      "name": "Tomo Supremo"
+    }
   ],
-  "trust": {
-    "correctDish": 1,
-    "pairedSpice": 1,
-    "favoriteSpice": 2,
-    "dislikedSpice": -2,
-    "wrongDish": 0,
-    "greatThreshold": 3
-  }
+  "takeoutDish": "arroz_huevo"
 }

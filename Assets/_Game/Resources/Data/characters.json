@@ -1,11 +1,64 @@
 {
   "characters": [
-    { "id": "kaoru", "name": "Kaoru", "color": "#B08968", "favoriteSpice": "sesamo",    "dislikedSpice": "pimenton" },
-    { "id": "reina", "name": "Reina", "color": "#6D8BC9", "favoriteSpice": "ninguna",   "dislikedSpice": "pimenton" },
-    { "id": "tomo",  "name": "Tomo",  "color": "#E9A23B", "favoriteSpice": "pimenton",  "dislikedSpice": "provenzal" },
-    { "id": "haru",  "name": "Haru",  "color": "#9B6FB5", "favoriteSpice": "oregano",   "dislikedSpice": "sesamo" },
-    { "id": "mika",  "name": "Mika",  "color": "#E07A8F", "favoriteSpice": "provenzal", "dislikedSpice": "oregano" },
-    { "id": "fumio", "name": "Fumio", "color": "#A7A29A", "favoriteSpice": "", "dislikedSpice": "" },
-    { "id": "sota",  "name": "Sota (teléfono)", "color": "#9FB4C7", "favoriteSpice": "", "dislikedSpice": "" }
+    {
+      "id": "kaoru",
+      "name": "Kaoru",
+      "color": "#B08968",
+      "favoriteSpice": "toasted_sesame",
+      "dislikedSpice": "smoked_paprika",
+      "reactionFavorite": "Ah, el sésamo tostado. Me hiciste acordar a cuando cocinaba acá.",
+      "reactionNeutral": "Está rico. No es exactamente como lo hacía yo, pero está bien.",
+      "reactionDisliked": "No es mi sazón de siempre, pero se agradece."
+    },
+    {
+      "id": "reina",
+      "name": "Reina",
+      "color": "#6D8BC9",
+      "favoriteSpice": "oregano",
+      "dislikedSpice": "smoked_paprika",
+      "reactionFavorite": "La cantidad justa de orégano. Gracias.",
+      "reactionNeutral": "Está bien. Gracias por cocinar.",
+      "reactionDisliked": "Para mí el condimento domina demasiado. Pero gracias."
+    },
+    {
+      "id": "tomo",
+      "name": "Tomo",
+      "color": "#E9A23B",
+      "favoriteSpice": "smoked_paprika",
+      "dislikedSpice": "herbes_de_provence",
+      "reactionFavorite": "¡Ese gusto ahumado! Esto merece una reseña de cinco estrellas.",
+      "reactionNeutral": "Se deja comer. Le pondría un poco más de personalidad.",
+      "reactionDisliked": "Mmm, no es mi favorito. Igual desaparece en treinta segundos."
+    },
+    {
+      "id": "haru",
+      "name": "Haru",
+      "color": "#9B6FB5",
+      "favoriteSpice": "smoked_paprika",
+      "dislikedSpice": "toasted_sesame",
+      "reactionFavorite": "Bien. Tiene ese toque ahumado que me gusta. No te agrandés.",
+      "reactionNeutral": "Está bien. No todo tiene que llamar la atención.",
+      "reactionDisliked": "Le falta un poco de humo, pero zafa."
+    },
+    {
+      "id": "mika",
+      "name": "Mika",
+      "color": "#E07A8F",
+      "favoriteSpice": "herbes_de_provence",
+      "dislikedSpice": "smoked_paprika",
+      "reactionFavorite": "Uf, el aroma de esas hierbas. Me arreglaste la noche.",
+      "reactionNeutral": "Está rico. Sos mejor que la cafetería de mi oficina.",
+      "reactionDisliked": "No era el sabor que buscaba, pero igual te lo agradezco."
+    },
+    {
+      "id": "fumio",
+      "name": "Fumio (voz)",
+      "color": "#A7A29A"
+    },
+    {
+      "id": "sota",
+      "name": "Sota (teléfono)",
+      "color": "#9FB4C7"
+    }
   ]
 }

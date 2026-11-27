@@ -1,0 +1,15 @@
+{
+  "characters": ["kaoru", "reina", "tomo", "haru", "mika"],
+  "links": [
+    { "clue": "P02", "characters": ["haru"] },
+    { "clue": "P03", "characters": ["tomo", "haru"] },
+    { "clue": "P04", "characters": ["mika"] },
+    { "clue": "P05", "characters": ["reina"] },
+    { "clue": "P06", "characters": ["haru"] },
+    { "clue": "P07", "characters": ["kaoru"] },
+    { "clue": "P09", "characters": ["haru"] },
+    { "clue": "P10", "characters": ["kaoru"] },
+    { "clue": "P12", "characters": ["reina", "kaoru"] },
+    { "clue": "P13", "characters": ["reina"] }
+  ]
+}

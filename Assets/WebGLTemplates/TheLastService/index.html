@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{{ PRODUCT_NAME }}}</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0b090d; overflow: hidden; }
+    #wrap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+    #unity-canvas { width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16)); background: #0b090d; display: block; }
+    #loading { position: absolute; inset: 0; background: #0b090d url("TemplateData/loading.jpg") center / cover no-repeat; }
+    #bar { position: absolute; left: 30%; right: 30%; bottom: 8%; height: 10px; border: 2px solid #f2c14e; background: rgba(0,0,0,.55); }
+    #fill { height: 100%; width: 0; background: #f2c14e; }
+    #msg { position: absolute; left: 0; right: 0; bottom: 3%; text-align: center; color: #f2e1bd; font: 16px monospace; }
+  </style>
+</head>
+<body>
+  <div id="wrap"><canvas id="unity-canvas" tabindex="-1"></canvas></div>
+  <div id="loading"><div id="bar"><div id="fill"></div></div><div id="msg">Abriendo el restaurante…</div></div>
+  <script>
+    var buildUrl = "Build";
+    var config = {
+      dataUrl: buildUrl + "/{{{ DATA_FILENAME }}}",
+      frameworkUrl: buildUrl + "/{{{ FRAMEWORK_FILENAME }}}",
+#if USE_THREADS
+      workerUrl: buildUrl + "/{{{ WORKER_FILENAME }}}",
+#endif
+#if USE_WASM
+      codeUrl: buildUrl + "/{{{ CODE_FILENAME }}}",
+#endif
+#if MEMORY_FILENAME
+      memoryUrl: buildUrl + "/{{{ MEMORY_FILENAME }}}",
+#endif
+#if SYMBOLS_FILENAME
+      symbolsUrl: buildUrl + "/{{{ SYMBOLS_FILENAME }}}",
+#endif
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+      productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+      productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+    };
+    var canvas = document.querySelector("#unity-canvas");
+    var fill = document.querySelector("#fill");
+    var script = document.createElement("script");
+    script.src = buildUrl + "/{{{ LOADER_FILENAME }}}";
+    script.onload = function () {
+      createUnityInstance(canvas, config, function (p) { fill.style.width = (100 * p) + "%"; })
+        .then(function () { document.querySelector("#loading").style.display = "none"; canvas.focus(); })
+        .catch(function (e) { document.querySelector("#msg").textContent = "No se pudo cargar: " + e; });
+    };
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>

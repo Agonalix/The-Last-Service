@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 11c04e441d896944e83a91c09d6673ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3750330902804506183
+    second: logo_simetrico_0
+  - first:
+      213: 5511468697051103156
+    second: logo_simetrico_1
+  - first:
+      213: 660947558955641399
+    second: logo_simetrico_2
+  - first:
+      213: 4880255268038569119
+    second: logo_simetrico_3
+  - first:
+      213: -7711341149547991490
+    second: logo_simetrico_4
+  - first:
+      213: -6089089501553505359
+    second: logo_simetrico_5
+  - first:
+      213: -8595776597753799374
+    second: logo_simetrico_6
+  - first:
+      213: 2911137150677652647
+    second: logo_simetrico_7
+  - first:
+      213: 2090078196579138937
+    second: logo_simetrico_8
+  - first:
+      213: -7428260930929974946
+    second: logo_simetrico_9
+  - first:
+      213: 4593517897386631125
+    second: logo_simetrico_10
+  - first:
+      213: -7792845921289662785
+    second: logo_simetrico_11
+  - first:
+      213: 9169849454921571486
+    second: logo_simetrico_12
+  - first:
+      213: -1878276808600335429
+    second: logo_simetrico_13
+  - first:
+      213: -4764153093509240688
+    second: logo_simetrico_14
+  - first:
+      213: -990752807395742203
+    second: logo_simetrico_15
+  - first:
+      213: -1974487693718236374
+    second: logo_simetrico_16
+  - first:
+      213: 2824632980688568165
+    second: logo_simetrico_17
+  - first:
+      213: -8061307028563195360
+    second: logo_simetrico_18
+  - first:
+      213: -6423823233317153831
+    second: logo_simetrico_19
+  - first:
+      213: 6332096082223482720
+    second: logo_simetrico_20
+  - first:
+      213: -8494823406240035848
+    second: logo_simetrico_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: logo_simetrico_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 235
+        width: 24
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9da2cf9e524fbc0800000000000000
+      internalID: -3750330902804506183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_1
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 235
+        width: 24
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf7a66349bac7c40800000000000000
+      internalID: 5511468697051103156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_2
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 235
+        width: 24
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a66b29d482c2900800000000000000
+      internalID: 660947558955641399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 211
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ceaa04f462ab340800000000000000
+      internalID: 4880255268038569119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_4
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 211
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ee657b410dbf490800000000000000
+      internalID: -7711341149547991490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_5
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 211
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbc7561c553f7ba0800000000000000
+      internalID: -6089089501553505359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_6
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 211
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dd44a0abaa5b880800000000000000
+      internalID: -8595776597753799374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_7
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 211
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4959e80df666820800000000000000
+      internalID: 2911137150677652647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_8
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 211
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d73ebcb03710d10800000000000000
+      internalID: 2090078196579138937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_9
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 211
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51a1093a0489e890800000000000000
+      internalID: -7428260930929974946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_10
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 235
+        width: 24
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df112fa0347fbf30800000000000000
+      internalID: 4593517897386631125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_11
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 235
+        width: 24
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe8d204cef3ad390800000000000000
+      internalID: -7792845921289662785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_12
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 235
+        width: 24
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cd86cce79d14f70800000000000000
+      internalID: 9169849454921571486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_13
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 73
+        width: 202
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbc581b1350fe5e0800000000000000
+      internalID: -1878276808600335429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_14
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 43
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098adc5c00452edb0800000000000000
+      internalID: -4764153093509240688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_15
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 43
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ea4f622932042f0800000000000000
+      internalID: -990752807395742203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_16
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 43
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a235b8267e53994e0800000000000000
+      internalID: -1974487693718236374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_17
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 43
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f7bcafabc133720800000000000000
+      internalID: 2824632980688568165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_18
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 43
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a8129d7fb702090800000000000000
+      internalID: -8061307028563195360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_19
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 43
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3da3eddcef9d6a0800000000000000
+      internalID: -6423823233317153831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_20
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 43
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067c29086df10e750800000000000000
+      internalID: 6332096082223482720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_simetrico_21
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 73
+        width: 202
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb83699e135c1a80800000000000000
+      internalID: -8494823406240035848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      logo_simetrico_0: -3750330902804506183
+      logo_simetrico_1: 5511468697051103156
+      logo_simetrico_10: 4593517897386631125
+      logo_simetrico_11: -7792845921289662785
+      logo_simetrico_12: 9169849454921571486
+      logo_simetrico_13: -1878276808600335429
+      logo_simetrico_14: -4764153093509240688
+      logo_simetrico_15: -990752807395742203
+      logo_simetrico_16: -1974487693718236374
+      logo_simetrico_17: 2824632980688568165
+      logo_simetrico_18: -8061307028563195360
+      logo_simetrico_19: -6423823233317153831
+      logo_simetrico_2: 660947558955641399
+      logo_simetrico_20: 6332096082223482720
+      logo_simetrico_21: -8494823406240035848
+      logo_simetrico_3: 4880255268038569119
+      logo_simetrico_4: -7711341149547991490
+      logo_simetrico_5: -6089089501553505359
+      logo_simetrico_6: -8595776597753799374
+      logo_simetrico_7: 2911137150677652647
+      logo_simetrico_8: 2090078196579138937
+      logo_simetrico_9: -7428260930929974946
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

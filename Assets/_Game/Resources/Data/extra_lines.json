@@ -1,0 +1,4 @@
+{
+ "_LEEME": "Líneas agregadas fuera del guion: before = se dice justo antes de esa línea del guion; after = justo después. speaker: id del personaje, player, o vacío para el narrador. Vacío desde el guion V8 (las transiciones de pedidos ya están en el Excel).",
+ "lines": []
+}

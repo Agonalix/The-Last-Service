@@ -1,0 +1,59 @@
+{
+  "_LEEME": "Valores para ajustar a mano. Editá con Unity en Stop y dale Play: se leen al empezar. Volúmenes de 0 a 1 (se multiplican por los deslizadores de Ajustes). Tiempos en segundos. Las claves que empiezan con _ son notas y no hacen nada.",
+
+  "_musica": "musicVolume = volumen base de toda la música. musicPerNight = multiplicador por tema, noche 1 a 7 (1 = igual, 0.8 = un poco más bajo).",
+  "musicVolume": 0.35,
+  "musicPerNight": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+  "musicFadeIn": 2.5,
+  "musicFadeOutAtEnd": 4.0,
+  "musicGapBeforeRestart": 1.5,
+  "musicChangeFade": 1.5,
+
+  "_puerta": "Loud = el sonido importante (abrir al entrar, cerrar al salir). Soft = el otro. doorCloseDelay = segundos entre abrir y cerrar. doorOverlapWindow = si otra puerta suena dentro de estos segundos (uno sale y justo entra otro), suena una sola.",
+  "doorOpenLoud": 1.0,
+  "doorOpenSoft": 0.35,
+  "doorCloseLoud": 1.0,
+  "doorCloseSoft": 0.35,
+  "doorCloseDelay": 1.6,
+  "doorOverlapWindow": 3.0,
+
+  "_cocina": "cookLoopVolume = sonido mientras cocina. cookBellVolume = campanita de listo.",
+  "cookLoopVolume": 0.45,
+  "cookBellVolume": 1.0,
+  "buttonClickVolume": 1.0,
+  "_pista": "clueWriteVolume = sonido de anotación al conseguir una pista o deducción.",
+  "clueWriteVolume": 0.9,
+  "_diario": "newspaperVolume = sonido de hojas al abrir el diario de cada noche.",
+  "newspaperVolume": 0.9,
+
+  "_voces": "voiceVolume = base de todas las voces. voicePerCharacter = multiplicador por personaje (ids: kaoru, haru, tomo, reina, mika, protagonista). lettersPerVoiceBlip = cada cuántas letras suena un blip.",
+  "voiceVolume": 0.8,
+  "voicePerCharacter": [
+    { "id": "kaoru", "volume": 1.0 },
+    { "id": "haru", "volume": 1.0 },
+    { "id": "tomo", "volume": 1.0 },
+    { "id": "reina", "volume": 1.0 },
+    { "id": "mika", "volume": 1.0 },
+    { "id": "protagonista", "volume": 1.0 }
+  ],
+  "lettersPerVoiceBlip": 3,
+
+  "_ritmo": "textLettersPerSecond = velocidad del texto. backgroundChatHoldSeconds = cuánto queda cada línea de la charla de fondo mientras se cocina. Pausas y fundidos de los clientes. noticeSeconds / rewardNoticeSeconds = cuánto duran los avisos.",
+  "textLettersPerSecond": 50,
+  "backgroundChatHoldSeconds": 2.2,
+  "pauseBeforeCustomerEnters": 1.1,
+  "characterFadeSeconds": 0.45,
+  "pauseAfterCustomerLeaves": 0.6,
+  "shortCookSeconds": 1.8,
+  "noticeSeconds": 4.0,
+  "rewardNoticeSeconds": 4.5,
+  "_final": "endingCrawlSpeed = velocidad del texto del final (píxeles por segundo). endingCrawlFastMultiplier = cuánto acelera al mantener clic / Espacio.",
+  "endingCrawlSpeed": 38,
+  "endingCrawlFastMultiplier": 4,
+  "_cocina_pausa": "pauseBeforeCookingWindow = respiro antes de que aparezca la ventana de cocina.",
+  "pauseBeforeCookingWindow": 0.6,
+
+  "_corcho": "boardMaxZoom = zoom máximo con la ruedita. boardZoomStep = cuánto acerca cada paso.",
+  "boardMaxZoom": 3.0,
+  "boardZoomStep": 1.15
+}

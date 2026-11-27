@@ -10,8 +10,8 @@ namespace LastService
     /// </summary>
     public class DialogueRunner
     {
-        /// <summary>(plato, continuar). Se llama cuando una línea con pedido termina.</summary>
-        public event Action<string, Action> OrderRequested;
+        /// <summary>(plato, cliente o vacío, continuar). Se llama cuando una línea con pedido termina.</summary>
+        public event Action<string, string, Action> OrderRequested;
 
         /// <summary>(id de quien habla, expresión o vacío). Se llama al mostrar cada línea.</summary>
         public event Action<string, string> LineShown;
@@ -128,7 +128,7 @@ namespace LastService
             }
             if (speakerId == "player")
             {
-                speakerName = string.IsNullOrEmpty(state.PlayerName) ? "Vos" : state.PlayerName;
+                speakerName = string.IsNullOrEmpty(state.PlayerName) ? Loc.T("Vos", "You") : state.PlayerName;
                 color = UIKit.Hex("#F2C14E");
                 return;
             }
@@ -167,7 +167,7 @@ namespace LastService
             {
                 var order = node.order;
                 view.Hide();
-                OrderRequested(order, () => GoTo(nextId));
+                OrderRequested(order, node.customer, () => GoTo(nextId));
                 return;
             }
             GoTo(nextId);
@@ -186,6 +186,15 @@ namespace LastService
             if (conversation == null) return;
             if (string.IsNullOrEmpty(nodeId)) { End(); return; }
             Show(Find(nodeId));
+        }
+
+        /// <summary>Corta la conversación sin avisar a quien la empezó (p. ej. servir durante la charla ambiental).</summary>
+        public void Abort()
+        {
+            conversation = null;
+            node = null;
+            onFinished = null;
+            view.Hide();
         }
 
         void End()

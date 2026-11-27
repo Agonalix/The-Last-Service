@@ -1,0 +1,13 @@
+{
+ "_LEEME": "Diario que abre cada noche (borrador para revisar). La foto de cada noche va en Resources/Art/News/news_<noche>.png; si no está, se ve un recuadro gris.",
+ "paper": "LA GACETA NOCTURNA",
+ "items": [
+  { "night": 1, "headline": "EXPLOSIÓN EN LA ESTACIÓN", "subhead": "Ocurrió a las 22:46. El servicio de trenes queda suspendido hasta nuevo aviso.", "body": "Las autoridades piden calma y no descartan ninguna hipótesis. Los vecinos del barrio describen un estruendo que hizo vibrar las ventanas." },
+  { "night": 2, "headline": "LA CÁMARA CAPTÓ A UN JOVEN CON UN BOLSO", "subhead": "La imagen de las 22:28 se repite en todos los canales.", "body": "La policía todavía no confirma qué había en el bolso. En el barrio, la foto ya circula de mano en mano." },
+  { "night": 3, "headline": "¿A QUÉ HORA SALÍA EL ÚLTIMO TREN?", "subhead": "Pasajeros señalan diferencias entre el horario publicado y lo que vieron.", "body": "La empresa ferroviaria no respondió las consultas. Mientras tanto, el servicio sigue interrumpido." },
+  { "night": 4, "headline": "EL CASO PARECE CERRADO", "subhead": "La investigación apunta al joven de la foto.", "body": "Fuentes cercanas al caso hablan de un avance decisivo. Algunos vecinos dudan: nadie explicó todavía qué contenía el bolso." },
+  { "night": 5, "headline": "PERITOS REVISAN LA ESTACIÓN", "subhead": "El informe sobre el origen de la explosión todavía no se publica.", "body": "Los técnicos trabajan de noche entre los escombros. La empresa evita dar detalles." },
+  { "night": 6, "headline": "HABÍA ADVERTENCIAS PREVIAS", "subhead": "Trabajadores aseguran que denunciaron problemas de seguridad antes del incidente.", "body": "Las quejas habrían llegado a distintos responsables. Nadie confirma quién las leyó." },
+  { "night": 7, "headline": "LA ESTACIÓN VUELVE A ABRIR", "subhead": "El primer tren pasará mañana por la mañana.", "body": "Mientras el servicio se normaliza, muchas preguntas siguen sin respuesta oficial." }
+ ]
+}

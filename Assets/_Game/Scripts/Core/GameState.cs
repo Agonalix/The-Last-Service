@@ -11,6 +11,9 @@ namespace LastService
 
         public event Action Changed;
 
+        /// <summary>Se llama la primera vez que se anota un flag (p. ej. una pista nueva).</summary>
+        public event Action<string> FlagAdded;
+
         public IEnumerable<string> Flags => flags;
 
         public int GetTrust(string characterId)
@@ -44,10 +47,22 @@ namespace LastService
 
         public bool HasFlag(string flag) => !string.IsNullOrEmpty(flag) && flags.Contains(flag);
 
+        /// <summary>Reemplaza los flags (al continuar una partida guardada).</summary>
+        public void LoadFlags(IEnumerable<string> saved)
+        {
+            flags.Clear();
+            if (saved != null) foreach (var f in saved) if (!string.IsNullOrEmpty(f)) flags.Add(f);
+            Changed?.Invoke();
+        }
+
         public void SetFlag(string flag)
         {
             if (string.IsNullOrEmpty(flag)) return;
-            if (flags.Add(flag)) Changed?.Invoke();
+            if (flags.Add(flag))
+            {
+                FlagAdded?.Invoke(flag);
+                Changed?.Invoke();
+            }
         }
     }
 }

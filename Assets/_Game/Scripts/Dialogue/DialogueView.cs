@@ -31,6 +31,19 @@ namespace LastService
 
         public bool IsVisible => root != null && root.gameObject.activeSelf;
 
+        /// <summary>Hay respuestas en pantalla esperando al jugador.</summary>
+        public bool ShowingChoices => IsVisible && !typing && choiceCount > 0;
+
+        /// <summary>Modo charla ambiental: las líneas avanzan solas y Enter/E quedan para la cocina.</summary>
+        public bool ListenMode;
+        public float listenHoldSeconds = 2.2f;
+
+        /// <summary>Si devuelve true (p. ej. el corcho está abierto) no se lee el teclado y la charla automática espera.</summary>
+        public Func<bool> Blocked;
+        /// <summary>Se llama por cada letra nueva que aparece (voces de los personajes).</summary>
+        public Action<char> CharTyped;
+        float autoAdvanceAt = -1f;
+
         public void Build(RectTransform canvas)
         {
             root = UIKit.Create("Dialogo", canvas).Stretch(new Vector2(0.08f, 0.03f), new Vector2(0.92f, 0.32f));
@@ -94,8 +107,16 @@ namespace LastService
                 int index = choiceButtons.Count;
                 var b = UIKit.MakeButton($"Respuesta{index + 1}", choicesRoot, "", new Color(0.22f, 0.17f, 0.24f, 0.96f),
                     Color.white, () => OnChoiceInput(index), 28);
+                // La altura sigue al texto: las respuestas largas ocupan dos o tres renglones sin salirse.
                 var le = b.gameObject.AddComponent<LayoutElement>();
-                le.preferredHeight = 62;
+                le.minHeight = 62;
+                var fit = b.gameObject.AddComponent<VerticalLayoutGroup>();
+                fit.padding = new RectOffset(14, 14, 10, 10);
+                fit.childControlWidth = true;
+                fit.childControlHeight = true;
+                fit.childForceExpandWidth = true;
+                fit.childForceExpandHeight = true;
+                fit.childAlignment = TextAnchor.MiddleLeft;
                 UIKit.LabelOf(b).alignment = TextAnchor.MiddleLeft;
                 choiceButtons.Add(b);
             }
@@ -119,12 +140,29 @@ namespace LastService
         {
             if (!IsVisible) return;
 
+            if (Blocked != null && Blocked())
+            {
+                // Corcho o ajustes abiertos: el texto y la charla automática esperan.
+                if (autoAdvanceAt > 0f) autoAdvanceAt += Time.unscaledDeltaTime;
+                return;
+            }
+
             if (typing)
             {
+                int before = Mathf.Min(fullText.Length, Mathf.FloorToInt(visibleChars));
                 visibleChars += charsPerSecond * Time.unscaledDeltaTime;
                 int n = Mathf.Min(fullText.Length, Mathf.FloorToInt(visibleChars));
                 bodyText.text = fullText.Substring(0, n);
+                if (CharTyped != null)
+                    for (int i = before; i < n; i++) CharTyped(fullText[i]);
                 if (n >= fullText.Length) FinishTyping();
+            }
+
+            if (ListenMode && !typing && choiceCount == 0 && autoAdvanceAt > 0f && Time.unscaledTime >= autoAdvanceAt)
+            {
+                autoAdvanceAt = -1f;
+                ContinuePressed?.Invoke();
+                return;
             }
 
             if (Time.frameCount == shownFrame) return; // evita que la tecla que abrió el diálogo lo avance
@@ -149,7 +187,11 @@ namespace LastService
             bodyText.text = fullText;
             for (int i = 0; i < choiceButtons.Count; i++)
                 choiceButtons[i].gameObject.SetActive(i < choiceCount);
-            hintText.text = choiceCount > 0 ? "Elegí una respuesta (1-" + choiceCount + " o clic)" : "Espacio / clic para seguir";
+            hintText.text = choiceCount > 0 ? Loc.T("Elegí una respuesta", "Pick an answer")
+                : ListenMode ? Loc.T("Charla de fondo (avanza sola)", "Background chat (advances on its own)")
+                : Loc.T("Clic para seguir", "Click to continue");
+            // En la charla ambiental cada línea queda un rato y avanza sola (más tiempo si es larga).
+            autoAdvanceAt = ListenMode ? Time.unscaledTime + listenHoldSeconds + fullText.Length * 0.02f : -1f;
         }
 
         void OnContinueInput()

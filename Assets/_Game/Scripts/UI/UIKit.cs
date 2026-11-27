@@ -118,6 +118,7 @@ namespace LastService
                 };
                 textColor = Cream;
             }
+            button.onClick.AddListener(Sound.Click); // clic de botón (volumen de efectos)
             if (onClick != null) button.onClick.AddListener(() => onClick());
             var text = MakeLabel("Label", img.transform, label, fontSize, TextAnchor.MiddleCenter, textColor);
             text.rectTransform.Stretch(Vector2.zero, Vector2.one, new Vector2(10, 4), new Vector2(-10, -4));

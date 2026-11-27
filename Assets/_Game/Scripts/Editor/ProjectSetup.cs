@@ -45,6 +45,9 @@ namespace LastService.EditorTools
             PlayerSettings.WebGL.decompressionFallback = true; // el build carga aunque el servidor no mande Content-Encoding
             PlayerSettings.defaultWebScreenWidth = 1280;            // 16:9, igual que el arte
             PlayerSettings.defaultWebScreenHeight = 720;
+            // Plantilla web con la pantalla de carga del juego (Assets/WebGLTemplates/TheLastService).
+            if (Directory.Exists("Assets/WebGLTemplates/TheLastService"))
+                PlayerSettings.WebGL.template = "PROJECT:TheLastService";
 
             if (AssetDatabase.IsValidFolder(ArtImportSettings.ArtFolder))
                 AssetDatabase.ImportAsset(ArtImportSettings.ArtFolder, ImportAssetOptions.ImportRecursive | ImportAssetOptions.ForceUpdate);

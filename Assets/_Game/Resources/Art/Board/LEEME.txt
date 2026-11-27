@@ -1,0 +1,17 @@
+Corcho de Anotaciones: soltá acá los PNG con estos nombres exactos. Todo es opcional:
+si un archivo no está, el juego usa el de Art/UI o un panel liso.
+
+cork_bg.png          1920x1080  Fondo del corcho con marco (si no está: Art/UI/corkboard.png)
+photo_frame.png      150x190    Marco polaroid con ventana transparente (x 24-125, y 28-136); la foto va detrás
+photo_kaoru.png ...  130x140    Foto de cada personaje (kaoru, reina, tomo, haru, mika). Si no está: retrato neutral.
+likes_sheet.png      352x600    Hoja de "Gustos" con título y renglones (se muestra a 176x300).
+deduction_card.png   270x108    Tarjeta de deducción. 9-slice 24 px.
+pin.png              36x36      Chinche (si no está: Art/UI/pin.png)
+thread.png           246x8      Tramo de hilo recto (se repite a lo largo; solo si no hay thread_curve)
+thread_curve.png     925x62     Hilo con caída: se estira entre la pista y la foto (es el que se usa)
+title_paper.png      400x76     (opcional) Papel del título ANOTACIONES
+strike.png           64x6       Trazo de tachado para condimentos probados que no eran
+clue_P03.png ...     200x126    Arte de cada pista (P01..P13). Si no está: Art/Evidence/Pxx.png o tarjeta con el texto.
+clue_tablero.png     200x126    Aviso de recompensa (si no está: Art/Evidence/tablero.png)
+
+Las siluetas de lo que todavía no se encontró se generan solas (la misma imagen en negro).

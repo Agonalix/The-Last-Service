@@ -1,14 +1,24 @@
 """
-Convierte el guion (Excel) en Assets/_Game/Resources/Data/story.json.
+Convierte el guion de producción V6/V7 (Excel) en Assets/_Game/Resources/Data/story.json.
 
-Uso:  python Tools/convertir_guion.py "ruta/The_Last_Service_Guion_7_Noches.xlsx" [extras.xlsx]
+Uso:  python Tools/convertir_guion.py "Guion/The_Last_Service_Guion_Final_V8_Corregido.xlsm"
 Requiere: pip install openpyxl
 
-extras.xlsx (opcional; por defecto Guion/The_Last_Service_Extras_Comida.xlsx) tiene las líneas
-que aparecen solo cuando la comida sale excelente. Filas con Estado QA = "Borrar" se ignoran.
+V6 es lineal y por eventos: cada fila de las hojas 01..07 es una línea que el juego ejecuta en
+"Orden global" (columna S). La columna "Evento" (O) dice qué hace el juego:
+  DIALOGO / SALUDO / PEDIDO / PEDIDO_PENDIENTE / DESPEDIDA   -> línea de diálogo
+  ENTRADA  -> entra el actor (puerta + aparece el retrato)    SALIDA -> el actor se va
+  COCINA_ELEGIR -> ventana de condimentos                     COCINA_ESPERA -> cartel COCINANDO…
+  COCINA_FONDO  -> charla de fondo automática mientras se cocina
+  COCINA_FIN / COCINA_SERVIR -> plato listo / servido (el plato aparece en la barra)
+  REACCION -> IF_SPICE_X (acertó) o ELSE_SPICE_X (no acertó)
+  PISTA_UNLOCK / PISTA_UPDATE / DEDUCCION / TABLERO_UNLOCK -> tablero de anotaciones
+  ELECCION -> apoyo A/B de esa noche (flags sideN_A / sideN_B)
+La columna "Rama" (T) filtra: TODAS, A, B, FINAL_A/B/C, NO_FINAL_C (y las viejas TABLERO_D05 / TABLERO_NO_D05).
+08_Tablero = textos y requisitos de pistas/deducciones.
 
-Las hojas 01..07 son las noches; 08_Tablero da los textos de pistas para la libreta.
-Lo que el Excel describe en prosa (pedidos, condiciones, finales) se define abajo en OVERRIDES.
+Al final imprime un control de "Personajes presentes" (columna Q) contra las entradas y salidas,
+para detectar filas donde el guion y la puesta en escena no coinciden.
 """
 import json
 import re
@@ -20,243 +30,205 @@ import openpyxl
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "Assets" / "_Game" / "Resources" / "Data" / "story.json"
 
-PHASES = ["Apertura", "Primer servicio", "Mitad", "Últimos pedidos", "Cierre", "Epílogo"]
-TYPES = {"Principal": "principal", "Opcional": "opcional", "Ambiental": "ambiental",
-         "Condicional": "condicional", "Final variable": "final"}
-CAST = {"Kaoru": "kaoru", "Reina": "reina", "Tomo": "tomo", "Haru": "haru", "Mika": "mika"}
-VOICES = {"Fumio (voz)": "fumio", "Sota (teléfono)": "sota"}
+# Columnas de las hojas de noche (0 = A)
+C_SCENE, C_VOICE, C_TEXT, C_MOMENT, C_CLUE, C_EXPR, C_FLOW, C_EVENT, C_ACTOR, C_PRESENT, C_ORDER, C_BRANCH, C_ID = \
+    0, 1, 2, 5, 9, 12, 13, 14, 15, 16, 18, 19, 20
 
-# Pedido: escena -> (fragmento de la línea DESPUÉS de la cual se cocina, plato).
-# Se busca por texto para que no se rompa si cambia la numeración del Excel.
-ORDERS = {
-    "N1_E02": ("Quiero arroz con huevo", "arroz_huevo"),
-    "N1_E03": ("Una sopa de verduras, por favor", "sopa_verduras"),
-    "N1_E04": ("Arroz con verduras. Si queda lindo", "arroz_verduras"),
-    "N1_E05": ("Caldo con huevo. Poco condimento", "caldo_huevo"),
-    "N2_E02": ("Acá. Si salgo corriendo", "arroz_verduras"),
-    "N2_E03": ("No puedo comentar una investigación en curso", "arroz_huevo"),
-    "N2_E04": ("Una sopa, pero por favor", "sopa_verduras"),
-    "N2_E05": ("Mi hija odia cuando hablo así", "caldo_huevo"),
-    "N3_E01": ("No cambies de tema: el tren seguía ahí", "sopa_verduras"),
-    "N3_E02": ("Mi aplicación sí promete", "arroz_huevo"),
-    "N4_E02": ("No sé si esto me vuelve inocente", "arroz_verduras"),
-    "N4_E03": ("No cambies de tema. Estamos en un thriller", "arroz_huevo"),
-    "N4_E04": ("Hay mentiras para proteger", "sopa_verduras"),
-    "N4_E06": ("A vos sí te está sirviendo la tuya", "caldo_huevo"),
-    "N5_E03": ("¿Me preparás el caldo como el primer día?", "caldo_huevo"),
-    "N5_E05": ("Voy a llamarlo «Tomo Supremo»", "tomo_supremo"),
-    "N6_E02": ("Porque sabía que lo correcto era hacer algo", "arroz_caldo"),
-    "N6_E04": ("La respuesta más honesta que escuché", "arroz_huevo"),
-    "N6_E05": ("¿Una sopa como siempre?", "sopa_verduras"),
-    "N6_E06": ("Voy a llevarle arroz", "arroz_verduras"),
-    "N7_E04": ("O con una de plástico", "sopa_verduras"),
+TITLES = {1: "El incidente", 2: "El sospechoso", 3: "Los horarios", 4: "El caso parece cerrado",
+          5: "El origen", 6: "Lo que sabían", 7: "La verdad"}
+CAST = {"kaoru", "reina", "tomo", "haru", "mika"}
+VOICES = {"Protagonista": "player", "Narrador": "", "Sistema": "system", "Jugador - elección": "player",
+          "Fumio (voz)": "fumio", "Sota (teléfono)": "sota"}
+# Etiquetas cortas que el guion usa en "Personajes presentes" -> nombre de rama
+PRESENCE_ALIASES = {"C": "FINAL_C", "NO_C": "NO_FINAL_C"}
+EXPRESSIONS = {"unconfortable": "uncomfortable"}
+DISHES = {"arroz con caldo": "arroz_caldo", "caldo con huevo": "caldo_huevo", "arroz con huevo": "arroz_huevo",
+          "arroz con verduras": "arroz_verduras", "sopa de verduras": "sopa_verduras",
+          "tomo supremo": "tomo_supremo", "tomo supremo 2.0": "tomo_supremo"}
+
+# Preguntas de deducción (aprobadas por Santiago). La opción correcta otorga la deducción.
+QUESTIONS = {
+    "D01": ("TABLERO: ¿Qué explica mejor lo que hizo Haru esa noche?", [
+        ("Sacó la placa del depósito y ya estaba afuera antes de la explosión.", True),
+        ("Entró con el bolso para dejar algo en el anexo.", False),
+        ("Nunca estuvo en la estación: la foto es de otra persona.", False)]),
+    "D02": ("TABLERO: ¿Qué no encaja entre el horario y lo que pasó?", [
+        ("El tren salió antes de hora y la estación quedó vacía.", False),
+        ("El último tren debía salir 22:30, pero a las 22:43 seguía ahí.", True),
+        ("Esa noche no circuló ningún tren por el mantenimiento.", False)]),
+    "D03": ("TABLERO: ¿Dónde empezó realmente el problema?", [
+        ("En el andén, donde estaba el tren.", False),
+        ("En la vía, por una falla del propio tren.", False),
+        ("En el anexo de servicio, donde había cajas guardadas donde no debían.", True)]),
+    "D04": ("TABLERO: ¿Qué une la carta con lo que contó Reina?", [
+        ("Avisó de los riesgos, nadie respondió, y pensó en forzar que pararan el servicio.", True),
+        ("Reina escribió las denuncias después de la explosión para cubrirse.", False),
+        ("Kaoru escribió la carta para culpar a Reina.", False)]),
+    "D05": ("TABLERO: ¿Quién pudo intervenir el anexo, y por qué?", [
+        ("Haru: la cámara lo muestra entrando con un bolso.", False),
+        ("Reina: conocía el acceso de servicio, creía que la estación estaba vacía y quería forzar el cierre.", True),
+        ("Kaoru: sabía de las denuncias y prefirió no hacer nada.", False)]),
 }
-
-# Requisitos de las deducciones (líneas de Sistema con D0x). Solo se muestran/otorgan si se cumplen.
-DEDUCTIONS = {
-    "D01": {"requires": ["P02", "P03", "P06"]},
-    "D02": {"requires": ["P04", "P05"]},
-    "D03": {"requires": ["P08", "P09"]},
-    "D04": {"requires": ["P12", "P13"]},
-    "D05": {"requires": ["P05", "P08", "P12"], "requiresAny": ["P07", "P13"]},
-    "D06": {"requires": ["D02", "D03", "D04", "D05"]},
-}
-
-# Condiciones de escenas y grupos exclusivos (se juega la primera del grupo que cumpla).
-SCENES = {
-    "N6_E07": {"requires": ["P04", "P05", "P12"]},
-    "N7_E06A": {"requires": ["D05"], "group": "n7_reina"},
-    "N7_E06B": {"group": "n7_reina"},
-    "N7_E08C": {"requires": ["D02", "D03", "D04", "D05"], "group": "final"},
-    "N7_E08B": {"requires": ["D01", "D03"], "group": "final"},
-    "N7_E08A": {"group": "final"},
-}
-# Orden de prioridad dentro de los grupos (el Excel lista A, B, C; el final C se evalúa primero).
-GROUP_ORDER = {"final": ["N7_E08C", "N7_E08B", "N7_E08A"]}
+WRONG_ANSWER = "Lo anotás igual, pero algo no termina de encajar."
 
 
-# Inserciones del nombre del jugador: escena -> [(texto original, texto nuevo)]
-NAME_INSERTS = {
-    "N1_E02": [("Traigo novedades terribles", "{nombre}, traigo novedades terribles")],
-    "N1_E07": [("No conviertas", "{nombre}, no conviertas")],
-    "N4_E06": [("Perdón. A vos", "Perdón, {nombre}. A vos")],
-    "N7_E01": [("Si descubrís algo, decidí", "Si descubrís algo, {nombre}, decidí")],
-    "N7_E05": [("Eso espero. Te estoy", "Eso espero, {nombre}. Te estoy")],
-    "N5_E05": [("Detalles de producción.", "Detalles de producción, {nombre}.")],
-}
-
-# Líneas extra de comida dentro del guion: se reconocen por la Activación.
-EXTRA_MARKER = "justo después de servir"
-
-DEFAULT_EXTRAS = ROOT / "Guion" / "The_Last_Service_Extras_Comida.xlsx"
-
-
-def speaker_id(voice):
-    if voice == "Narrador":
-        return ""
-    if voice == "Protagonista":
-        return "player"
-    if voice == "Sistema":
-        return "system"
-    return CAST.get(voice) or VOICES.get(voice) or voice.lower()
-
-
-def load_extras(path):
-    extras = {}
-    if not path or not Path(path).exists():
-        return extras
-    ws = openpyxl.load_workbook(path, data_only=True).worksheets[0]
-    for row in ws.iter_rows(min_row=2, values_only=True):
-        row = [cell(c) for c in row[:5]] + [""] * 5
-        sid, _, voice, text, status = row[:5]
-        if not sid or not text or status.lower() == "borrar":
-            continue
-        extras.setdefault(sid, []).append((voice, text))
-    return extras
-
-
-# Columna opcional "Expresión" en el Excel (por línea). Acepta español o inglés.
-EXPRESSIONS = {"neutral": "neutral", "neutro": "neutral", "feliz": "happy", "contento": "happy", "contenta": "happy",
-               "happy": "happy", "triste": "sad", "sad": "sad", "sorprendido": "surprised", "sorprendida": "surprised",
-               "surprised": "surprised", "incómodo": "uncomfortable", "incomodo": "uncomfortable",
-               "incómoda": "uncomfortable", "incomoda": "uncomfortable", "uncomfortable": "uncomfortable",
-               "unconfortable": "uncomfortable", "uncomfortble": "uncomfortable"}
-
-
-def cell(v):
+def cell(row, i):
+    v = row[i] if i < len(row) else None
     return "" if v is None else str(v).strip()
 
 
-def parse_choice(text):
-    parts = re.findall(r"\[([A-Z])\]\s*«([^»]+)»", text)
-    return parts or [("A", text)]
+def char_id(name):
+    n = name.strip().lower()
+    return n if n in CAST else ""
 
 
-def convert(xlsx, extras_path=None):
-    wb = openpyxl.load_workbook(xlsx, data_only=True)
-    extras = {}
-    inline = any(cell(r[7]).lower().startswith(EXTRA_MARKER)
-                 for ws in wb.worksheets if re.match(r"0\d_Noche_\d", ws.title)
-                 for r in ws.iter_rows(values_only=True) if len(r) > 7)
-    if not inline:
-        extras = load_extras(extras_path or DEFAULT_EXTRAS)
-    nights = []
+def parse_presence(text):
+    """'Haru, Kaoru' | '—' | 'A: Haru, Kaoru / B: Kaoru' -> [{branch, ids}] ([] si la celda está vacía)."""
+    text = text.strip()
+    if not text:
+        return []
+    out = []
+    for part in text.split(" / "):
+        branch = ""
+        m = re.match(r"^([A-Z_0-9]+):\s*(.*)$", part.strip())
+        if m:
+            branch, part = m.group(1), m.group(2)
+        ids = [char_id(x) for x in re.split(r",\s*", part) if x.strip() and x.strip() != "—"]
+        out.append({"branch": PRESENCE_ALIASES.get(branch, branch), "ids": [i for i in ids if i]})
+    return out
+
+
+def read_night(ws, number, problems):
+    rows = []
+    for r in ws.iter_rows(min_row=6, values_only=True):
+        if not cell(r, C_SCENE).startswith("N"):
+            continue
+        rows.append(r)
+    rows.sort(key=lambda r: float(cell(r, C_ORDER) or 0))
+
+    lines = []
+    for r in rows:
+        voice = cell(r, C_VOICE)
+        if voice in VOICES:
+            speaker = VOICES[voice]
+        else:
+            speaker = char_id(voice)
+            if not speaker:
+                problems.append(f"{cell(r, C_ID)}: voz desconocida '{voice}'")
+        event = cell(r, C_EVENT)
+        flow = cell(r, C_FLOW)
+        expr = cell(r, C_EXPR).lower()
+        line = {
+            "id": cell(r, C_ID),
+            "scene": cell(r, C_SCENE),
+            "moment": cell(r, C_MOMENT),
+            "speaker": speaker,
+            "text": cell(r, C_TEXT),
+            "expression": EXPRESSIONS.get(expr, expr),
+            "ev": event,
+            "flow": flow,
+            "actor": char_id(cell(r, C_ACTOR)),
+            "branch": cell(r, C_BRANCH) or "TODAS",
+            "clue": cell(r, C_CLUE),
+            "presence": parse_presence(cell(r, C_PRESENT)),
+        }
+        if event == "COCINA_ELEGIR":
+            m = re.search(r"para (.+?) de (\w+)\s*:", line["text"])
+            if not m:
+                problems.append(f"{line['id']}: no encuentro plato/cliente en «{line['text'][:60]}»")
+            else:
+                dish_name = m.group(1).strip()
+                line["dishName"] = dish_name[0].upper() + dish_name[1:]
+                line["dish"] = DISHES.get(dish_name.lower(), "")
+                if not line["dish"]:
+                    problems.append(f"{line['id']}: plato desconocido '{dish_name}'")
+                if not line["actor"]:
+                    line["actor"] = char_id(m.group(2))
+        if event == "ELECCION":
+            line["choices"] = [f"«{t.strip()}»" for _, t in re.findall(r"\[([AB])\]\s*«([^»]+)»", line["text"])]
+            if len(line["choices"]) != 2:
+                problems.append(f"{line['id']}: la elección no tiene [A] y [B]")
+            line["clue"] = f"side{number}"
+        if event in ("PISTA_UNLOCK", "PISTA_UPDATE", "DEDUCCION") and not re.match(r"^[PD]\d\d$", line["clue"]):
+            m = re.search(r"\[([PD]\d\d)\]", line["text"])
+            line["clue"] = m.group(1) if m else ""
+        if event == "TABLERO_UNLOCK":
+            line["clue"] = "tablero"
+        lines.append(line)
+    return lines
+
+
+def read_clues(ws):
+    clues = []
+    for r in ws.iter_rows(min_row=1, values_only=True):
+        cid = cell(r, 0)
+        if not re.match(r"^[PD]\d\d$", cid):
+            continue
+        source = cell(r, 3)
+        requires = re.findall(r"[PD]\d\d", source.split(";")[0]) if cid.startswith("D") else []
+        clues.append({"id": cid, "text": cell(r, 1), "kind": "deduccion" if cid.startswith("D") else "pista",
+                      "scene": cell(r, 2), "source": source, "requires": requires})
+    return clues
+
+
+def check_presence(night, lines, problems):
+    """Simula entradas/salidas por rama y compara con la columna de personajes presentes."""
+    branch_sets = [{"A"}, {"B"}] if any(l["branch"] in ("A", "B") for l in lines) else [set()]
+    if any(l["branch"].startswith("TABLERO") for l in lines):
+        branch_sets = [{"TABLERO_D05", "FINAL_C"}, {"TABLERO_NO_D05", "FINAL_A"}]
+    if any(l["branch"] in ("FINAL_C", "NO_FINAL_C") for l in lines):
+        branch_sets = [{"FINAL_C"}, {"NO_FINAL_C", "FINAL_A"}, {"NO_FINAL_C", "FINAL_B"}]
+    for active in branch_sets:
+        here = set()
+        for l in lines:
+            if l["branch"] != "TODAS" and l["branch"] not in active:
+                continue
+            if l["ev"] == "ENTRADA" and l["actor"]:
+                here.add(l["actor"])
+            if l["ev"] == "SALIDA" and l["actor"]:
+                here.discard(l["actor"])
+            if l["speaker"] in CAST and l["speaker"] not in here:
+                problems.append(f"N{night} {l['id']}: habla {l['speaker']} pero no está en la barra")
+            for p in l["presence"]:
+                if p["branch"] and p["branch"] not in active:
+                    continue
+                if set(p["ids"]) != here:
+                    problems.append(f"N{night} {l['id']} ({'/'.join(sorted(active)) or 'TODAS'}): "
+                                    f"columna Presentes {sorted(p['ids'])} vs entradas/salidas {sorted(here)}")
+        if here:
+            problems.append(f"N{night} ({'/'.join(sorted(active)) or 'TODAS'}): al final quedan en la barra {sorted(here)}")
+
+
+def main():
+    if len(sys.argv) < 2:
+        print(__doc__)
+        sys.exit(1)
+    wb = openpyxl.load_workbook(sys.argv[1], data_only=True)
+    problems, nights = [], []
     for ws in wb.worksheets:
-        m = re.match(r"0(\d)_Noche_(\d)", ws.title)
+        m = re.match(r"^0(\d)_Noche_\d$", ws.title)
         if not m:
             continue
-        number = int(m.group(2))
-        header = cell(ws.cell(1, 1).value)
-        title = header.split("/")[-1].strip().capitalize() if "/" in header else header
-        scenes = {}
-        header_row = next(i for i, r in enumerate(ws.iter_rows(min_row=1, max_row=12, values_only=True), 1)
-                          if cell(r[0]) == "Escena")
-        header = [cell(c).lower() for c in next(ws.iter_rows(min_row=header_row, max_row=header_row, values_only=True))]
-        expr_col = next((i for i, h in enumerate(header) if h.startswith("expresi")), None)
-        for full in ws.iter_rows(min_row=header_row + 1, values_only=True):
-            row = [cell(c) for c in full[:12]] + [""] * max(0, 12 - len(full))
-            sid, voice, text, order, block, moment, kind, activation, cond, clue = row[:10]
-            expr = EXPRESSIONS.get(cell(full[expr_col]).lower(), "") if expr_col is not None and expr_col < len(full) else ""
-            if not sid or sid == "Escena" or not text:
-                continue
-            extra = activation.lower().startswith(EXTRA_MARKER)
-            s = scenes.setdefault(sid, {"id": sid, "title": block, "phase": PHASES.index(moment),
-                                        "types": [], "rows": []})
-            if not extra:
-                s["types"].append(TYPES[kind])
-            s["rows"].append((int(float(order)) if order else len(s["rows"]) + 1, voice, text, clue, expr, extra))
+        n = int(m.group(1))
+        lines = read_night(ws, n, problems)
+        check_presence(n, lines, problems)
+        nights.append({"night": n, "title": TITLES.get(n, ""), "lines": lines})
+    nights.sort(key=lambda x: x["night"])
 
-        out_scenes = []
-        for sid, s in scenes.items():
-            s["type"] = max(set(s["types"]), key=s["types"].count) if s["types"] else "principal"
-            rows = sorted(s["rows"], key=lambda r: r[0])
-            order_at = ORDERS.get(sid)
-            # Si una línea extra de comida quedó antes del pedido, se mueve justo después del pedido.
-            if order_at:
-                idx = next((i for i, r in enumerate(rows) if order_at[0] in r[2]), None)
-                if idx is None:
-                    print(f"AVISO {sid}: no encontré la línea del pedido «{order_at[0]}»")
-                    order_at = None
-                else:
-                    early = [r for r in rows[:idx] if r[5]]
-                    if early:
-                        print(f"AVISO {sid}: {len(early)} línea(s) extra estaban antes del pedido; las muevo después.")
-                        rest = [r for r in rows if r not in early]
-                        j = rest.index(rows[idx]) + 1
-                        rows = rest[:j] + early + rest[j:]
-            participants = []
-            for _, voice, _, _, _, _ in rows:
-                if voice in CAST and CAST[voice] not in participants:
-                    participants.append(CAST[voice])
-            nodes = []
-            for i, (num, voice, text, clue, expr, is_extra) in enumerate(rows):
-                node = {"id": f"n{i + 1}", "next": f"n{i + 2}" if i + 1 < len(rows) else ""}
-                if voice == "Jugador - elección":
-                    node["speaker"] = "player"
-                    node["text"] = ""
-                    node["choices"] = [{"text": t, "next": node["next"], "setFlag": f"{sid}_{k}"}
-                                       for k, t in parse_choice(text)]
-                elif voice == "Sistema":
-                    node["speaker"] = "system"
-                    node["text"] = text
-                    if clue:
-                        node["setFlag"] = clue
-                        if clue in DEDUCTIONS:
-                            node.update(DEDUCTIONS[clue])
-                    elif "TABLERO DESBLOQUEADO" in text:
-                        node["setFlag"] = "tablero"
-                else:
-                    node["speaker"] = speaker_id(voice)
-                    node["text"] = text
-                if expr:
-                    node["expression"] = expr
-                if is_extra:
-                    node["requires"] = ["excelente_" + sid]
-                for old_t, new_t in NAME_INSERTS.get(sid, []):
-                    if old_t in node.get("text", ""):
-                        node["text"] = node["text"].replace(old_t, new_t, 1)
-                if order_at and order_at[0] in text and not is_extra:
-                    node["order"] = order_at[1]
-                nodes.append(node)
+    clues = read_clues(wb["08_Tablero"])
+    questions = [{"id": cid, "text": q, "options": [t for t, _ in opts],
+                  "correct": next(i for i, (_, ok) in enumerate(opts) if ok)}
+                 for cid, (q, opts) in QUESTIONS.items()]
 
-            extra = SCENES.get(sid, {})
-            host = participants[0] if participants and s["type"] in ("opcional", "principal") else ""
-            out_scenes.append({
-                "id": sid, "title": s["title"], "phase": s["phase"], "type": s["type"],
-                "host": host, "participants": participants,
-                "requires": extra.get("requires", []), "requiresAny": extra.get("requiresAny", []),
-                "group": extra.get("group", ""),
-                "conversation": {"id": sid, "owner": host, "nodes": nodes},
-                "onGreat": {"id": sid + "_excelente", "owner": host, "nodes": [
-                    {"id": f"x{i + 1}", "speaker": speaker_id(v), "text": t,
-                     "next": f"x{i + 2}" if i + 1 < len(extras.get(sid, [])) else ""}
-                    for i, (v, t) in enumerate(extras.get(sid, []))]},
-            })
-
-        for group, order in GROUP_ORDER.items():
-            members = [sc for sc in out_scenes if sc["group"] == group]
-            if members:
-                first = out_scenes.index(members[0])
-                rest = [sc for sc in out_scenes if sc["group"] != group]
-                members.sort(key=lambda sc: order.index(sc["id"]))
-                out_scenes = rest[:first] + members + rest[first:]
-        nights.append({"night": number, "title": title, "scenes": out_scenes})
-
-    clues = []
-    if "08_Tablero" in wb.sheetnames:
-        for row in wb["08_Tablero"].iter_rows(min_row=4, values_only=True):
-            cid, text = cell(row[0]), cell(row[1])
-            if re.match(r"^[PD]\d\d$", cid):
-                clues.append({"id": cid, "text": text, "kind": "pista" if cid[0] == "P" else "deduccion"})
-
-    nights.sort(key=lambda n: n["night"])
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({"nights": nights, "clues": clues}, ensure_ascii=False, indent=1), encoding="utf-8")
-    total = sum(len(n["scenes"]) for n in nights)
-    print(f"OK: {len(nights)} noches, {total} escenas, {len(clues)} pistas -> {OUT}")
+    data = {"nights": nights, "clues": clues, "questions": questions, "wrongAnswer": WRONG_ANSWER}
+    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    total = sum(len(x["lines"]) for x in nights)
+    print(f"OK: {len(nights)} noches, {total} líneas, {len(clues)} pistas/deducciones -> {OUT}")
+    if problems:
+        print(f"\n{len(problems)} avisos:")
+        for p in problems:
+            print("  -", p)
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        sys.exit(__doc__)
-    convert(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
+    main()

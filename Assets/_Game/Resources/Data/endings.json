@@ -1,0 +1,20 @@
+{
+  "_": "Texto que sube al terminar el juego, uno por final. id = A, B o C (mismo criterio que el tablero: C = D02+D03+D04+D05; B = D01+D03; si no, A). title = título arriba del texto. text = el texto; usá \\n para cortar línea y \\n\\n para separar párrafos. Si text queda vacío, ese final va directo al cartel de fin.",
+  "endings": [
+    {
+      "id": "A",
+      "title": "Las cosas que no supimos",
+      "text": "A la mañana siguiente, el primer tren recorrió Kurose por una vía provisional. Su ruido llegó hasta el restaurante mientras calentabas el caldo. Por primera vez en una semana, hubo gente que habló del clima antes que de la explosión. Eiji Morita seguía muerto. Eso no había cambiado.\n\nHaru continuó esquivando miradas, aunque algunos vecinos empezaron a dudar de la fotografía que lo había convertido en sospechoso. Tomo siguió repartiendo comida y dibujando el letrero de un puesto que todavía no existía. Mika preparó su entrevista en Nagoya y encontró el valor para hablar con Sota. Ninguno de esos problemas desapareció porque los trenes volvieran a circular.\n\nKaoru regresó a su taburete, más callado que antes. Reina dejó de pasar algunas noches. A veces pensabas en sus silencios, en los horarios y en las cosas que se decían a medias. No sabías cuánto había de miedo, de error o de mentira.\n\nGuardaste la libreta debajo del mostrador. Habías escuchado a todo un barrio buscar una respuesta, pero no habías conseguido encontrar la tuya. Aun así, cuando alguien llamó a la puerta, abriste."
+    },
+    {
+      "id": "B",
+      "title": "Una historia incompleta",
+      "text": "A la mañana siguiente, un tren cruzó Kurose por primera vez desde la explosión. El ruido hizo vibrar los vasos del restaurante. La estación reabría parcialmente, pero el nombre de Eiji Morita seguía apareciendo en las flores que alguien dejaba junto a la entrada.\n\nYa no podías mirar la fotografía de Haru como antes. Habías reconstruido por qué llevaba aquel bolso y por qué las imágenes no bastaban para condenarlo. Él volvió al taller de su padre con la placa antigua, todavía molesto porque la verdad más sencilla había sido la última en interesarle a nadie. Tomo seguía haciendo entregas, aunque reservaba unos minutos al día para planear su puesto de comida.\n\nMika preparó su entrevista en Nagoya y se decidió a hablar con Sota. Kaoru siguió viniendo al restaurante, pero las noticias del anexo de servicio lo hacían bajar la voz. Reina apareció cada vez menos. Sus explicaciones sobre el trabajo parecían correctas y, al mismo tiempo, insuficientes.\n\nHabías encontrado una acusación injusta y señales de una instalación ignorada. Todavía no sabías quién había tomado la última decisión. Guardaste la libreta: no era el final de la historia, solo el límite de lo que habías logrado entender."
+    },
+    {
+      "id": "C",
+      "title": "La última decisión",
+      "text": "Cuando el primer tren volvió a atravesar Kurose, el sonido ya no te pareció el mismo. Conocías la diferencia entre el horario impreso y la hora real. Sabías qué había detrás del anexo, por qué Haru llevaba aquella placa y qué había intentado hacer Reina cuando creyó que la estación estaba vacía. También sabías que Eiji Morita no iba a regresar.\n\nReina fue a dar su testimonio. No pidió que la llamaran heroína por las advertencias que había hecho, ni que la absolvieran por no haber querido lastimar a nadie. La intervención había sido suya; los materiales mal almacenados y los informes ignorados pertenecían a una cadena de responsabilidades más larga. Kaoru entregó la carta que había guardado y habló por fin de su propio silencio.\n\nHaru volvió a discutir con su padre sobre dónde colgar la placa restaurada. Tomo siguió soñando con vender su comida los domingos. Mika preparó la entrevista en Nagoya y habló con Sota sin esconderse detrás del trabajo. La vida avanzó de un modo desordenado, como siempre.\n\nCerraste el restaurante y dejaste la libreta bajo la caja. Habías comprendido casi todo. No había una respuesta capaz de reparar aquella noche, pero al menos ya no era necesario inventar un único monstruo para explicarla."
+    }
+  ]
+}
