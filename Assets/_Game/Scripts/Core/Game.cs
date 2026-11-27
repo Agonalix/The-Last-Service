@@ -650,20 +650,70 @@ namespace LastService
             if (sr != null) dishesById[id] = sr.gameObject;
         }
 
+        // Caldos: llevan vapor animado encima (Art/Effects/steam_0..N).
+        static readonly HashSet<string> SteamDishes = new HashSet<string> { "arroz_caldo", "caldo_huevo", "sopa_verduras" };
+        Sprite[] steamFrames;
+
+        void AddSteam(Transform dish, float dishScale, float dishHeight, float dishWidth)
+        {
+            if (steamFrames == null)
+            {
+                var list = new List<Sprite>();
+                for (int i = 0; i < 64; i++)
+                {
+                    var s = Resources.Load<Sprite>("Art/Effects/steam_" + i);
+                    if (s == null) break;
+                    list.Add(s);
+                }
+                steamFrames = list.ToArray();
+            }
+            if (steamFrames.Length == 0) return;
+            var go = new GameObject("Vapor");
+            go.transform.SetParent(dish, false);
+            var sr = go.AddComponent<SpriteRenderer>();
+            sr.sprite = steamFrames[0];
+            sr.sortingOrder = 13;
+            sr.color = new Color(1f, 1f, 1f, Mathf.Clamp01(Tuning.Get.steamAlpha));
+            // Ancho del vapor: un poco más de la mitad del bol; se apoya sobre el borde de arriba.
+            float worldScale = dishWidth * 0.55f / steamFrames[0].bounds.size.x;
+            go.transform.localScale = Vector3.one * (worldScale / dishScale);
+            float steamHeight = steamFrames[0].bounds.size.y * worldScale;
+            go.transform.localPosition = new Vector3(0f, (dishHeight * 0.3f + steamHeight * 0.5f) / dishScale, 0f);
+            var loop = go.AddComponent<SpriteLoop>();
+            loop.frames = steamFrames;
+            loop.fps = Tuning.Get.steamFps;
+        }
+
         SpriteRenderer SpawnDish(string dishId, float xPx)
         {
-            var sprite = Resources.Load<Sprite>("Art/Dishes/" + dishId);
+            // En la barra va el plato de frente (Art/DishesServed); la vista de arriba (Art/Dishes) queda para cocinar.
+            var sprite = Resources.Load<Sprite>("Art/DishesServed/" + dishId);
+            bool front = sprite != null;
+            if (!front) sprite = Resources.Load<Sprite>("Art/Dishes/" + dishId);
             if (sprite == null) return null;
             var go = new GameObject("Plato_" + dishId);
             go.transform.SetParent(world, false);
             var sr = go.AddComponent<SpriteRenderer>();
             sr.sprite = sprite;
             sr.sortingOrder = 12; // delante de la barra y de las sombras
-            float size = DishSizePx / ArtHeightPx * WorldHeight;
-            float scale = size / Mathf.Max(sprite.bounds.size.x, sprite.bounds.size.y);
-            go.transform.localScale = new Vector3(scale, scale, 1f);
-            go.transform.localPosition = PxToWorld(xPx, DishCenterYPx);
-            // El plato queda dentro de la sombra del cliente (la luz viene de atrás): más oscuro.
+            if (front)
+            {
+                // Ancho fijo y apoyado sobre la barra (el dibujo viene recortado: su borde de abajo es la base del bol).
+                float width = Tuning.Get.dishWidthPx / ArtHeightPx * WorldHeight;
+                float scale = width / sprite.bounds.size.x;
+                go.transform.localScale = new Vector3(scale, scale, 1f);
+                var bottom = PxToWorld(xPx, Tuning.Get.dishBottomPx);
+                go.transform.localPosition = new Vector2(bottom.x, bottom.y + sprite.bounds.size.y * scale * 0.5f);
+                if (SteamDishes.Contains(dishId)) AddSteam(go.transform, scale, sprite.bounds.size.y * scale, width);
+            }
+            else
+            {
+                float size = DishSizePx / ArtHeightPx * WorldHeight;
+                float scale = size / Mathf.Max(sprite.bounds.size.x, sprite.bounds.size.y);
+                go.transform.localScale = new Vector3(scale, scale, 1f);
+                go.transform.localPosition = PxToWorld(xPx, DishCenterYPx);
+            }
+            // El plato queda dentro de la sombra del cliente (la luz viene de atrás): algo más oscuro.
             float k = Mathf.Clamp01(Tuning.Get.dishBrightness);
             sr.color = new Color(k, k * 0.95f, k * 0.9f, 1f);
             return sr;

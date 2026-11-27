@@ -31,7 +31,8 @@ namespace LastService
         public float shortCookSeconds = 1.8f;
         public float noticeSeconds = 4f, rewardNoticeSeconds = 4.5f;
         public float endingCrawlSpeed = 38f, endingCrawlFastMultiplier = 4f;
-        public float characterShadowAlpha = 0.8f, dishBrightness = 0.7f;
+        public float characterShadowAlpha = 0.8f, dishBrightness = 0.85f, dishWidthPx = 112f, dishBottomPx = 640f;
+        public float steamAlpha = 0.85f, steamFps = 8f;
         public float pauseBeforeCookingWindow = 0.6f;
 
         // ---- Corcho ----

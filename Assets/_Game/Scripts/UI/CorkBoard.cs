@@ -505,7 +505,10 @@ namespace LastService
                     if (!photos.TryGetValue(cid, out var photo)) continue;
                     Vector2 a = PinPoint(slot.rect), b = PinPoint(photo);
                     Segment("Sombra_" + link.clue + "_" + cid, a + new Vector2(2, -4), b + new Vector2(2, -4), 7f, ThreadShadow);
-                    Segment("Hilo_" + link.clue + "_" + cid, a, b, 4f, ThreadColor);
+                    // Hilo de Santiago (Art/Board/thread.png, repetido a lo largo); si no está, una línea roja.
+                    var rope = BoardSprite("thread");
+                    var hilo = Segment("Hilo_" + link.clue + "_" + cid, a, b, rope != null ? 7f : 4f, rope != null ? Color.white : ThreadColor);
+                    if (rope != null) { hilo.sprite = rope; hilo.type = Image.Type.Tiled; }
                     if (!pins.Contains(a)) pins.Add(a);
                     if (!pins.Contains(b)) pins.Add(b);
                 }
@@ -524,7 +527,7 @@ namespace LastService
             }
         }
 
-        void Segment(string name, Vector2 a, Vector2 b, float thickness, Color color)
+        Image Segment(string name, Vector2 a, Vector2 b, float thickness, Color color)
         {
             var line = UIKit.MakePanel(name, threads, color);
             line.raycastTarget = false;
@@ -534,6 +537,7 @@ namespace LastService
             rt.anchoredPosition = a;
             rt.sizeDelta = new Vector2(Vector2.Distance(a, b), thickness);
             rt.localRotation = Quaternion.Euler(0, 0, Mathf.Atan2(b.y - a.y, b.x - a.x) * Mathf.Rad2Deg);
+            return line;
         }
 
         // ---------- helpers ----------

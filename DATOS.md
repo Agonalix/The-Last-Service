@@ -58,3 +58,8 @@ En el Editor, **F5** salta a la noche siguiente.
 - `Data/endings.json`: un texto por final (A, B, C) con `title` y `text`. Al terminar la noche 7 el texto sube despacio por la pantalla sobre `Art/Screens/ending_<a|b|c>` (si existe) y después aparece el cartel de fin.
 - Mantener clic o Espacio acelera; botón Saltar. Velocidad: `endingCrawlSpeed` y `endingCrawlFastMultiplier` en tuning.json.
 - Si `text` está vacío, ese final va directo al cartel.
+
+## Platos (2026-11-27)
+- `Resources/Art/Dishes/<id>.png`: vista de arriba, para la ventana de cocina.
+- `Resources/Art/DishesServed/<id>.png`: vista de frente, el plato servido en la barra (recortado: el borde de abajo es la base del bol). Tamaño, altura y brillo en tuning.json (`dishWidthPx`, `dishBottomPx`, `dishBrightness`).
+- Fotos del corcho (`Art/Board/photo_<id>.png`): las de Kaoru, Reina y Haru salen de sus retratos nuevos.
