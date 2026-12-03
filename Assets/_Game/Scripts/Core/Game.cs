@@ -35,7 +35,8 @@ namespace LastService
         const float PortraitBottomPx = 630f, PortraitHeightPx = 300f;           // retratos reales
         const float DishCenterYPx = 610f, DishSizePx = 130f;
         const float ShadowTopPx = 586f; // borde de atrás de la barra: ahí empieza la sombra de cada personaje
-        static readonly Color Dimmed = new Color(0.72f, 0.72f, 0.72f, 1f);
+        static Color Dimmed { get { float k = Mathf.Clamp01(Tuning.Get.dimmedBrightness); return new Color(k, k, k, 1f); } }
+        string spotlightId; // personaje con quien se está hablando (queda iluminado también cuando responde el protagonista)
 
         // Ritmo: la barra queda un momento como está antes de que entre alguien (acá irá la campanita),
         // el retrato aparece/desaparece con un fundido y hay un respiro después de cada salida.
@@ -848,6 +849,11 @@ namespace LastService
                 labelHeight = size.y * 0.5f + 0.15f;
             }
             bodiesById[c.id] = body;
+            // Si entra mientras otro personaje tiene la palabra, entra ya apagado.
+            if (spotlightId != null && spotlightId != c.id && bodiesById.ContainsKey(spotlightId) && body.sprite != Shapes.Square)
+            {
+                var dim = Dimmed; dim.a = body.color.a; body.color = dim;
+            }
             SpawnShadow(c.id, stool);
             AddLabel(c.id, body.transform, labelHeight, c.name);
             if (portrait != null) outlines[c.id] = MakeOutline(body);
@@ -988,10 +994,16 @@ namespace LastService
                 if (neutral != null) kv.Value.sprite = neutral;
                 currentExpression[kv.Key] = "neutral";
             }
+            // Quién queda iluminado:
+            //  · habla un personaje: solo él;
+            //  · habla el protagonista: sigue iluminado el último personaje que habló (le está respondiendo);
+            //  · narrador / sistema: no cambia nada.
+            if (castSpeaks) spotlightId = speakerId;
+            if (spotlightId != null && !bodiesById.ContainsKey(spotlightId)) spotlightId = null;
             foreach (var kv in bodiesById)
             {
                 if (kv.Value == null || kv.Value.sprite == Shapes.Square) continue;
-                var col = !castSpeaks || kv.Key == speakerId ? Color.white : Dimmed;
+                var col = spotlightId == null || kv.Key == spotlightId ? Color.white : Dimmed;
                 col.a = kv.Value.color.a;
                 kv.Value.color = col;
             }
@@ -1167,7 +1179,36 @@ namespace LastService
                 return;
             }
             AddArt("Fondo", back, 0);
+            AddRain(back);
             if (front != null) AddArt("Barra", front, 10);
+        }
+
+        /// <summary>
+        /// Lluvia animada en las ventanas (Art/Effects/rain_0..N, mismo tamaño que env_back): sobre el fondo,
+        /// detrás de los personajes y la barra. Velocidad y transparencia en tuning.json (rainFps, rainAlpha).
+        /// </summary>
+        void AddRain(Sprite background)
+        {
+            var frames = new List<Sprite>();
+            for (int i = 0; i < 64; i++)
+            {
+                var s = Resources.Load<Sprite>("Art/Effects/rain_" + i);
+                if (s == null) break;
+                frames.Add(s);
+            }
+            if (frames.Count == 0) return;
+            var go = new GameObject("Lluvia");
+            go.transform.SetParent(world, false);
+            var sr = go.AddComponent<SpriteRenderer>();
+            sr.sprite = frames[0];
+            sr.sortingOrder = 1;
+            sr.color = new Color(1f, 1f, 1f, Mathf.Clamp01(Tuning.Get.rainAlpha));
+            // Ocupa la misma altura que el fondo (y centrado igual), así calza aunque los cuadros vengan en otra resolución.
+            float scale = WorldHeight / frames[0].bounds.size.y;
+            go.transform.localScale = new Vector3(scale, scale, 1f);
+            var loop = go.AddComponent<SpriteLoop>();
+            loop.frames = frames.ToArray();
+            loop.fps = Tuning.Get.rainFps;
         }
 
         void AddArt(string name, Sprite sprite, int order)

@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: cf102d7e949877c4c8900ca8fc82f617
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9007888346266747748
+    second: rain_4_0
+  - first:
+      213: -6633242606760488917
+    second: rain_4_1
+  - first:
+      213: -3384510951455273005
+    second: rain_4_2
+  - first:
+      213: -8540026965794359906
+    second: rain_4_3
+  - first:
+      213: 7153207342059225841
+    second: rain_4_4
+  - first:
+      213: -1964864086882562333
+    second: rain_4_5
+  - first:
+      213: 7021571139106579037
+    second: rain_4_6
+  - first:
+      213: -2254418448912402382
+    second: rain_4_7
+  - first:
+      213: -6872388149383464109
+    second: rain_4_8
+  - first:
+      213: 4819303146621220017
+    second: rain_4_9
+  - first:
+      213: -7558712836384000612
+    second: rain_4_10
+  - first:
+      213: 8845749316771303114
+    second: rain_4_11
+  - first:
+      213: 8988965786819483450
+    second: rain_4_12
+  - first:
+      213: 5289135801931664957
+    second: rain_4_13
+  - first:
+      213: 8968163471230968135
+    second: rain_4_14
+  - first:
+      213: -4411169430268412130
+    second: rain_4_15
+  - first:
+      213: 4269162859178513317
+    second: rain_4_16
+  - first:
+      213: -6433059324961043878
+    second: rain_4_17
+  - first:
+      213: 1463164436421665422
+    second: rain_4_18
+  - first:
+      213: -6311992357773621246
+    second: rain_4_19
+  - first:
+      213: 5561382713567884640
+    second: rain_4_20
+  - first:
+      213: 1247777004235179285
+    second: rain_4_21
+  - first:
+      213: -3218388754395001384
+    second: rain_4_22
+  - first:
+      213: 6597720935162308490
+    second: rain_4_23
+  - first:
+      213: 4766336996954119760
+    second: rain_4_24
+  - first:
+      213: -4086113927232804300
+    second: rain_4_25
+  - first:
+      213: 8696066118772191917
+    second: rain_4_26
+  - first:
+      213: -79660062041429270
+    second: rain_4_27
+  - first:
+      213: 6788764210373552174
+    second: rain_4_28
+  - first:
+      213: -8729119647385490624
+    second: rain_4_29
+  - first:
+      213: 2072693935981376932
+    second: rain_4_30
+  - first:
+      213: -2073025104225262773
+    second: rain_4_31
+  - first:
+      213: -5566555464644190310
+    second: rain_4_32
+  - first:
+      213: -2918554760366908186
+    second: rain_4_33
+  - first:
+      213: 5289402942066371944
+    second: rain_4_34
+  - first:
+      213: 6798544043141569840
+    second: rain_4_35
+  - first:
+      213: -8172047288154061608
+    second: rain_4_36
+  - first:
+      213: -4119994488303708759
+    second: rain_4_37
+  - first:
+      213: -6674641948600039840
+    second: rain_4_38
+  - first:
+      213: 1625873321482924546
+    second: rain_4_39
+  - first:
+      213: -7516786783633493471
+    second: rain_4_40
+  - first:
+      213: 21358035114692234
+    second: rain_4_41
+  - first:
+      213: 3743875584409063392
+    second: rain_4_42
+  - first:
+      213: 601738366816264102
+    second: rain_4_43
+  - first:
+      213: -6592660483145234366
+    second: rain_4_44
+  - first:
+      213: -7467236204433437169
+    second: rain_4_45
+  - first:
+      213: -3655142362004335005
+    second: rain_4_46
+  - first:
+      213: -417990750530691373
+    second: rain_4_47
+  - first:
+      213: 1260211109776779020
+    second: rain_4_48
+  - first:
+      213: -1587310012804098308
+    second: rain_4_49
+  - first:
+      213: -6593508660128171676
+    second: rain_4_50
+  - first:
+      213: 2890286963180717296
+    second: rain_4_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rain_4_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 664
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4634c9f99b2720d70800000000000000
+      internalID: 9007888346266747748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 739
+        width: 42
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b201e0b5efcf1f3a0800000000000000
+      internalID: -6633242606760488917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 778
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dfc618b83dc701d0800000000000000
+      internalID: -3384510951455273005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_3
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 700
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95f19bb8babb7980800000000000000
+      internalID: -8540026965794359906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_4
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 819
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f20824ad2c454360800000000000000
+      internalID: 7153207342059225841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_5
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 792
+        width: 43
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee4175f5866bb4e0800000000000000
+      internalID: -1964864086882562333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_6
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 828
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d522597cfb1a17160800000000000000
+      internalID: 7021571139106579037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_7
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 764
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2383d797d52b6b0e0800000000000000
+      internalID: -2254418448912402382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_8
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 466
+        width: 49
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bf46db36f50a0a0800000000000000
+      internalID: -6872388149383464109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_9
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 645
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4b7479daa91e240800000000000000
+      internalID: 4819303146621220017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_10
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 702
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95752c19be0a1790800000000000000
+      internalID: -7558712836384000612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_11
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 712
+        width: 46
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acece46032a62ca70800000000000000
+      internalID: 8845749316771303114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_12
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 648
+        width: 11
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37d38de1c83fbc70800000000000000
+      internalID: 8988965786819483450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_13
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 480
+        width: 85
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e00f22df8c66940800000000000000
+      internalID: 5289135801931664957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_14
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 589
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7412b566921557c70800000000000000
+      internalID: 8968163471230968135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_15
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 653
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ff9c846c068c2c0800000000000000
+      internalID: -4411169430268412130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_16
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 496
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a350ad500d1f3b30800000000000000
+      internalID: 4269162859178513317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_17
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 672
+        width: 98
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5acea4b0ae29b6a0800000000000000
+      internalID: -6433059324961043878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_18
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 624
+        width: 48
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82e5e08d443e4410800000000000000
+      internalID: 1463164436421665422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_19
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 688
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2084ce9946c4768a0800000000000000
+      internalID: -6311992357773621246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_20
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 475
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065363ecc100e2d40800000000000000
+      internalID: 5561382713567884640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_21
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 488
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515c658039ef05110800000000000000
+      internalID: 1247777004235179285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_22
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 539
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd8c29ca7cf553d0800000000000000
+      internalID: -3218388754395001384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_23
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 509
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87e18bfb30df8b50800000000000000
+      internalID: 6597720935162308490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_24
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 552
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e904fde3e652240800000000000000
+      internalID: 4766336996954119760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 603
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a238748053b47c0800000000000000
+      internalID: -4086113927232804300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_26
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 466
+        width: 342
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2f9b0bf02aea870800000000000000
+      internalID: 8696066118772191917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_27
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 573
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea2c3b789df4eef0800000000000000
+      internalID: -79660062041429270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_28
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 616
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e286337b419863e50800000000000000
+      internalID: 6788764210373552174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_29
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 667
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b64b7fdefebd680800000000000000
+      internalID: -8729119647385490624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_30
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 637
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5b6463720b3cc10800000000000000
+      internalID: 2072693935981376932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_31
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 680
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43af2ca6a22b33e0800000000000000
+      internalID: -2073025104225262773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_32
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 512
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f9f5b3c4f9fb2b0800000000000000
+      internalID: -5566555464644190310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_33
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 739
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec1eca98e53f77d0800000000000000
+      internalID: -2918554760366908186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 701
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86da5cb83fbb76940800000000000000
+      internalID: 5289402942066371944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_35
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 576
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d1d4979c7495e50800000000000000
+      internalID: 6798544043141569840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_36
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 795
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d402ede94e079e80800000000000000
+      internalID: -8172047288154061608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_37
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 765
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5171077d6d2d6c0800000000000000
+      internalID: -4119994488303708759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_38
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 808
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06606c2f288ee53a0800000000000000
+      internalID: -6674641948600039840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_39
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 640
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20236c0fb23409610800000000000000
+      internalID: 1625873321482924546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_40
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 829
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122bc25fe320fa790800000000000000
+      internalID: -7516786783633493471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_41
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 768
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e8c101501eb4000800000000000000
+      internalID: 21358035114692234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_42
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 466
+        width: 293
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efc5f3120be4f330800000000000000
+      internalID: 3743875584409063392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_43
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 486
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af9ec14bddc95800800000000000000
+      internalID: 601738366816264102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_44
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 519
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2488f51583a2284a0800000000000000
+      internalID: -6592660483145234366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_45
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 550
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e0fc43c3c0f5890800000000000000
+      internalID: -7467236204433437169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_46
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 583
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366df353363564dc0800000000000000
+      internalID: -3655142362004335005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_47
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 614
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de183380aff23af0800000000000000
+      internalID: -417990750530691373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_48
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 647
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07ee34d35b2d7110800000000000000
+      internalID: 1260211109776779020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_49
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 678
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6146a04fdb8f9e0800000000000000
+      internalID: -1587310012804098308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_50
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 742
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4693999bec62f74a0800000000000000
+      internalID: -6593508660128171676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rain_4_51
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 775
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4445bfdac5c1820800000000000000
+      internalID: 2890286963180717296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
